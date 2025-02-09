@@ -2,8 +2,11 @@
 # **📌 Sprint 0 - Documentación del Proyecto**
 
 ## **1. Generalidades del Proyecto**
-### 1.1 Descripción del Problema y su Solución Software  
-_(Aquí va la descripción del problema que intentan resolver y cómo el software lo soluciona)_
+### 1.1 Descripción del Problema y su Solución Software 
+ 
+Actualmente, los procesos de gestión de capacidad y análisis presupuestal en las EVC se realizan de manera manual generando una alta carga operativa, riesgos de errores humanos y falta de trazabilidad en la información. Esta gestión involucra la administración de proveedores, roles y costos, así como la asignación y monitoreo del presupuesto, lo cual resulta complejo al manejar grandes volúmenes de datos sin un sistema centralizado. Además, el proceso requiere consolidar información de diferentes fuentes, como áreas funcionales y financieras, lo que incrementa la dificultad de análisis y la toma de decisiones en tiempo real. 
+
+Por lo anterior, la empresa busca una solución digital que automatice la carga y procesamiento de estos datos, permitiendo generar reportes analíticos, establecer comparaciones históricas y mejorar la eficiencia en la asignación y uso del presupuesto. Se propone desarrollar una plataforma web que permita la carga estructurada y análisis automatizado de archivos, generando reportes interactivos para mejorar la gestión presupuestaria de las EVC. La solución incluirá validación de datos, comparación entre asignación y uso real del presupuesto, alertas para inconsistencias, y dashboards/tableros de analítica visuales que faciliten la toma de decisiones, buscando una mayor precisión, trazabilidad y eficiencia en la administración del presupuesto.
 
 ### 1.2 Personas y Roles del Proyecto  
 _(Tabla con los integrantes del equipo, forma de contacto y rol en el proyecto)_
