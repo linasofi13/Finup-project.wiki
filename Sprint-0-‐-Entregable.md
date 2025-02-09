@@ -1,1 +1,98 @@
--
+
+# **📌 Sprint 0 - Documentación del Proyecto**
+
+## **1. Generalidades del Proyecto**
+### 1.1 Descripción del Problema y su Solución Software  
+_(Aquí va la descripción del problema que intentan resolver y cómo el software lo soluciona)_
+
+### 1.2 Personas y Roles del Proyecto  
+_(Tabla con los integrantes del equipo, forma de contacto y rol en el proyecto)_
+
+### 1.3 Público Objetivo y Contexto  
+_(Listado del tipo de personas que usarán el sistema y su contexto de uso. Se recomienda un diagrama de contexto)_
+
+### 1.4 Descripción del Proceso de Interacción  
+_(Diagrama o texto explicando cómo cada tipo de usuario interactúa con el sistema)_
+
+### 1.5 Glosario de Términos  
+_(Listado de términos y su definición para entender mejor el dominio del problema)_
+
+---
+
+## **2. Determinación de Necesidades**
+### 2.1 Técnicas de Elicitación de Requisitos  
+_(Detalles de las sesiones realizadas con las siguientes especificaciones)_
+- **Número de la sesión y fecha**
+- **Técnica utilizada y descripción**
+- **Evidencias de la reunión (capturas, actas)**
+- **Conflictos presentados**
+- **Tema tratado**
+- **Participantes**
+
+### 2.2 Exploración de Antecedentes y Aplicaciones Similares  
+_(Listado de al menos 3 aplicaciones con descripción, pantallas y comparativa con la solución propuesta)_
+
+---
+
+## **3. User Story Mapping y Backlog del Producto**
+### 3.1 Story Mapping  
+_(Enlace a la plataforma donde se realizó el **Story Mapping** - Canva, Miro, etc.)_
+
+### 3.2 Backlog del Producto  
+_(Captura de pantalla del backlog en la plataforma de gestión de proyectos)_
+- **Debe contener al menos 20 historias de usuario organizadas en épicas**
+- **Las historias no funcionales deben estar diferenciadas (HU NF)**
+
+---
+
+## **4. Sprint Backlog**
+_(Especificar las historias de usuario asignadas al Sprint 1 con detalles)_
+- **Criterios de aceptación**
+- **Responsable de cada historia**
+- **Tareas necesarias para su implementación**
+- **Estimación de esfuerzo**
+
+---
+
+## **5. Prototipos Iniciales**
+_(Por cada actividad identificada en el diagrama de procesos, presentar una pantalla del sistema)_
+- **Ejemplo:** Pantalla de registro de usuario, pantalla de carga de archivos, dashboard de reportes, etc.
+- **Herramientas recomendadas:** Figma, Adobe XD, Balsamiq
+
+---
+
+# **📌 Base de Arquitectura**
+## 1. Alcance  
+_(Definir qué hará el sistema y su Producto Mínimo Viable - MVP)_
+
+## 2. Descripción de los Componentes  
+_(Listado de los módulos o componentes principales del sistema y sus funciones)_
+
+## 3. Dimensión del Sistema  
+_(Especificar la cantidad de usuarios, peticiones, tiempos de respuesta esperados, etc.)_
+
+## 4. Requisitos No Funcionales *(Opcional)*  
+_(Cualquier otro requisito que no esté en la sección de backlog)_
+
+## 5. Diagrama de Clases  
+_(Representación de los modelos de la aplicación - sin incluir controladores ni vistas)_
+
+## 6. Diagrama de Componentes del Sistema  
+_(Diagrama arquitectónico y justificación de la arquitectura elegida)_
+
+---
+
+# **📌 Repositorio del Proyecto**
+## 1. Repositorio  
+_(Enlace al repositorio público en GitHub, GitLab, Azure, etc.)_
+
+## 2. Reglas y Estilo de Programación  
+_(Guía de estilo y buenas prácticas del código - Puede estar en la Wiki o en un archivo README)_
+
+---
+
+# **📌 Evidencias de Ceremonias del Sprint**
+_(Capturas de pantalla, informes y notas de reuniones realizadas en el equipo)_
+
+---
+
