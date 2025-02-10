@@ -77,7 +77,7 @@ Prophix es una herramienta de gestión del rendimiento financiero que permite au
 
 ---
 
-## 5. Adaptive Insights (Workday Adaptive Planning)
+## 5. Adaptive Planning (Workday)
 
 **URL:** [https://www.workday.com/en-us/products/adaptive-planning/financial-planning/analytics-reporting.html)  
 
@@ -93,8 +93,6 @@ Adaptive Insights es un software de*gestión financiera y planificación estrat�
 - No incluye una funcionalidad específica para alertas del uso de presupuesto, la cual es una funcionalidad que se espera desarrollar.  
 
 ---
-
-
 
 
 ## **3. User Story Mapping y Backlog del Producto**
