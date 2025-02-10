@@ -40,9 +40,26 @@ _(Detalles de las sesiones realizadas con las siguientes especificaciones)_
 - **Participantes**
 
 ### 2.2 Exploración de Antecedentes y Aplicaciones Similares  
-_(Listado de al menos 3 aplicaciones con descripción, pantallas y comparativa con la solución propuesta)_
+Aquí tienes tres aplicaciones con funcionalidades similares a las que se están planeando para el proyecto:  
 
 ---
+
+## **1. Tickelia**  
+**URL:** [https://www.tickelia.com/](https://www.tickelia.com)  
+
+**Pantallas:**  
+
+![image](https://github.com/user-attachments/assets/4ee277bf-1474-4ae1-87ac-ecb619542f10) 
+![image](https://github.com/user-attachments/assets/56901766-5c73-4a66-a143-9967932405f7)
+
+Tickelia es un sistema de gestión de gastos empresariales que permite cargar facturas y recibos, generar reportes financieros y analizar gastos por categorías. Su enfoque está en la digitalización de procesos contables con un sistema intuitivo basado en datos históricos.  
+
+**Diferencia con nuestro proyecto:**  
+- Tickelia se centra en la gestión de gastos individuales y reembolsos, mientras que nuestro proyecto se enfoca en asignación presupuestaria y análisis financiero global de los EVCs.  
+- Tickelia automatiza procesos de aprobación y validación de facturas, mientras que nuestro sistema realizará comparaciones de proveedores y análisis de eficiencia presupuestaria.  
+
+---
+
 
 ## **3. User Story Mapping y Backlog del Producto**
 ### 3.1 Story Mapping  
