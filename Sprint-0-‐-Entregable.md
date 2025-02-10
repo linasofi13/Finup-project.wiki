@@ -30,14 +30,22 @@ _(Listado de términos y su definición para entender mejor el dominio del probl
 ---
 
 ## **2. Determinación de Necesidades**
-### 2.1 Técnicas de Elicitación de Requisitos  
-_(Detalles de las sesiones realizadas con las siguientes especificaciones)_
-- **Número de la sesión y fecha**
-- **Técnica utilizada y descripción**
-- **Evidencias de la reunión (capturas, actas)**
-- **Conflictos presentados**
-- **Tema tratado**
-- **Participantes**
+### 2.1 Técnicas de Elicitación de Requisitos
+|         **Sesión**        | **Sesión # 1 Fecha: 3/2/2025** |
+|---------------------------|--------------------------------|
+| Descripción técnica usada | Entrevista: Nos reunimos con el Product Owner para hacerle preguntas y aclarar dudas respecto a el contexto del problema. |
+|    Registro (Evidencia)   ||
+|  Conflictos presentados   | Incertidumbre al no tener órdenes específicas de lo que se quiere en la solución, la dinámica implicaba que nosotros ideáramos un mecanismo para mejorar el proceso manual actual. |
+| Tema tratado en la sesión | Contextualización del proceso a automatizar, así como trasfondo del sistema de contratación y distribución de talento humano en la empresa, aproximaciones a la solución. |
+|  Implicados en la sesión  | Miembros del equipo (Lina Ballesteros, David Grisales, Juan Diego Llorente, Juan Esteban García) y Andrés Felipe Álvarez. |
+
+|         **Sesión**        | **Sesión # 2 Fecha: 8/2/2025** |
+|---------------------------|--------------------------------|
+| Descripción técnica usada | Reunión: Se reúne el equipo de trabajo para hacer una retrospectiva con toda la información que tenemos y empezar a planear detalles del proyecto. |
+|    Registro (Evidencia)   ||
+|  Conflictos presentados   | Interpretación de las tareas a presentar en el sprint 0 y planificación en varios aspectos para el desarrollo del proyecto. |
+| Tema tratado en la sesión | Antecedentes de aplicativos similares, posibilidades de arquitectura, posibilidades de tecnologías, asignación de issues, establecimiento de identidad del equipo y proyecto, temas a consultar próximamente. |
+|  Implicados en la sesión  | Miembros del equipo (Lina Ballesteros, David Grisales, Juan Diego Llorente) |
 
 ### 2.2 Exploración de Antecedentes y Aplicaciones Similares  
 Aquí tienes tres aplicaciones con funcionalidades similares a las que se están planeando para el proyecto:  
