@@ -34,7 +34,7 @@ _(Listado de términos y su definición para entender mejor el dominio del probl
 |         **Sesión**        | **Sesión # 1 Fecha: 3/2/2025** |
 |---------------------------|--------------------------------|
 | Descripción técnica usada | Entrevista: Nos reunimos con el Product Owner para hacerle preguntas y aclarar dudas respecto a el contexto del problema. |
-|    Registro (Evidencia)   ||
+|    Registro (Evidencia)   | Grabación y capturas de la reunión así como el material compartido con nosotros por el Product Owner. |
 |  Conflictos presentados   | Incertidumbre al no tener órdenes específicas de lo que se quiere en la solución, la dinámica implicaba que nosotros ideáramos un mecanismo para mejorar el proceso manual actual. |
 | Tema tratado en la sesión | Contextualización del proceso a automatizar, así como trasfondo del sistema de contratación y distribución de talento humano en la empresa, aproximaciones a la solución. |
 |  Implicados en la sesión  | Miembros del equipo (Lina Ballesteros, David Grisales, Juan Diego Llorente, Juan Esteban García) y Andrés Felipe Álvarez. |
@@ -42,7 +42,7 @@ _(Listado de términos y su definición para entender mejor el dominio del probl
 |         **Sesión**        | **Sesión # 2 Fecha: 8/2/2025** |
 |---------------------------|--------------------------------|
 | Descripción técnica usada | Reunión: Se reúne el equipo de trabajo para hacer una retrospectiva con toda la información que tenemos y empezar a planear detalles del proyecto. |
-|    Registro (Evidencia)   ||
+|    Registro (Evidencia)   | Grabación y capturas de la reunión. |
 |  Conflictos presentados   | Interpretación de las tareas a presentar en el sprint 0 y planificación en varios aspectos para el desarrollo del proyecto. |
 | Tema tratado en la sesión | Antecedentes de aplicativos similares, posibilidades de arquitectura, posibilidades de tecnologías, asignación de issues, establecimiento de identidad del equipo y proyecto, temas a consultar próximamente. |
 |  Implicados en la sesión  | Miembros del equipo (Lina Ballesteros, David Grisales, Juan Diego Llorente) |
