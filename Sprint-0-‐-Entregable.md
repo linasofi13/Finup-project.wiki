@@ -1,5 +1,5 @@
 
-# **📌 Sprint 0 - Documentación del Proyecto**
+# **📄 Sprint 0 - Documentación del Proyecto**
 
 ## **1. Generalidades del Proyecto**
 ### 1.1 Descripción del Problema y su Solución Software 
@@ -59,6 +59,42 @@ Tickelia es un sistema de gestión de gastos empresariales que permite cargar fa
 - Tickelia automatiza procesos de aprobación y validación de facturas, mientras que nuestro sistema realizará comparaciones de proveedores y análisis de eficiencia presupuestaria.  
 
 ---
+
+## **2. Prophix**
+
+**URL:** [https://www.prophix.com/](https://www.prophix.com/)  
+
+**Pantallas:**  
+
+![image](https://github.com/user-attachments/assets/d930f685-cf2f-43e2-8c77-c4856d3174c6)
+![image](https://github.com/user-attachments/assets/68e79bfc-305b-4e8a-bb8d-fec8056de8ee)
+
+Prophix es una herramienta de gestión del rendimiento financiero que permite automatizar la planificación presupuestaria, hacer seguimiento de gastos y analizar costos en múltiples áreas de negocio.  
+
+**Diferencia con nuestro proyecto:**  
+- Prophix está diseñado para empresas con múltiples centros de costos, mientras que nuestro sistema será más específico en la gestión de capacidad de múltiples proveedores.  
+- No incluye la funcionalidad de gestión de proveedores y comparación de costos entre ellos, algo clave en nuestro proyecto.  
+
+---
+
+## 5. Adaptive Insights (Workday Adaptive Planning)
+
+**URL:** [https://www.workday.com/en-us/products/adaptive-planning/financial-planning/analytics-reporting.html)  
+
+**Pantallas:**  
+
+![image](https://github.com/user-attachments/assets/0fbbe012-b494-4bb1-a972-8d196abc309f)
+![image](https://github.com/user-attachments/assets/9766f653-0388-4b27-8420-47ed176e9ef1)
+
+Adaptive Insights es un software de*gestión financiera y planificación estratégica que permite analizar presupuestos, realizar modelado financiero y generar reportes de gastos e ingresos con gráficos detallados.  
+
+**Diferencia con nuestro proyecto:**  
+- Adaptive Insights se enfoca en planificación de negocios a un nivel general y corporativo, mientras que nuestro proyecto estará orientado a la gestión de capacidad y comparación de costos dentro de los unidades de trabajo.  
+- No incluye una funcionalidad específica para alertas del uso de presupuesto, la cual es una funcionalidad que se espera desarrollar.  
+
+---
+
+
 
 
 ## **3. User Story Mapping y Backlog del Producto**
