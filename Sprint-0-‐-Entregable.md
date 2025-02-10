@@ -25,7 +25,22 @@ _(Listado del tipo de personas que usarán el sistema y su contexto de uso. Se r
 _(Diagrama o texto explicando cómo cada tipo de usuario interactúa con el sistema)_
 
 ### 1.5 Glosario de Términos  
-_(Listado de términos y su definición para entender mejor el dominio del problema)_
+
+| **Término**                   | **Definición** |
+|--------------------------------|---------------|
+| **Equipo de Valor Continuo (EVC)** | Conjunto de personas organizadas en células de trabajo dentro de un entorno específico, responsables de la ejecución de estrategias y asignación de recursos. |
+| **Gestión de Capacidad**       | Proceso que permite administrar la disponibilidad de recursos humanos y financieros para garantizar el cumplimiento de objetivos dentro de los EVCs. |
+| **Proveedor de Talento**       | Empresa o entidad encargada de proveer servicios de personal tercerizado para los distintos roles dentro de los EVCs. |
+| **Asignación Presupuestaria**  | Distribución del presupuesto disponible a diferentes EVCs y roles, asegurando un uso eficiente de los recursos financieros. |
+| **Reporte Financiero**         | Informe generado por el sistema que permite visualizar la asignación, gasto y tendencias presupuestarias dentro de los EVCs. |
+| **Células de Trabajo**         | Equipos dentro de los EVCs que ejecutan tareas específicas y están conformadas por profesionales con diferentes roles. |
+| **Tablero de Control (Dashboard)** | Interfaz gráfica que proporciona una visualización centralizada de métricas clave, como costos, asignaciones y consumo de recursos. |
+| **ERP Financiero**             | Sistema de planificación de recursos empresariales utilizado para integrar la información presupuestaria y validar asignaciones de gasto. |
+| **Auditoría del Sistema**      | Proceso de revisión y registro de cambios dentro del sistema para garantizar la trazabilidad y seguridad de la información financiera y operativa. |
+| **Indicadores de Gasto**       | Métricas utilizadas para evaluar el uso eficiente del presupuesto asignado, con categorizaciones de gasto (bajo, moderado y alto). |
+
+## **Referencias**
+Este glosario se actualizará continuamente con nuevos términos a medida que avance el desarrollo del sistema.
 
 ---
 
