@@ -9,7 +9,14 @@ Actualmente, los procesos de gestión de capacidad y análisis presupuestal en l
 Por lo anterior, la empresa busca una solución digital que automatice la carga y procesamiento de estos datos, permitiendo generar reportes analíticos, establecer comparaciones históricas y mejorar la eficiencia en la asignación y uso del presupuesto. Se propone desarrollar una plataforma web que permita la carga estructurada y análisis automatizado de archivos, generando reportes interactivos para mejorar la gestión presupuestaria de las EVC. La solución incluirá validación de datos, comparación entre asignación y uso real del presupuesto, alertas para inconsistencias, y dashboards/tableros de analítica visuales que faciliten la toma de decisiones, buscando una mayor precisión, trazabilidad y eficiencia en la administración del presupuesto.
 
 ### 1.2 Personas y Roles del Proyecto  
-_(Tabla con los integrantes del equipo, forma de contacto y rol en el proyecto)_
+| **Persona**           | **Contacto**                                    | **Rol**                      |
+|-----------------------|-----------------------------------------------|------------------------------|
+| Lina Ballesteros      | lsballestm@eafit.edu.co / 3046568217          | Scrum Master / UX/UI        |
+| David Grisales       | dgrisalesp@eafit.edu.co / 3243898922          | Arquitecto                  |
+| Juan Diego Llorente  | jdllorento@eafit.edu.co / 3112874400          | Tester                      |
+| Juan Esteban García  | jegarciag1@eafit.edu.co / 3015450781          | Desarrollador               |
+| Andrés Felipe Álvarez | afalvarezb@eafit.edu.co / 316 4782855        | Product Owner               |
+
 
 ### 1.3 Público Objetivo y Contexto  
 _(Listado del tipo de personas que usarán el sistema y su contexto de uso. Se recomienda un diagrama de contexto)_
