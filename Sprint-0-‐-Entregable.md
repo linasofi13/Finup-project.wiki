@@ -202,9 +202,12 @@ La reunión se centró en discutir la transformación de un proceso muy manual (
 
 - Grabación de la reunión: [Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%21i9t_IBQyGkKkK7N4Bl2iFo5Y-501cqBOg0YpVM9EFqhJU4BAuMi1SKj9ubUKsbxH&driveItemId=012KSXOWHBPWV5UOPBORBYQ3TIIDCSKKJI&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEeF9q9o54XRDiG5oQMUlKSgBeBTGLSc3FbQTARlZ-5x41g&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEeF9q9o54XRDiG5oQMUlKSgBeBTGLSc3FbQTARlZ-5x41g&iCalUid=040000008200e00074c5b7101a82e00800000000dde570488e7adb01000000000000000010000000525e8bf79166a543b5e283b6308ea1e0&threadId=19%3Ameeting_MWFkMDU0NTItMTdjNC00NDAxLTkyMjYtM2E5YTFjYWQ1MWIx%40thread.v2&organizerId=df668562-17e6-4717-841b-68f95b806f36&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=a5845f56-9db3-4029-baee-af920ef97c3c&threadType=Meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapChiclet)
 
+![image](https://github.com/user-attachments/assets/3f7e8ebf-3eb4-4a27-a6ba-a6f06b786a88)
+
+
 **Resumen de la Reunión** :
 
-a reunión se centró en discutir la arquitectura del sistema a desarrollar, explorando diferentes opciones como monolítica y basada en microservicios, evaluando ventajas y desventajas de cada una. Se concluyó que lo mejor para la primera fase es utilizar una arquitectura monolítica en capas, ya que es más fácil de desplegar, rápida y económica, con la posibilidad de migrar a microservicios en el futuro.
+La reunión se centró en discutir la arquitectura del sistema a desarrollar, explorando diferentes opciones como monolítica y basada en microservicios, evaluando ventajas y desventajas de cada una. Se concluyó que lo mejor para la primera fase es utilizar una arquitectura monolítica en capas, ya que es más fácil de desplegar, rápida y económica, con la posibilidad de migrar a microservicios en el futuro.
 
 También se analizaron herramientas para la visualización y gestión de datos, incluyendo Power BI, Click y Jira, destacando la necesidad de un dashboard interactivo que permita la comparación de datos de asignaciones presupuestales en diferentes periodos y que genere alertas cuando se superen límites de presupuesto.
 
@@ -222,6 +225,22 @@ Finalmente, se discutieron posibles acuerdos con la empresa, incluyendo derechos
 - ¿Cuántos usuarios manejará la aplicación y qué roles tendrán?
 - ¿Qué tecnologías deberíamos usar en el backend y frontend?
 
+**1. Reunión #3 - Equipo y Andrés **
+
+- Grabación de la reunión: [Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%21bgIN9d-YOUqN7BqGp2ir3BfcDPty5IRAtPE_JHAx5zXiKD76FEUvS7ff7trGtrXl&driveItemId=01VJUD5YFEVI2XMATUJJCZKR6Y2GVMDUC4&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fjegarciag1_eafit_edu_co%2FEaSqNXYCdEpFlUfY0arB0FwBZ9nzMtN2uxOgANoTqI5jQQ&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2Fpersonal%2Fjegarciag1_eafit_edu_co%2FDocuments%2FGrabaciones%2FCall%2520with%2520Andres%2520and%25203%2520others-20250211_151651-Meeting%2520Recording.mp4%3Fweb%3D1&threadId=19%3A1a64b3536b3341428f72d97d02bab24b%40thread.v2&callId=a859b678-a1ce-4757-b32a-f3db84d22904&threadType=GroupChat&meetingType=Unknown&subType=RecapSharingLink_RecapCore)
+
+![image](https://github.com/user-attachments/assets/1bfb3cbc-c146-4024-b42a-638f8aeb4aba)
+
+**Resumen de la Reunión** :
+
+La reunión giró en torno a la revisión del correo con la documentación y los detalles del proyecto, asegurando que todos los participantes entendieran su contenido. Se discutieron los módulos del sistema, específicamente el de analítica, que permite comparar el presupuesto asignado vs. el gastado por proveedor y en diferentes periodos.
+
+Uno de los puntos clave fue la estimación de cuántos usuarios utilizarán el sistema y sus roles específicos. Se identificó la necesidad de clarificar esta información para estructurar correctamente el diseño de la aplicación.
+
+**Preguntas**:
+
+- ¿Cuántos usuarios estiman que utilizarán el sistema y cuáles serán sus roles?
+- ¿Cómo se estructura el módulo de analítica? ¿Qué información debe incluirse para visualizar correctamente la relación entre presupuesto asignado y ejecutado?
 
 ---
 
