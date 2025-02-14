@@ -176,7 +176,52 @@ _(Guía de estilo y buenas prácticas del código - Puede estar en la Wiki o en 
 ---
 
 # **📌 Evidencias de Ceremonias del Sprint**
-_(Capturas de pantalla, informes y notas de reuniones realizadas en el equipo)_
+
+**1. Reunión #1 - Equipo y Andrés**
+
+- Grabación de la reunión: [Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%21i9t_IBQyGkKkK7N4Bl2iFo5Y-501cqBOg0YpVM9EFqhJU4BAuMi1SKj9ubUKsbxH&driveItemId=012KSXOWEEEML5MPIJIZBLKCFFQII4VFAD&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEYQjF9Y9CUZCtQilghHKlAMBNfx-PBU7QOeVE6FCUTF17A&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2Fpersonal%2Flsballestm_eafit_edu_co%2FDocuments%2FGrabaciones%2FReuni%25C3%25B3n%2520Proyecto%2520EAFIT-20250203_144518-Meeting%2520Recording.mp4%3Fweb%3D1&iCalUid=040000008200e00074c5b7101a82e008000000002ff0c48f7276db0100000000000000001000000060745b6909d5204db29be80c04dc2e91&threadId=19%3Ameeting_MzlhYzM4ODktZTFhOS00NTYzLTlhNjItYWE3MGY1NGIwYWZj%40thread.v2&organizerId=df668562-17e6-4717-841b-68f95b806f36&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=cd9909de-0495-4922-ae68-09522bb20276&threadType=Meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapCore)
+
+![image](https://github.com/user-attachments/assets/9adc3cf0-9097-47cc-ab26-e6eaa415dd44)
+
+
+**Resumen de la Reunión** :
+
+La reunión se centró en discutir la transformación de un proceso muy manual (que se realizaba principalmente a través de hojas de Excel) en una solución automatizada para gestionar dos aspectos clave: la gestión de la capacidad (es decir, el seguimiento de proveedores, roles, niveles y tarifas) y la asignación junto con el análisis presupuestal. Los participantes exploraron cómo organizar los datos (por ejemplo, estructurar tablas con información de proveedores, roles, áreas, costos y el historial de asignaciones), qué información es necesaria para generar reportes y alertas (como el control del gasto frente al presupuesto) y cómo integrar estos módulos en el sistema existente, incluyendo ideas sobre el uso de inteligencia artificial para sugerir asignaciones basadas en datos históricos 
+.
+
+**Preguntas**:
+
+- ¿Se está realizando todo este proceso de forma manual a través de Excel, y cuánto tiempo demora?
+- ¿Cuáles son los principales problemas que presenta el proceso actual de carga y análisis de datos?
+- ¿Qué plantilla o estructura se utiliza para cargar la información y si existe alguna normativa o documentación estandarizada para el proceso?
+- ¿Qué recursos adicionales (como tutoriales o ejemplos previos) están disponibles para implementar la solución?
+- ¿Qué arquitectura se espera o se debería utilizar para integrar este módulo en el sistema actual?
+- ¿Los archivos de Excel tienen un formato uniforme o varían según la fuente?
+
+**1. Reunión #2 - Planeación Sprint - Equipo **
+
+- Grabación de la reunión: [Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%21i9t_IBQyGkKkK7N4Bl2iFo5Y-501cqBOg0YpVM9EFqhJU4BAuMi1SKj9ubUKsbxH&driveItemId=012KSXOWHBPWV5UOPBORBYQ3TIIDCSKKJI&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEeF9q9o54XRDiG5oQMUlKSgBeBTGLSc3FbQTARlZ-5x41g&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEeF9q9o54XRDiG5oQMUlKSgBeBTGLSc3FbQTARlZ-5x41g&iCalUid=040000008200e00074c5b7101a82e00800000000dde570488e7adb01000000000000000010000000525e8bf79166a543b5e283b6308ea1e0&threadId=19%3Ameeting_MWFkMDU0NTItMTdjNC00NDAxLTkyMjYtM2E5YTFjYWQ1MWIx%40thread.v2&organizerId=df668562-17e6-4717-841b-68f95b806f36&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=a5845f56-9db3-4029-baee-af920ef97c3c&threadType=Meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapChiclet)
+
+**Resumen de la Reunión** :
+
+a reunión se centró en discutir la arquitectura del sistema a desarrollar, explorando diferentes opciones como monolítica y basada en microservicios, evaluando ventajas y desventajas de cada una. Se concluyó que lo mejor para la primera fase es utilizar una arquitectura monolítica en capas, ya que es más fácil de desplegar, rápida y económica, con la posibilidad de migrar a microservicios en el futuro.
+
+También se analizaron herramientas para la visualización y gestión de datos, incluyendo Power BI, Click y Jira, destacando la necesidad de un dashboard interactivo que permita la comparación de datos de asignaciones presupuestales en diferentes periodos y que genere alertas cuando se superen límites de presupuesto.
+
+Se propuso definir el número de usuarios y sus roles, estableciendo inicialmente dos tipos: administrador (nosotros) y usuario convencional (empleados que gestionarán las asignaciones).
+
+Se habló sobre el repositorio del proyecto, la asignación de tareas y la división del equipo para la entrega de documentación, incluyendo requerimientos, diagramas y estructura del sistema. Se decidió que se usará GitHub para la gestión del código y documentación.
+
+Finalmente, se discutieron posibles acuerdos con la empresa, incluyendo derechos de autor, propiedad del código y validación de la experiencia en la hoja de vida.
+
+**Preguntas**:
+
+- ¿Cuál es la mejor arquitectura para el proyecto? ¿Monolítica o basada en microservicios?
+- ¿Qué herramientas podemos usar para la visualización y gestión de datos?
+- ¿Cómo podemos hacer el sistema más interactivo y que genere alertas automáticas?
+- ¿Cuántos usuarios manejará la aplicación y qué roles tendrán?
+- ¿Qué tecnologías deberíamos usar en el backend y frontend?
+
 
 ---
 
