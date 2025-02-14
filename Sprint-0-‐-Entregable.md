@@ -198,7 +198,7 @@ La reunión se centró en discutir la transformación de un proceso muy manual (
 - ¿Qué arquitectura se espera o se debería utilizar para integrar este módulo en el sistema actual?
 - ¿Los archivos de Excel tienen un formato uniforme o varían según la fuente?
 
-**1. Reunión #2 - Planeación Sprint - Equipo **
+**2. Reunión #2 - Planeación Sprint - Equipo **
 
 - Grabación de la reunión: [Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%21i9t_IBQyGkKkK7N4Bl2iFo5Y-501cqBOg0YpVM9EFqhJU4BAuMi1SKj9ubUKsbxH&driveItemId=012KSXOWHBPWV5UOPBORBYQ3TIIDCSKKJI&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEeF9q9o54XRDiG5oQMUlKSgBeBTGLSc3FbQTARlZ-5x41g&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEeF9q9o54XRDiG5oQMUlKSgBeBTGLSc3FbQTARlZ-5x41g&iCalUid=040000008200e00074c5b7101a82e00800000000dde570488e7adb01000000000000000010000000525e8bf79166a543b5e283b6308ea1e0&threadId=19%3Ameeting_MWFkMDU0NTItMTdjNC00NDAxLTkyMjYtM2E5YTFjYWQ1MWIx%40thread.v2&organizerId=df668562-17e6-4717-841b-68f95b806f36&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=a5845f56-9db3-4029-baee-af920ef97c3c&threadType=Meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapChiclet)
 
@@ -225,7 +225,7 @@ Finalmente, se discutieron posibles acuerdos con la empresa, incluyendo derechos
 - ¿Cuántos usuarios manejará la aplicación y qué roles tendrán?
 - ¿Qué tecnologías deberíamos usar en el backend y frontend?
 
-**1. Reunión #3 - Equipo y Andrés **
+**3. Reunión #3 - Equipo y Andrés **
 
 - Grabación de la reunión: [Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%21bgIN9d-YOUqN7BqGp2ir3BfcDPty5IRAtPE_JHAx5zXiKD76FEUvS7ff7trGtrXl&driveItemId=01VJUD5YFEVI2XMATUJJCZKR6Y2GVMDUC4&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fjegarciag1_eafit_edu_co%2FEaSqNXYCdEpFlUfY0arB0FwBZ9nzMtN2uxOgANoTqI5jQQ&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2Fpersonal%2Fjegarciag1_eafit_edu_co%2FDocuments%2FGrabaciones%2FCall%2520with%2520Andres%2520and%25203%2520others-20250211_151651-Meeting%2520Recording.mp4%3Fweb%3D1&threadId=19%3A1a64b3536b3341428f72d97d02bab24b%40thread.v2&callId=a859b678-a1ce-4757-b32a-f3db84d22904&threadType=GroupChat&meetingType=Unknown&subType=RecapSharingLink_RecapCore)
 
@@ -241,6 +241,14 @@ Uno de los puntos clave fue la estimación de cuántos usuarios utilizarán el s
 
 - ¿Cuántos usuarios estiman que utilizarán el sistema y cuáles serán sus roles?
 - ¿Cómo se estructura el módulo de analítica? ¿Qué información debe incluirse para visualizar correctamente la relación entre presupuesto asignado y ejecutado?
+
+**3. Reunión #4 - Equipo, Andrés y Leidy (área Tecnología)**
+
+- Grabación de la reunión: [Link](https://drive.google.com/file/d/1tpNZZJWshMNTnTtFzn6XOv-qkGsdQnpq/view?usp=sharing)
+
+![image](https://github.com/user-attachments/assets/261ab47b-21c8-400f-9e3f-9b01b44a430a)
+
+
 
 ---
 
