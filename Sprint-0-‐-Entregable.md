@@ -22,7 +22,8 @@ Por lo anterior, la empresa busca una solución digital que automatice la carga 
 _(Listado del tipo de personas que usarán el sistema y su contexto de uso. Se recomienda un diagrama de contexto)_
 
 ### 1.4 Descripción del Proceso de Interacción  
-_(Diagrama o texto explicando cómo cada tipo de usuario interactúa con el sistema)_
+
+![Diagrama interacción2](https://github.com/user-attachments/assets/a5acf546-272e-454a-a00b-ac7ca7c2d9a5)
 
 ### 1.5 Glosario de Términos  
 
