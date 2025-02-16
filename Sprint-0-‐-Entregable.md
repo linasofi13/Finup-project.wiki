@@ -164,7 +164,10 @@ _(Representación de los modelos de la aplicación - sin incluir controladores n
 
 ## 6. Diagrama de Componentes del Sistema  
 _(Diagrama arquitectónico y justificación de la arquitectura elegida)_
-## 🏗️ 7. Arquitectura y Aspectos Estructurales
+## 7. Diagrama Entidad-Relación
+![Entity_Relationship_Model](https://github.com/user-attachments/assets/134a242c-6bf7-46d5-acf2-488170e33f07)
+
+## 🏗️ 8. Arquitectura y Aspectos Estructurales
 
 ### 📌 Tipo de Aplicación
 - **Web Application**
