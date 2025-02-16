@@ -164,6 +164,65 @@ _(Representación de los modelos de la aplicación - sin incluir controladores n
 
 ## 6. Diagrama de Componentes del Sistema  
 _(Diagrama arquitectónico y justificación de la arquitectura elegida)_
+## 🏗️ 7. Arquitectura y Aspectos Estructurales
+
+### 📌 Tipo de Aplicación
+- **Web Application**
+
+### 🏛️ Estilos Arquitectónicos
+
+#### 1️⃣ Layered Architecture (Estructura - Inicial)
+🔹 **Justificación:**  
+Se adopta inicialmente debido a su facilidad de implementación, bajo costo y rápido desarrollo. La separación de capas facilita la organización del código y la mantenibilidad en esta fase temprana del proyecto.
+
+🔹 **Implicaciones:**  
+✔️ Buen rendimiento en sistemas pequeños.  
+❌ Limitada escalabilidad y tolerancia a fallos.  
+❌ Puede volverse difícil de mantener debido a dependencias entre capas.
+
+---
+#### 2️⃣ SOA - Service-Oriented Architecture (Comunicación - Fase Intermedia)
+🔹 **Justificación:**  
+Se considerará en una segunda fase cuando los servicios sean más complejos y requieran mayor independencia. Permite escalabilidad al desacoplar funcionalidades clave, mejorando la modularidad y facilitando la integración con otras aplicaciones.
+
+🔹 **Implicaciones:**  
+✔️ Mayor flexibilidad y escalabilidad.  
+❌ Aumenta la complejidad en la comunicación entre servicios.  
+❌ Se requiere una correcta definición de interfaces para evitar problemas de acoplamiento.  
+❌ Mayor costo operativo.
+
+---
+#### 3️⃣ Microservices Architecture (Estructura - Fase Final)
+🔹 **Justificación:**  
+Se implementará en una fase avanzada cuando cada servicio pueda dividirse en microservicios independientes, mejorando la escalabilidad, tolerancia a fallos y flexibilidad tecnológica.
+
+🔹 **Implicaciones:**  
+✔️ Mayor resiliencia y escalabilidad.  
+✔️ Permite el uso de diferentes tecnologías para cada servicio según sus necesidades específicas.  
+❌ Introduce latencia en la comunicación.  
+❌ Aumenta la complejidad en la gestión de despliegues y monitoreo.
+
+---
+#### 4️⃣ Client/Server (Implementación - Arquitectura Base)
+🔹 **Justificación:**  
+La aplicación sigue el modelo Cliente-Servidor, donde el cliente interactúa con el backend para cargar archivos y recibir análisis.
+
+🔹 **Implicaciones:**  
+✔️ Separa la lógica de negocio del frontend.  
+❌ Es necesario gestionar correctamente la concurrencia y escalabilidad en el servidor a medida que aumenten los usuarios.
+
+---
+### 🖥️ Tecnologías
+
+| Categoría | Tecnología |
+|-----------|------------|
+| **Lenguaje de Programación** | Python |
+| **Base de Datos** | MySQL |
+| **Frameworks** | *[Especificar Frameworks]* |
+
+📌 *Nota: Se debe definir qué frameworks serán utilizados para la implementación.*
+
+
 
 ---
 
