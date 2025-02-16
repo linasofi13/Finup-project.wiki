@@ -148,7 +148,17 @@ _(Por cada actividad identificada en el diagrama de procesos, presentar una pant
 
 # **📌 Base de Arquitectura**
 ## 1. Alcance  
-_(Definir qué hará el sistema y su Producto Mínimo Viable - MVP)_
+Actualmente, la carga de datos en el sistema se realiza de manera manual, lo que implica un alto consumo de tiempo y un riesgo significativo de imprecisiones (riesgo operativo). Además, la ausencia de un análisis automatizado de estos datos limita la capacidad de toma de decisiones basada en información pasada.
+El presente proyecto busca desarrollar una plataforma web que optimice el proceso de carga de datos, permitiendo la subida y procesamiento automático de archivos para integrarlos en un sistema. Posteriormente, la plataforma generará análisis y predicciones que facilitarán la asignación de presupuestos basados en datos históricos, mejorando la eficiencia en la gestión financiera.
+El sistema contará con dos tipos de usuarios:
+•	Administradores: Tendrán permisos para gestionar y modificar los registros.
+•	Usuarios estándar: Podrán cargar los archivos, visualizar reportes y análisis generados a partir de los datos cargados.
+Inicialmente, el sistema permitirá la carga de archivos en formato XLSX, con procesamiento en segundo plano para optimizar la velocidad y el rendimiento. La información almacenada se integrará con PostgreSQL, asegurando escalabilidad y confiabilidad en la gestión de datos.
+Para garantizar la seguridad de la información, se implementarán ciertos protocolos de seguridad, incluyendo autenticación mediante OAuth2/JWT y el uso de AWS Cognito. Además, los archivos serán almacenados en AWS S3, asegurando alta disponibilidad y protección.
+El desarrollo del proyecto seguirá una evolución en tres fases:
+1.	MVP (Monolítico): Implementación de carga de datos y generación de reportes básicos.
+2.	Migración a SOA: Separación de servicios para mejorar escalabilidad.
+3.	Transición a Microservicios: Optimización de eficiencia y tolerancia a fallos.
 
 ## 2. Descripción de los Componentes  
 _(Listado de los módulos o componentes principales del sistema y sus funciones)_
