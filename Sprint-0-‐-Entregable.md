@@ -162,20 +162,19 @@ El desarrollo del proyecto seguirá una evolución en tres fases:
 3.	Transición a Microservicios: Optimización de eficiencia y tolerancia a fallos.
 
 ## 2. Descripción de los Componentes  
-# 📌 Arquitectura del Sistema
 
-## 🖥️ User Interface
-- **Autenticación UI** – Maneja las funciones de login, autenticación y reconocimiento de roles del sistema.
+### 🖥️ User Interface
+- **Authentication UI** – Maneja las funciones de login, autenticación y reconocimiento de roles del sistema.
 - **File Upload UI** – Permite al admin y usuario subir archivos Excel a la página web.
 - **Data Visualization UI** – Permite a los usuarios ver gráficas sobre las asignaciones de presupuesto y gasto dentro de las EVC.
 
-## ⚙️ Backend Services
+### ⚙️ Backend Services
 - **Authentication Service** – Verifica los usuarios y maneja las sesiones (OAuth2/JWT/AWS Cognito).
 - **File Uploading & Processing Service** – Maneja la subida, verificación y procesamiento de archivos.
 - **Data Storage Service** – Expone una API para gestionar la información financiera, de rendimiento y gestión de las EVC, entornos y proveedores de Bancolombia, almacenada en la base de datos.
 - **Analytics & Budget Allocation Service** – Analiza información pasada de asignación de presupuesto y eficiencia de las EVC para realizar asignaciones más precisas de presupuesto. También permite llevar un seguimiento del uso del presupuesto por parte de las EVC.
 
-## 🏗️ Infrastructure & Storage
+### 🏗️ Infrastructure & Storage
 - **Database** – Guarda la información del Data Storage Service (PostgreSQL, MySQL o AWS RDS).
 - **File Storage** – Guarda los archivos que fueron subidos a la plataforma (AWS S3).
 
