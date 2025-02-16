@@ -198,7 +198,10 @@ El sistema está diseñado inicialmente para soportar una carga moderada de usua
 _(Representación de los modelos de la aplicación - sin incluir controladores ni vistas)_
 
 ## 5. Diagrama de Componentes del Sistema  
-_(Diagrama arquitectónico y justificación de la arquitectura elegida)_
+
+![Diagrama de componentes](https://github.com/user-attachments/assets/8810df01-f709-4f97-bd11-ecf1f1f49c7a)
+
+
 ## 6. Diagrama Entidad-Relación
 ![Entity_Relationship_Model](https://github.com/user-attachments/assets/134a242c-6bf7-46d5-acf2-488170e33f07)
 
