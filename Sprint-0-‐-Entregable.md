@@ -180,20 +180,29 @@ El desarrollo del proyecto seguirá una evolución en tres fases:
 
 
 ## 3. Dimensión del Sistema  
-_(Especificar la cantidad de usuarios, peticiones, tiempos de respuesta esperados, etc.)_
+El sistema está diseñado inicialmente para soportar una carga moderada de usuarios y peticiones, con la posibilidad de escalar en el futuro conforme aumente su uso.
+### Usuarios
+- Se espera que el sistema sea utilizado inicialmente por un usuario y un administrador.
+- Se estima que, a futuro, el número de usuarios podría crecer hasta 5 o 15 usuarios.
+### Carga del Sistema
+- Actualmente, se calcula que se procesan 3 archivos diariamente, por lo cual se espera que al menos se suban 3 archivos diarios al sistema, el peso de cada archivo no se ha especificado.
+- Actualmente, las consultas de datos y reportes son manuales, pero se proyecta que el sistema genere alrededor de 5 consultas de reportes al día en esta primera fase.
+### Tiempos de Respuesta Esperados
+- Procesamiento de archivos: Actualmente toma 3 horas por archivo. Se espera reducir este tiempo a un máximo de 10 minutos por archivo.
+- Carga de reportes y gráficos: Se espera que el tiempo de respuesta para la generación de reportes y visualización de gráficos no supere 5 minutos.
+### Escalabilidad y Crecimiento
+- Se prevé que el sistema crezca en el futuro, adaptándose a nuevas necesidades y usuarios.
+- Aunque actualmente está pensado para una única región, se considera la posibilidad de expansión a múltiples regiones en el futuro.
 
-## 4. Requisitos No Funcionales *(Opcional)*  
-_(Cualquier otro requisito que no esté en la sección de backlog)_
-
-## 5. Diagrama de Clases  
+## 4. Diagrama de Clases  
 _(Representación de los modelos de la aplicación - sin incluir controladores ni vistas)_
 
-## 6. Diagrama de Componentes del Sistema  
+## 5. Diagrama de Componentes del Sistema  
 _(Diagrama arquitectónico y justificación de la arquitectura elegida)_
-## 7. Diagrama Entidad-Relación
+## 6. Diagrama Entidad-Relación
 ![Entity_Relationship_Model](https://github.com/user-attachments/assets/134a242c-6bf7-46d5-acf2-488170e33f07)
 
-## 🏗️ 8. Arquitectura y Aspectos Estructurales
+## 🏗️ 7. Arquitectura y Aspectos Estructurales
 
 ### 📌 Tipo de Aplicación
 - **Web Application**
