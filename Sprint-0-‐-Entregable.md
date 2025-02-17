@@ -348,10 +348,10 @@ La aplicación sigue el modelo Cliente-Servidor, donde el cliente interactúa co
 
 # **📌 Repositorio del Proyecto**
 ## 1. Repositorio  
-_(Enlace al repositorio público en GitHub, GitLab, Azure, etc.)_
+Link Repositorio: [Repositorio](https://github.com/linasofi13/Finup-project)
 
 ## 2. Reglas y Estilo de Programación  
-_(Guía de estilo y buenas prácticas del código - Puede estar en la Wiki o en un archivo README)_
+Reglas y Estilos de Programación: [Enlace a Wiki](https://github.com/linasofi13/Finup-project/wiki/Reglas-y-estilo-de-Programación)
 
 ---
 
