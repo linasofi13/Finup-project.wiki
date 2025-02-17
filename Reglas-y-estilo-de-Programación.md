@@ -40,32 +40,6 @@ Esta guía está alojada en el **Wiki de GitHub** y sigue estándares de estilo 
 
 ---
 
-### 📂 **Estructura del Proyecto**
-📌 **El proyecto debe seguir la siguiente estructura**:
-
-```
-fastapi_project/
-│── app/
-│   ├── main.py          # Punto de entrada de la aplicación
-│   ├── routers/         # Carpeta para definir rutas separadas
-│   │   ├── users.py
-│   │   ├── products.py
-│   ├── models/          # Modelos de la base de datos
-│   │   ├── user.py
-│   │   ├── product.py
-│   ├── schemas/         # Validaciones con Pydantic
-│   │   ├── user.py
-│   │   ├── product.py
-│   ├── templates/       # Plantillas HTML con Jinja2
-│   │   ├── base.html
-│   │   ├── home.html
-│── requirements.txt     # Dependencias del proyecto
-│── .env                 # Variables de entorno
-│── README.md            # Documentación del proyecto
-```
-
----
-
 ## 🔧 3. Automatización del Formateo de Código
 
 Para asegurar que el código sigue las reglas de estilo, se recomienda el uso de herramientas de **formateo automático** y **linters**.
