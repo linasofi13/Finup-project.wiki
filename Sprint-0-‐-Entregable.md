@@ -378,7 +378,7 @@ La reunión se centró en discutir la transformación de un proceso muy manual (
 - ¿Qué arquitectura se espera o se debería utilizar para integrar este módulo en el sistema actual?
 - ¿Los archivos de Excel tienen un formato uniforme o varían según la fuente?
 
-**2. Reunión #2 - Planeación Sprint - Equipo **
+**2. Reunión #2 - Planeación Sprint - Equipo**
 
 - Grabación de la reunión: [Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%21i9t_IBQyGkKkK7N4Bl2iFo5Y-501cqBOg0YpVM9EFqhJU4BAuMi1SKj9ubUKsbxH&driveItemId=012KSXOWHBPWV5UOPBORBYQ3TIIDCSKKJI&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEeF9q9o54XRDiG5oQMUlKSgBeBTGLSc3FbQTARlZ-5x41g&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEeF9q9o54XRDiG5oQMUlKSgBeBTGLSc3FbQTARlZ-5x41g&iCalUid=040000008200e00074c5b7101a82e00800000000dde570488e7adb01000000000000000010000000525e8bf79166a543b5e283b6308ea1e0&threadId=19%3Ameeting_MWFkMDU0NTItMTdjNC00NDAxLTkyMjYtM2E5YTFjYWQ1MWIx%40thread.v2&organizerId=df668562-17e6-4717-841b-68f95b806f36&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=a5845f56-9db3-4029-baee-af920ef97c3c&threadType=Meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapChiclet)
 
