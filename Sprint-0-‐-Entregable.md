@@ -216,12 +216,9 @@ HUNF-003: Disponibilidad | Juan Diego Llorente (jdllorento) | - Se deben hacer c
 </body>
 </html>
 
----
 
 ## **5. Prototipos Iniciales**
-_(Por cada actividad identificada en el diagrama de procesos, presentar una pantalla del sistema)_
-- **Ejemplo:** Pantalla de registro de usuario, pantalla de carga de archivos, dashboard de reportes, etc.
-- **Herramientas recomendadas:** Figma, Adobe XD, Balsamiq
+Link Prototipos: [Enlace a Figma](https://www.figma.com/design/2CcD7WO9A1uSHC5vXvv3WM/FinUp?node-id=8121-2&t=0uyCOuALW1PW8HIq-1)
 
 ---
 
