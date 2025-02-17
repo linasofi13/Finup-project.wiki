@@ -405,7 +405,7 @@ Finalmente, se discutieron posibles acuerdos con la empresa, incluyendo derechos
 - ¿Cuántos usuarios manejará la aplicación y qué roles tendrán?
 - ¿Qué tecnologías deberíamos usar en el backend y frontend?
 
-**3. Reunión #3 - Equipo y Andrés **
+**3. Reunión #3 - Equipo y Andrés**
 
 - Grabación de la reunión: [Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%21bgIN9d-YOUqN7BqGp2ir3BfcDPty5IRAtPE_JHAx5zXiKD76FEUvS7ff7trGtrXl&driveItemId=01VJUD5YFEVI2XMATUJJCZKR6Y2GVMDUC4&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fjegarciag1_eafit_edu_co%2FEaSqNXYCdEpFlUfY0arB0FwBZ9nzMtN2uxOgANoTqI5jQQ&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2Fpersonal%2Fjegarciag1_eafit_edu_co%2FDocuments%2FGrabaciones%2FCall%2520with%2520Andres%2520and%25203%2520others-20250211_151651-Meeting%2520Recording.mp4%3Fweb%3D1&threadId=19%3A1a64b3536b3341428f72d97d02bab24b%40thread.v2&callId=a859b678-a1ce-4757-b32a-f3db84d22904&threadType=GroupChat&meetingType=Unknown&subType=RecapSharingLink_RecapCore)
 
