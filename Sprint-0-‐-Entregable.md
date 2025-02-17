@@ -336,7 +336,7 @@ La aplicación sigue el modelo Cliente-Servidor, donde el cliente interactúa co
 |-----------|------------|
 | **Lenguaje de Programación** | Python |
 | **Base de Datos** | MySQL |
-| **Frameworks** | *[Especificar Frameworks]* |
+| **Frameworks** | FastAPI, Angular/React |
 
 📌 *Nota: Se debe definir qué frameworks serán utilizados para la implementación.*
 
