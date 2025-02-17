@@ -138,11 +138,83 @@ Adaptive Insights es un software de*gestión financiera y planificación estrat�
 ---
 
 ## **4. Sprint Backlog**
-_(Especificar las historias de usuario asignadas al Sprint 1 con detalles)_
-- **Criterios de aceptación**
-- **Responsable de cada historia**
-- **Tareas necesarias para su implementación**
-- **Estimación de esfuerzo**
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+<hr>
+<h2><strong>📌 Sprint 1</strong></h2>
+<h3><strong>📌 Épica: Gestión de Proveedores y Comparación de Costos</strong></h3>
+<p>💼 <strong>Objetivo:</strong> Administrar proveedores y comparar costos de contratación.</p>
+
+Historia de Usuario | Responsable | Criterios de Aceptación | Tareas Necesarias | Estimación de Esfuerzo
+-- | -- | -- | -- | --
+HU-002: Comparación de costos de proveedores | Lina Ballesteros (linasofi13) | - Permitir registrar y actualizar información de proveedores con roles, costos y ubicación.  - Vista de comparación de precios entre proveedores.  - Generar alertas si un proveedor cobra 20-30% más que el promedio. | 1. Crear formulario de registro de proveedores.  2. Implementar comparación de precios por rol.  3. Generar alertas automáticas por sobrecostos. | 5 puntos
+HU-008: Registro de proveedores | Juan Esteban García (Juanstevan1) | - Permitir agregar, actualizar y eliminar proveedores.  - Validar duplicados.  - Registrar historial de precios de cada proveedor. | 1. Implementar CRUD de proveedores.  2. Validar entradas duplicadas.  3. Diseñar historial de precios. | 4 puntos
+HU-007: Alertas de sobrecostos de proveedores | Juan Diego Llorente (jdllorento) | - Alertar si un proveedor cobra 25% más que el promedio.  - Notificaciones en la plataforma y por correo.  - Opción para justificar costos. | 1. Implementar cálculo de sobrecostos.  2. Generar alertas en UI y emails.  3. Agregar campo para justificación. | 3 puntos
+HU-009: Generación de informes de costos de proveedores por ubicación |  David Grisales (dgrisalesp) | - Generar reportes comparativos de costos por país y rol.  - Calcular variación porcentual.  - Exportar en Excel/PDF. | 1. Extraer datos de proveedores.  2. Crear reportes dinámicos.  3. Implementar exportación en formatos. | 6 puntos
+HU-013: Identificación de roles más demandados y sugerencia de proveedores óptimos | Lina Ballesteros (linasofi13) | - Mostrar roles más usados en orden.  - Listar proveedores óptimos por rol según precios. | 1. Consultar datos históricos de demanda de roles.  2. Implementar ranking de proveedores por costo.  3. Diseñar vista de sugerencias. | 4 puntos
+
+
+<html>
+<body>
+<hr>
+<h3><strong>📌 Épica: Administración de Roles y Estructura de Personal</strong></h3>
+<p>💼 <strong>Objetivo:</strong> Definir roles dentro de las EVCs y organizar la distribución del talento.</p>
+
+Historia de Usuario | Responsable | Criterios de Aceptación | Tareas Necesarias | Estimación de Esfuerzo
+-- | -- | -- | -- | --
+HU-006: Creación y modificación de roles dentro de cada EVC | Lina Ballesteros (linasofi13) | - Permitir definir y modificar roles dentro de las EVCs. | 1. Crear base de datos para roles.  2. Implementar lógica de permisos.  3. Diseñar interfaz de administración. | 4 puntos
+HU-010: Organización jerárquica de los grupos de personal | Juan Diego Llorente (jdllorento) | - Vista con entornos de trabajo.  - Visualización de EVCs dentro de cada entorno.  - Vista de empleados dentro de cada EVC. | 1. Diseñar estructura jerárquica.  2. Implementar navegación entre jerarquías.  3. Desarrollar interfaz visual. | 5 puntos
+HU-015: Agregar fechas de inicio y fin a la contratación de roles de proveedores | Juan Esteban García (Juanstevan1) | - Base de datos con fecha de inicio y fin de contratos.  - Implementar cálculo automático de fecha fin. | 1. Modificar base de datos de roles contratados.  2. Agregar lógica de cálculo de fechas.  3. Ajustar vistas para mostrar fechas. | 3 puntos
+HU-016: Permitir que el administrador cambie el estado de una EVC de "Asignada" a "Cancelada" | David Grisales (dgrisalesp) | - Botón en la UI para cambiar estado de EVCs.  - Solo el administrador puede realizar cambios.  - Requiere confirmación con contraseña. | 1. Agregar campo de estado en base de datos.  2. Implementar restricción de permisos.  3. Diseñar interfaz de confirmación. | 4 puntos
+
+
+<hr>
+</body>
+</html>
+
+
+<h2><strong>📌 Sprint 2</strong></h2>
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h3><strong>📌 Épica: Gestión y Carga de Datos Presupuestarios</strong></h3>
+<p>💼 <strong>Objetivo:</strong> Subir y gestionar información presupuestaria para su análisis y control.</p>
+
+Historia de Usuario | Responsable | Criterios de Aceptación | Tareas Necesarias | Estimación de Esfuerzo
+-- | -- | -- | -- | --
+HU-001: Subida de archivos con información presupuestaria histórica | Lina Ballesteros (linasofi13) | - Permitir la carga de archivos en formatos CSV y Excel.  - Validación automática de estructura de datos.  - Confirmación de datos antes de guardar en la base. | 1. Implementar servicio de carga de archivos.  2. Crear validaciones automáticas.  3. Agregar vista previa de datos antes de guardar. | 5 puntos
+HU-011: Historial de archivos cargados | Juan Esteban García (Juanstevan1) | - Mostrar un listado de archivos cargados con fecha y usuario responsable.  - Opción de descargar versiones anteriores.  - Registro de cambios en los datos. | 1. Crear base de datos para almacenamiento de archivos.  2. Implementar vista de historial.  3. Permitir descargas y comparación de versiones. | 4 puntos
+HU-005: Visualización de tendencias de asignación presupuestaria y gastos históricos | Juan Diego Llorente (jdllorento) | - Generar gráficos de evolución del presupuesto por trimestre.  - Comparación entre diferentes años fiscales.  - Filtros por categoría de gasto. | 1. Conectar datos a librerías gráficas.  2. Implementar filtros dinámicos.  3. Diseñar interfaz visual. | 6 puntos
+HUNF-005: Manejo de Información | David Grisales (dgrisalesp) | - Garantizar integridad de datos al cargar y actualizar información.  - Mecanismo de rollback en caso de error. | 1. Implementar transacciones en base de datos.  2. Crear logs de cambios.  3. Habilitar opción de restauración. | 4 puntos
+
+
+<hr>
+</body>
+</html>
+
+<h2><strong>📌 Sprint 3</strong></h2>
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+<hr>
+<h3><strong>📌 Épica: Asignación y Administración de Presupuesto</strong></h3>
+<p>💼 <strong>Objetivo:</strong> Gestionar la distribución presupuestaria y hacer seguimiento del gasto.</p>
+
+Historia de Usuario | Responsable | Criterios de Aceptación | Tareas Necesarias | Estimación de Esfuerzo
+-- | -- | -- | -- | --
+HU-004: Distribución del presupuesto | Juan Diego Llorente (jdllorento) | - El sistema debe permitir asignar un monto específico del presupuesto a cada EVC y Q.  - Se debe poder visualizar el monto total asignado y el saldo restante en el presupuesto.  - Se deben registrar comentarios sobre la asignación para justificar los cambios.  - Si un EVC ha solicitado un monto superior al promedio histórico, el sistema debe alertar al usuario. | 1. Implementar base de datos para registro de asignaciones.  2. Desarrollar lógica para validaciones de presupuesto.  3. Agregar notificaciones y alertas en la interfaz. | 5 puntos
+HU-003: Visualización de reportes de asignación vs. gasto | Juan Esteban García (Juanstevan1) | - El sistema debe mostrar un dashboard con la asignación presupuestaria y el gasto real.  - Se deben utilizar colores (rojo, amarillo, verde) para indicar niveles de gasto según el presupuesto asignado.  - Se debe poder filtrar la información por EVC y periodo (Q, año).  - Debe haber una alerta automática si un EVC ha gastado más del 70% de su presupuesto antes de la mitad del Q. | 1. Implementar panel de visualización de reportes.  2. Aplicar filtros por periodo y EVC.  3. Configurar alertas visuales e informes exportables. | 6 puntos
+HU-012: Alertas del uso del presupuesto de cada EVC | David Grisales (dgrisalesp) | - El sistema debe enviar alertas cuando el gasto de una EVC se esté acercando al máximo asignado.  - La visualización de las alertas debe ser intuitiva mediante notificaciones o recursos visuales. | 1. Implementar sistema de monitoreo de uso de presupuesto.  2. Crear mecanismo de alertas con notificaciones en tiempo real.  3. Integrar alertas en el dashboard de reportes. | 4 puntos
+HU-014: Análisis de eficiencia de las EVC para toma de decisiones | Lina Ballesteros (linasofi13) | - Implementar herramientas de análisis basados en indicadores de eficiencia que Bancolombia ya posee.  - Usar los valores del análisis y generar información visual (gráficas, indicadores) para facilitar la toma de decisiones. | 1. Definir métricas de eficiencia presupuestaria.  2. Desarrollar panel de análisis con indicadores clave.  3. Agregar recomendaciones automáticas basadas en datos. | 5 puntos
+HUNF-003: Disponibilidad | Juan Diego Llorente (jdllorento) | - Se deben hacer copias de seguridad automáticamente en la base de datos.  - En caso de no disponibilidad del aplicativo, se debe recuperar de manera rápida sin paralizar las actividades. | 1. Implementar sistema de backup automático.  2. Configurar recuperación ante fallos del sistema.  3. Realizar pruebas de carga y recuperación de datos. | 4 puntos
+
+
+<hr>
+</body>
+</html>
 
 ---
 
