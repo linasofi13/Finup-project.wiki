@@ -270,6 +270,8 @@ La aplicación sigue el modelo Cliente-Servidor, donde el cliente interactúa co
 
 📌 *Nota: Se debe definir qué frameworks serán utilizados para la implementación.*
 
+## 8. Diagrama de contenedores
+![ContainersDiagram3 drawio](https://github.com/user-attachments/assets/d4fa30fb-f0bf-4262-8cb4-60b34ac6d195)
 
 
 ---
