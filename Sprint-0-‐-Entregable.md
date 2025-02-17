@@ -19,7 +19,7 @@ Por lo anterior, la empresa busca una solución digital que automatice la carga 
 
 
 ### 1.3 Público Objetivo y Contexto  
-_(Listado del tipo de personas que usarán el sistema y su contexto de uso. Se recomienda un diagrama de contexto)_
+![Context Diagram (1)](https://github.com/user-attachments/assets/a4f530c4-b6e4-4302-988e-237f9091489a)
 
 ### 1.4 Descripción del Proceso de Interacción  
 
@@ -121,7 +121,11 @@ Adaptive Insights es un software de*gestión financiera y planificación estrat�
 
 ## **3. User Story Mapping y Backlog del Producto**
 ### 3.1 Story Mapping  
-_(Enlace a la plataforma donde se realizó el **Story Mapping** - Canva, Miro, etc.)_
+
+![Untitled](https://github.com/user-attachments/assets/f6bea5bb-5f23-4a7c-8ef3-6750a5ebc867)
+
+[Tablero de Miro](https://miro.com/welcomeonboard/UCtiUWVkNlVWTjJhak9qdys1bjVQWm1lTFpjV1IzZ2xFNEVNcFV3WmtqQXpVUzlCeFpoKzZnbms3aU92ZVg1NjZYVWJBbTFkWUhlcnY2VVc1S3dmODF2YWFlRWt0aUF1SjJUc0NzcWlNb0gydWZFTWpTRklZUW8wMzZwcE9YVE9hWWluRVAxeXRuUUgwWDl3Mk1qRGVRPT0hdjE=?share_link_id=141745179538)
+
 
 ### 3.2 Backlog del Producto  
 [Link Backlog](https://github.com/users/linasofi13/projects/2/views/1)
@@ -198,7 +202,7 @@ El sistema está diseñado inicialmente para soportar una carga moderada de usua
 - Aunque actualmente está pensado para una única región, se considera la posibilidad de expansión a múltiples regiones en el futuro.
 
 ## 4. Diagrama de Clases  
-_(Representación de los modelos de la aplicación - sin incluir controladores ni vistas)_
+![Integrado2 drawio](https://github.com/user-attachments/assets/202b6169-1c14-44df-a451-1c6594d88e16)
 
 ## 5. Diagrama de Componentes del Sistema  
 
