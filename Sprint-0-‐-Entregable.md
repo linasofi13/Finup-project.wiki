@@ -124,9 +124,12 @@ Adaptive Insights es un software de*gestión financiera y planificación estrat�
 _(Enlace a la plataforma donde se realizó el **Story Mapping** - Canva, Miro, etc.)_
 
 ### 3.2 Backlog del Producto  
-_(Captura de pantalla del backlog en la plataforma de gestión de proyectos)_
-- **Debe contener al menos 20 historias de usuario organizadas en épicas**
-- **Las historias no funcionales deben estar diferenciadas (HU NF)**
+[Link Backlog](https://github.com/users/linasofi13/projects/2/views/1)
+
+![image](https://github.com/user-attachments/assets/578364f7-ccba-4bf7-9abe-194b2e402a28)
+![image](https://github.com/user-attachments/assets/da96039c-639c-4930-872b-a868abaa3e0b)
+![image](https://github.com/user-attachments/assets/7a45682b-9054-4120-ab02-368eadbbc41a)
+![image](https://github.com/user-attachments/assets/69178f09-8243-4940-8ece-bc62cb2da14b)
 
 ---
 
