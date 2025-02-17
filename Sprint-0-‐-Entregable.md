@@ -349,7 +349,49 @@ Uno de los puntos clave fue la estimación de cuántos usuarios utilizarán el s
 
 ![image](https://github.com/user-attachments/assets/261ab47b-21c8-400f-9e3f-9b01b44a430a)
 
+**Resumen de la reunión**:
+
+En la reunión se habló sobre la infraestructura como código, mencionando que en el banco utilizan una herramienta llamada Plexo. Se destacó la importancia de la seguridad en el manejo de sesión, mencionando Cognito como una opción, aunque también se consideran alternativas más económicas. Se enfatizó en la necesidad de usar Web Application Firewall para aplicaciones expuestas a internet, ya que la seguridad es una prioridad.
+
+En cuanto a tecnologías, en el backend utilizan Java con WebFlux para programación reactiva y en el frontend Angular con un enfoque reactivo. Para la base de datos, recomendaron PostgreSQL para evitar costos adicionales y aseguraron que debe estar normalizada hasta tercera forma normal. La arquitectura de desarrollo sigue el modelo de arquitectura limpia, basada en requisitos funcionales y no funcionales, con un enfoque en Domain-Driven Design (DDD) para estructurar mejor los desarrollos. También se recomendó el uso de herramientas como SonarQube en su versión gratuita para escaneo de vulnerabilidades y deuda técnica. Se trabaja con DevOps, asegurando que cada herramienta cumpla con un pilar dentro de la estrategia.
+
+Se resaltó la importancia de realizar pruebas de performance antes del despliegue, considerando factores como la disponibilidad de la aplicación y el número de usuarios concurrentes. En términos de arquitectura, se explicó que la estrategia está enfocada en microservicios y eventos, alejándose de los sistemas monolíticos. También se mencionó que el objetivo es estructurar la estrategia a través de APIs con una visión a futuro de Bank as a Service.
 
 
+**Preguntas**:
+- ¿Qué medidas de seguridad recomiendan para aplicaciones web expuestas al internet?
+- ¿Qué lenguajes y tecnologías utilizan en backend y frontend?
+- ¿Qué motor de base de datos recomiendan y por qué?
+- ¿Manejan una arquitectura monolítica o microservicios?
+
+**4. Reunión #4. Equipo, Andrés y Profe Liliana (Presentación Sprint 0)**
+
+- Grabación de la reunión: [Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%217mNGXCs4VUO_YesrlXV8zZkFjXZQYC9DrVSADsEeDj8wS0GmKBCITbHyF8zyAdpu&driveItemId=01I7QLMX6HI4WZH54UWFGYG4OCKFABZG77&sitePath=https%3A%2F%2Feafit.sharepoint.com%2Fsites%2FSection_ST0258_4389_2561%2FDocumentos+compartidos%2FGeneral%2FRecordings%2FPresentaci%C3%B3n+Sprint+0+%28revisar+descripci%C3%B3n+y+agenda+de+la+reuni%C3%B3n%29-20250212_154606-Grabaci%C3%B3n+de+la+reuni%C3%B3n.mp4%3Fweb%3D1&fileUrl=https%3A%2F%2Feafit.sharepoint.com%2Fsites%2FSection_ST0258_4389_2561%2FDocumentos%2520compartidos%2FGeneral%2FRecordings%2FPresentaci%25C3%25B3n%2520Sprint%25200%2520%28revisar%2520descripci%25C3%25B3n%2520y%2520agenda%2520de%2520la%2520reuni%25C3%25B3n%29-20250212_154606-Grabaci%25C3%25B3n%2520de%2520la%2520reuni%25C3%25B3n.mp4%3Fweb%3D1&iCalUid=040000008200e00074c5b7101a82e00800000000f12e6dcaaa7cdb01000000000000000010000000e5cdac11e00a024fadd5b7972f8b87ec&threadId=19%3AXTLXOMKHjkQF3PsGPPJ2NwRQ3TecdlR0NF_elXqCkOs1%40thread.tacv2&organizerId=8%3Aorgid%3Ad6b9d8f3-39ed-4d19-a7eb-841f3426ee22&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=06294030-df32-4952-8e16-3bd6f5893cf4&organizerGroupId=3dfb6634-c6a8-4540-8c08-6de5a12174c4&channelType=Standard&replyChainId=1739295091333&subType=RecapSharingLink_RecapCore)
+
+![image](https://github.com/user-attachments/assets/d16c580b-4ddf-4de5-8312-72fd295a9d96)
+
+**Resumen de la reunión**:
+
+La reunión trató sobre la presentación del Sprint 0 del proyecto asociado con Bancolombia Panamá. Se abordaron temas como la problemática identificada, la solución propuesta, funcionalidades principales, tecnologías a utilizar y el enfoque del equipo de trabajo.
+
+Se identificó que actualmente hay ineficiencia en la carga manual de datos, lo que dificulta la gestión de presupuesto y el seguimiento de cambios en precios de proveedores. La propuesta es un sistema web centralizado para consolidar la información y mejorar la gestión de equipos de valor continuo, asignando presupuestos y optimizando la administración de recursos.
+
+El sistema incluirá:
+
+- Un dashboard interactivo con métricas en tiempo real sobre presupuestos asignados y gastos.
+- Comparaciones y alertas automáticas para ayudar en la toma de decisiones.
+- Carga automática de datos para facilitar el manejo de documentos, facturas y contratos.
+- Módulo de proveedores con información detallada y posibilidad de carga masiva desde Excel.
+- Un sistema de analítica avanzada que permita hacer predicciones y recomendaciones sobre la asignación de presupuestos y proveedores.
+- En cuanto a tecnologías, se consideró React para el frontend, Python para análisis de datos y AWS para infraestructura en la nube. También se mencionó la importancia de adoptar una arquitectura flexible para manejar servicios de manera eficiente.
+
+Se destacó la necesidad de seguir la línea gráfica de Bancolombia, para lo cual se debía validar con el equipo de Mercadeo. Además, se propuso presentar la solución a un comité de tecnología interno.
+
+**Preguntas**:
+
+- ¿Cómo se puede integrar mejor la gestión documental dentro del sistema?
+- ¿Cuáles son los lineamientos gráficos que se deben seguir para la interfaz?
+- ¿Cómo podría la solución propuesta impactar en la eficiencia del trabajo de los equipos de valor continuo?
+- ¿Qué estrategias pueden mejorar la asignación de presupuesto basada en datos históricos?
 ---
 
