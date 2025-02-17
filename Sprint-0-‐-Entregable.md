@@ -220,9 +220,7 @@ HUNF-003: Disponibilidad | Juan Diego Llorente (jdllorento) | - Se deben hacer c
 ## **5. Prototipos Iniciales**
 Link Prototipos: [Enlace a Figma](https://www.figma.com/design/2CcD7WO9A1uSHC5vXvv3WM/FinUp?node-id=8121-2&t=0uyCOuALW1PW8HIq-1)
 
-## *Acuerdo de voluntades entre el grupo de estudiantes y su cliente*
 
-[Link Acuerdo Firmado](link)
 ---
 
 # **📌 Base de Arquitectura**
@@ -476,4 +474,8 @@ Se destacó la necesidad de seguir la línea gráfica de Bancolombia, para lo cu
 - ¿Cómo podría la solución propuesta impactar en la eficiencia del trabajo de los equipos de valor continuo?
 - ¿Qué estrategias pueden mejorar la asignación de presupuesto basada en datos históricos?
 ---
+
+## *Acuerdo de voluntades entre el grupo de estudiantes y su cliente*
+
+[Link Acuerdo Firmado](link)
 
