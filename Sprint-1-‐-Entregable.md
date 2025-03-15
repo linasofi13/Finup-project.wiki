@@ -296,6 +296,26 @@ La reunión se realiza por dudas del cliente con el acuerdo que se solicitó fir
 - ¿Cómo se manejará la retroalimentación y el seguimiento del proyecto con el equipo de Bancolombia?
 - ¿Es posible establecer una reunión semanal para mejorar la comunicación y resolver inquietudes más ágilmente?
 
+--------------------------------
+
+### 3. Reunión #3 - Seguimiento Sprint 1 - Equipo y Gestores
+
+Grabación de la reunión: [Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%217sa-te7CAU2bFSj847MFL5yk8hwDgOtBteTSxuSFVlebJH72UcUWTLIXS2emCPRG&driveItemId=01NUDYQDLD3ND3ODIRONHLMLF7BU4MUPIC&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fdagudelot_eafit_edu_co%2FEWPbR7cNEXNOtiy_DTjKPQIBOXfZghZKoORj8wyeF8b0-w&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fdagudelot_eafit_edu_co%2FEWPbR7cNEXNOtiy_DTjKPQIBOXfZghZKoORj8wyeF8b0-w&iCalUid=040000008200e00074c5b7101a82e008000000008ea7cdbf4d8cdb0100000000000000001000000042c8834024aba14f8169bc5bf85daa55&threadId=19%3Ameeting_YmNkMzMzM2ItYmNiMi00YTFmLWEyMGItNTI1ZDAwN2RhMzk0%40thread.v2&organizerId=729dfdf9-154a-4ca6-b383-3de872ed17d8&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=b16663dc-8169-417b-8979-1b63d0b3d6b7&threadType=Meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapChiclet)
+
+![image](https://github.com/user-attachments/assets/5227b5b4-b357-47cf-8ced-3bbbd7e59c6c)
+
+**Resumen de la Reunión** :
+
+La reunión tuvo como objetivo revisar el estado actual del proyecto, identificar posibles bloqueos y garantizar que todas las tareas asignadas en el backlog estuvieran bien distribuidas y en progreso. Se implementó una metodología de semáforo para visualizar el estado de cada tarea, diferenciando entre las completadas, en progreso y las que presentan dificultades. Se abordó la carga de aprendizaje con tecnologías como React y Spring Boot, reconociendo que algunos miembros del equipo tenían menor experiencia en estas áreas. También se discutieron estrategias para apoyarse mutuamente, compartir conocimientos y optimizar el manejo de repositorios en Git. Se reforzó el compromiso de acompañamiento por parte del equipo, asegurando que cualquier obstáculo que surja pueda ser reportado a tiempo para recibir apoyo. Además, se destacó la importancia de la retroalimentación continua y la comunicación fluida dentro del equipo.
+
+**Preguntas**
+- ¿Cómo ha sido el avance de las tareas en la última semana?
+- ¿Existen bloqueos o dificultades en la ejecución de las actividades?
+- ¿Todos los miembros del equipo se sienten cómodos con sus asignaciones?
+- ¿Cómo se está manejando la curva de aprendizaje con las tecnologías seleccionadas?
+- ¿Hay necesidad de ajustar las historias de usuario o modificar la planificación del backlog?
+- ¿De qué manera el equipo de apoyo puede intervenir para ayudar con cualquier dificultad?
+
 ---
 
 ## 🏆 **1.4 Primera versión del Plan de Negocios**  
