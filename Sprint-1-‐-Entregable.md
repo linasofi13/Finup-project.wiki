@@ -264,18 +264,20 @@ Para el próximo sprint se busca finalizar con criterios de aceptación pendient
 Grabación de la reunión: [Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%21i9t_IBQyGkKkK7N4Bl2iFo5Y-501cqBOg0YpVM9EFqhJU4BAuMi1SKj9ubUKsbxH&driveItemId=012KSXOWH3L2NSBRH27ZFLSZ72KPW5FHRH&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEftemyDE-v5KuWf6U-3SnicBYR-3ROx0zA-Op8A_sWZUqQ&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEftemyDE-v5KuWf6U-3SnicBYR-3ROx0zA-Op8A_sWZUqQ&iCalUid=040000008200e00074c5b7101a82e0080000000021cf7b1f188bdb01000000000000000010000000455233f5b4ce384d9929e844aaf1abbd&threadId=19%3Ameeting_NDQ5NzU1MTctMDhlYS00NmY2LWE0MDgtNmY2NTA4OWE1MGI3%40thread.v2&organizerId=df668562-17e6-4717-841b-68f95b806f36&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=1abe7cd1-0524-4664-9ea3-0f91dfdd01df&threadType=Meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapChiclet)
 
 ![image](https://github.com/user-attachments/assets/ba9f68b7-30aa-4ea7-a158-28479d83c5f8)
-**Resumen de la Reunión** :
+ - **Resumen de la Reunión** :
 
 La reunión se centró en revisar el progreso del Sprint 1, incluyendo la evaluación de tecnologías como FastAPI y React, la organización de los proveedores dentro del sistema y la necesidad de integrar pruebas unitarias en el desarrollo. Se discutieron ajustes en la planificación, identificando posibles cambios en el backlog y validando dependencias entre tareas. Además, se resaltó la importancia de estructurar correctamente la información de proveedores y garantizar que las funcionalidades críticas estuvieran alineadas con los objetivos del sprint.
 
-**Preguntas**:
+- **Preguntas**:
 - ¿Se debe continuar con FastAPI y React o considerar otras tecnologías?
 - ¿Cómo estructurar la información de proveedores dentro del sistema?
 - ¿Qué cambios se necesitan en la planificación inicial del sprint?
 - ¿Cómo se integrarán las pruebas unitarias en el flujo de desarrollo?
 - ¿Existen dependencias críticas entre las tareas del backlog que puedan afectar la entrega?
 
-2. Reunión #2 - Seguimiento Sprint 1 - Equipo y Andrés
+--------------------------------
+
+### 2. Reunión #2 - Seguimiento Sprint 1 - Equipo y Andrés
 
 Grabación de la reunión: [Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%21i9t_IBQyGkKkK7N4Bl2iFo5Y-501cqBOg0YpVM9EFqhJU4BAuMi1SKj9ubUKsbxH&driveItemId=012KSXOWEDS5IX5SIQ2JEIAF6WEEFXU7Q5&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEYOXUX7JENJIgBfWIQt6fh0BUI8ttCV5C0bUy2P7uv1Bng&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Flsballestm_eafit_edu_co%2FEYOXUX7JENJIgBfWIQt6fh0BUI8ttCV5C0bUy2P7uv1Bng&iCalUid=040000008200e00074c5b7101a82e00800000000f9c2f6098d92db01000000000000000010000000ced8b6d16ea844439ad5328115eae430&threadId=19%3Ameeting_MTdiMjdkNDAtNDAyMC00ZDc0LTkyZTYtYzM5NGRiY2MwZDZj%40thread.v2&organizerId=df668562-17e6-4717-841b-68f95b806f36&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=f5e46076-3fb1-42b1-a96b-8e1c736a718b&threadType=Meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapChiclet)
 
