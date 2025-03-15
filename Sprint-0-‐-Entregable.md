@@ -132,8 +132,6 @@ Adaptive Insights es un software de*gestión financiera y planificación estrat�
 
 ![image](https://github.com/user-attachments/assets/578364f7-ccba-4bf7-9abe-194b2e402a28)
 ![image](https://github.com/user-attachments/assets/da96039c-639c-4930-872b-a868abaa3e0b)
-![image](https://github.com/user-attachments/assets/7a45682b-9054-4120-ab02-368eadbbc41a)
-![image](https://github.com/user-attachments/assets/69178f09-8243-4940-8ece-bc62cb2da14b)
 
 ---
 
@@ -141,38 +139,128 @@ Adaptive Insights es un software de*gestión financiera y planificación estrat�
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment-->
+<html><head></head><body>
 <hr>
 <h2><strong>📌 Sprint 1</strong></h2>
-<h3><strong>📌 Épica: Gestión de Proveedores y Comparación de Costos</strong></h3>
-<p>💼 <strong>Objetivo:</strong> Administrar proveedores y comparar costos de contratación.</p>
 
-Historia de Usuario | Responsable | Criterios de Aceptación | Tareas Necesarias | Estimación de Esfuerzo
--- | -- | -- | -- | --
-HU-002: Comparación de costos de proveedores | Lina Ballesteros (linasofi13) | - Permitir registrar y actualizar información de proveedores con roles, costos y ubicación.  - Vista de comparación de precios entre proveedores.  - Generar alertas si un proveedor cobra 20-30% más que el promedio. | 1. Crear formulario de registro de proveedores.  2. Implementar comparación de precios por rol.  3. Generar alertas automáticas por sobrecostos. | 5 puntos
-HU-008: Registro de proveedores | Juan Esteban García (Juanstevan1) | - Permitir agregar, actualizar y eliminar proveedores.  - Validar duplicados.  - Registrar historial de precios de cada proveedor. | 1. Implementar CRUD de proveedores.  2. Validar entradas duplicadas.  3. Diseñar historial de precios. | 4 puntos
-HU-007: Alertas de sobrecostos de proveedores | Juan Diego Llorente (jdllorento) | - Alertar si un proveedor cobra 25% más que el promedio.  - Notificaciones en la plataforma y por correo.  - Opción para justificar costos. | 1. Implementar cálculo de sobrecostos.  2. Generar alertas en UI y emails.  3. Agregar campo para justificación. | 3 puntos
-HU-009: Generación de informes de costos de proveedores por ubicación |  David Grisales (dgrisalesp) | - Generar reportes comparativos de costos por país y rol.  - Calcular variación porcentual.  - Exportar en Excel/PDF. | 1. Extraer datos de proveedores.  2. Crear reportes dinámicos.  3. Implementar exportación en formatos. | 6 puntos
-HU-013: Identificación de roles más demandados y sugerencia de proveedores óptimos | Lina Ballesteros (linasofi13) | - Mostrar roles más usados en orden.  - Listar proveedores óptimos por rol según precios. | 1. Consultar datos históricos de demanda de roles.  2. Implementar ranking de proveedores por costo.  3. Diseñar vista de sugerencias. | 4 puntos
+<h3><strong>📌 Épica: Gestión y Carga de Datos Presupuestarios</strong></h3>
+<p>💼 <strong>Objetivo:</strong> Facilitar la carga, visualización y análisis de información presupuestaria.</p>
 
+<table>
+<thead>
+<tr>
+<th>Historia de Usuario</th>
+<th>Responsable</th>
+<th>Criterios de Aceptación</th>
+<th>Tareas Necesarias</th>
+<th>Estimación de Esfuerzo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HU-001: Subida de archivos con información presupuestaria histórica</td>
+<td>Lina Ballesteros (linasofi13)</td>
+<td>- Permitir la carga de archivos en formato `.xlsx` o `.xls`.<br>- Validar los datos antes de almacenarlos.<br>- Generar errores en caso de inconsistencias.<br>- Almacenar correctamente Año, Q, EVC, Monto y Comentarios.</td>
+<td>1. Implementar carga de archivos.<br>2. Validar estructura de datos.<br>3. Guardar información en BD.</td>
+<td>5 puntos</td>
+</tr>
+<tr>
+<td>HU-011: Historial de archivos cargados</td>
+<td>David Grisales (dgrisalesp)</td>
+<td>- Vista con historial de archivos subidos.<br>- Mostrar fecha, hora y usuario que realizó la carga.</td>
+<td>1. Implementar base de datos para historial.<br>2. Diseñar UI de historial de archivos.<br>3. Filtrar por usuario y fecha.</td>
+<td>3 puntos</td>
+</tr>
+<tr>
+<td>HU-005: Visualización de tendencias de asignación presupuestaria y gastos históricos</td>
+<td>Juan Diego Llorente (jdllorento)</td>
+<td>- Generar reportes históricos de asignación vs gasto.<br>- Mostrar tendencias de EVCs y proveedores.<br>- Exportar reportes en Excel/PDF.</td>
+<td>1. Implementar cálculos de tendencias.<br>2. Diseñar gráficos e indicadores.<br>3. Integrar exportación de reportes.</td>
+<td>6 puntos</td>
+</tr>
+<tr>
+<td>HUNF-005: Manejo de información</td>
+<td>Juan Esteban García (Juanstevan1)</td>
+<td>- Implementar herramientas de análisis con indicadores de eficiencia.<br>- Generar reportes visuales para facilitar la toma de decisiones.</td>
+<td>1. Definir métricas clave.<br>2. Implementar dashboards visuales.<br>3. Configurar filtros avanzados.</td>
+<td>6 puntos</td>
+</tr>
+<tr>
+<td>HUNF-002: Usabilidad</td>
+<td>Lina Ballesteros (linasofi13)</td>
+<td>- La interfaz debe ser clara y amigable.<br>- Implementar sidebar, header y footer.<br>- El tiempo de carga no debe superar 5 segundos.</td>
+<td>1. Diseñar layout base.<br>2. Optimizar carga de componentes.<br>3. Realizar pruebas de rendimiento.</td>
+<td>4 puntos</td>
+</tr>
+</tbody>
+</table>
 
-<html>
-<body>
 <hr>
-<h3><strong>📌 Épica: Administración de Roles y Estructura de Personal</strong></h3>
-<p>💼 <strong>Objetivo:</strong> Definir roles dentro de las EVCs y organizar la distribución del talento.</p>
 
-Historia de Usuario | Responsable | Criterios de Aceptación | Tareas Necesarias | Estimación de Esfuerzo
--- | -- | -- | -- | --
-HU-006: Creación y modificación de roles dentro de cada EVC | Lina Ballesteros (linasofi13) | - Permitir definir y modificar roles dentro de las EVCs. | 1. Crear base de datos para roles.  2. Implementar lógica de permisos.  3. Diseñar interfaz de administración. | 4 puntos
-HU-010: Organización jerárquica de los grupos de personal | Juan Diego Llorente (jdllorento) | - Vista con entornos de trabajo.  - Visualización de EVCs dentro de cada entorno.  - Vista de empleados dentro de cada EVC. | 1. Diseñar estructura jerárquica.  2. Implementar navegación entre jerarquías.  3. Desarrollar interfaz visual. | 5 puntos
-HU-015: Agregar fechas de inicio y fin a la contratación de roles de proveedores | Juan Esteban García (Juanstevan1) | - Base de datos con fecha de inicio y fin de contratos.  - Implementar cálculo automático de fecha fin. | 1. Modificar base de datos de roles contratados.  2. Agregar lógica de cálculo de fechas.  3. Ajustar vistas para mostrar fechas. | 3 puntos
-HU-016: Permitir que el administrador cambie el estado de una EVC de "Asignada" a "Cancelada" | David Grisales (dgrisalesp) | - Botón en la UI para cambiar estado de EVCs.  - Solo el administrador puede realizar cambios.  - Requiere confirmación con contraseña. | 1. Agregar campo de estado en base de datos.  2. Implementar restricción de permisos.  3. Diseñar interfaz de confirmación. | 4 puntos
+<h3><strong>📌 Épica: Gestión de Proveedores y Comparación de Costos</strong></h3>
+<p>💼 <strong>Objetivo:</strong> Administrar proveedores y optimizar costos de contratación.</p>
 
+<table>
+<thead>
+<tr>
+<th>Historia de Usuario</th>
+<th>Responsable</th>
+<th>Criterios de Aceptación</th>
+<th>Tareas Necesarias</th>
+<th>Estimación de Esfuerzo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HU-002: Comparación de costos de proveedores</td>
+<td>Lina Ballesteros (linasofi13)</td>
+<td>- Registrar y actualizar información de proveedores.<br>- Comparar precios entre distintos proveedores.<br>- Filtrar por rol, proveedor y país.</td>
+<td>1. Diseñar formulario de proveedores.<br>2. Implementar comparación de costos.<br>3. Integrar alertas automáticas.</td>
+<td>5 puntos</td>
+</tr>
+<tr>
+<td>HU-008: Registro de proveedores</td>
+<td>Juan Esteban García (Juanstevan1)</td>
+<td>- Permitir agregar, actualizar y eliminar proveedores.<br>- Validar duplicados.<br>- Registrar historial de costos.</td>
+<td>1. Implementar CRUD de proveedores.<br>2. Validar datos.<br>3. Diseñar UI de gestión.</td>
+<td>4 puntos</td>
+</tr>
+<tr>
+<td>HU-007: Gestión centralizada de documentos</td>
+<td>Juan Diego Llorente (jdllorento)</td>
+<td>- Sección para almacenar y visualizar documentos.<br>- Validación de formatos.<br>- Permitir eliminación y actualización.</td>
+<td>1. Implementar módulo de documentos.<br>2. Crear validación de archivos.<br>3. Diseñar UI.</td>
+<td>4 puntos</td>
+</tr>
+<tr>
+<td>HU-009: Registro de usuario en la plataforma</td>
+<td>David Grisales (dgrisalesp)</td>
+<td>- Formulario de registro con nombre, correo y contraseña.<br>- Validación de duplicados.<br>- Seguridad en contraseña.</td>
+<td>1. Crear formulario de registro.<br>2. Implementar autenticación.<br>3. Diseñar flujo de validación.</td>
+<td>4 puntos</td>
+</tr>
+<tr>
+<td>HU-013: Inicio de sesión en la plataforma</td>
+<td>Lina Ballesteros (linasofi13)</td>
+<td>- Formulario con correo y contraseña.<br>- Mensajes de error en fallos.<br>- Redirección al dashboard.</td>
+<td>1. Implementar autenticación.<br>2. Diseñar UI de login.<br>3. Configurar redirección.</td>
+<td>3 puntos</td>
+</tr>
+<tr>
+<td>HUNF-001: Seguridad</td>
+<td>Juan Diego Llorente (jdllorento)</td>
+<td>- Cifrado de datos sensibles.<br>- Configuración de red privada.</td>
+<td>1. Implementar cifrado de BD.<br>2. Configurar firewall.<br>3. Realizar pruebas de seguridad.</td>
+<td>5 puntos</td>
+</tr>
+</tbody>
+</table>
 
 <hr>
 </body>
 </html>
+
 
 
 <h2><strong>📌 Sprint 2</strong></h2>
