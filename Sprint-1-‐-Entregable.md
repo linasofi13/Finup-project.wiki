@@ -493,10 +493,50 @@ Se añadirán funcionalidades avanzadas, tales como análisis predictivo mediant
 - Optimización Continua y Despliegue:
 La plataforma se migrará a una arquitectura escalable basada en microservicios, implementando mecanismos de integración y despliegue continuo (CI/CD). Se establecerá un sistema de retroalimentación continua para recoger y analizar la experiencia del usuario, permitiendo iteraciones rápidas y mejoras basadas en métricas y sugerencias. Además, se desplegará la solución en un entorno accesible para que el Product Owner pueda interactuar de manera remota y validar la funcionalidad del sistema, asegurando así un crecimiento sostenible y adaptado a futuras necesidades.
 
-## 📌 **Implementación**  
-### Cronograma  
-### Hitos Clave  
-### Recursos Necesarios  
+## 📌 **Implementación**   
+
+### 📅 Cronograma  
+| Fase        | Descripción | Fecha Estimada |
+|-------------|------------|---------------|
+| 🛠️ Pruebas Internas | Validación y depuración del software. | Abril 2025 |
+| 📊 Versión Alfa | Implementación de carga de Excel y visualización de datos. | Mayo 2025 |
+| 🏢 Primera Empresa Piloto | Pruebas con la primera empresa cliente. | Junio 2025 |
+| ⚡ Optimización | Integración con tecnologías avanzadas (ej. AWS Cognito), mejoras de rendimiento y seguridad. | Julio 2025 |
+| 📈 Expansión | Modelo de pago, marketing y llegada a más empresas. | Agosto 2025 |
+
+### 🎯 Hitos Clave  
+1. **Definir la arquitectura del proyecto**  
+   - Entender el problema y la necesidad del cliente.  
+   - Identificar los recursos del equipo.  
+   - Establecer principios de desarrollo.  
+
+2. **Primera versión funcional**  
+   - Desarrollar y testear versiones preliminares.  
+   - Entregar una versión inicial utilizable por el cliente.  
+
+3. **Formalización con el cliente**  
+   - Organizar aspectos legales y firmar contrato.  
+
+4. **Optimización del software**  
+   - Investigación e integración de nuevas tecnologías.  
+   - Corrección de errores y mejora del rendimiento.  
+
+5. **Expansión a más empresas**  
+   - Refinamiento del producto para el mercado.  
+   - Estrategia de comercialización y promoción.  
+
+### 🛠️ Recursos Necesarios  
+- **Infraestructura Técnica**  
+  - 2-3 servidores en AWS para pruebas y producción.  
+  - Servicios de seguridad en la nube (ej. AWS Cognito).  
+  - Software de desarrollo (VS Code, Copilot, herramientas de IA).  
+- **Equipo y Operaciones**  
+  - Conexión a internet estable para desarrollo y consultas.  
+  - Retroalimentación constante del cliente para mejoras iterativas.  
+- **Aspectos Legales**  
+  - Acuerdo de confidencialidad y derechos sobre la solución desarrollada.  
+  - Registro de marca y protección de la información compartida por la empresa cliente.  
+  
 
 ## 📌 **Riesgos y Contingencias**  
 ### Análisis de Riesgos  
