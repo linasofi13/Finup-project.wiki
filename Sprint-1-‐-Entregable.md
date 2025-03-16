@@ -2,9 +2,33 @@
 ---
 
 ## 🏗 **1.1 Actualización de la Arquitectura**  
-- Descripción de los cambios realizados en la arquitectura respecto al sprint anterior.  
-- Diagramas actualizados (si aplica).  
-- Justificación de los cambios.  
+Para este sprint, seguimos el diseño de alto nivel definido en el sprint anterior, enfocado en desarrollar una página web que permita a los usuarios cargar información a través de archivos de Excel. Posteriormente, esta información será utilizada en herramientas de análisis de datos para mejorar la precisión en pronósticos, optimizar la asignación de presupuestos y detectar anomalías en los costos de los proveedores.
+
+No obstante, realizamos algunos cambios en las tecnologías seleccionadas para el desarrollo de la página web:
+
+| Categoría | Tecnología |
+|-----------|------------|
+| **Lenguaje de Programación** | Python |
+| **Base de Datos** |  _SQLAlchemy/PostgreSQL_ |
+| **Frameworks** | FastAPI, _NextJS/React_ |
+
+El cambio en la base de datos y en el ORM se realizó para facilitar la migración entre los diferentes miembros del equipo. Optamos por SQLAlchemy porque permite interactuar con la base de datos de manera más flexible y cambiar de PostgreSQL a MySQL con solo modificar unas líneas de configuración, lo que mejora la mantenibilidad y adaptabilidad del código.
+
+En cuanto a la adopción de Next.js, la decisión se tomó porque trabajar con React puro generaba ciertos problemas de dependencias. Next.js, al ser un framework basado en React, ofrece una estructura más organizada y opciones de configuración integradas que simplifican el desarrollo. Aunque su curva de aprendizaje es ligeramente más alta debido a sus características adicionales, sus ventajas en términos de optimización y facilidad de implementación justifican el cambio.
+
+![Entity_Relationship_Diagram 2](https://github.com/user-attachments/assets/f6e31f66-c846-4ec6-a0e1-25b922db4388)
+
+Realizamos los siguientes cambios para mejorar la coherencia y flexibilidad del sistema:  
+
+- **`name` en `country`**:  
+  Cambiamos este campo de **nullable** a **not null**, ya que no tenía sentido almacenar un país sin nombre. Mantenerlo como `NULL` solo representaría un desperdicio de espacio en la base de datos.  
+
+- **`description` en `evc`**:  
+  Modificamos este campo de **not null** a **nullable** para facilitar la creación de una EVC en el sistema sin necesidad de proporcionar una descripción de inmediato.  
+  Además, cambiamos su tipo de dato a **`TEXT`**, ya que es más adecuado cuando la longitud del contenido es variable y desconocida. Esto brinda mayor flexibilidad al registrar información sobre el proyecto que la EVC aborda.  
+
+- **`allocated_percentage`**:  
+  Lo establecimos como **nullable** porque no siempre se tiene certeza de si la asignación de presupuesto se realiza de inmediato. Para darle mayor libertad al usuario en la gestión de esta información, decidimos permitir valores `NULL`.  
 
 ---
 
