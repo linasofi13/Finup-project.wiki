@@ -414,8 +414,40 @@ Además, aunque la suite de Office o Google puede considerarse competencia en t�
 
 ## 📌 **Descripción del Negocio**  
 ### Historia y Antecedentes  
+Nuestra empresa nació con la motivación de reducir el riesgo operativo asociado a la carga manual de informes financieros en equipos de valor continuo. Detectamos que las empresas dependen de procesos manuales para cargar y analizar datos financieros, lo que no solo implica un alto riesgo operativo, sino también una limitación en la capacidad de realizar análisis avanzados y detectar tendencias.
+
+Como respuesta a esta problemática, desarrollamos un software capaz de cargar archivos Excel en una base de datos, permitiendo el análisis automatizado de los datos, la detección de anomalías en costos y la generación de informes más precisos.
+
+Desde su concepción, el proyecto ha alcanzado hitos importantes, como la formalización de la idea y el lanzamiento de un MVP funcional. Este MVP ya permite a los usuarios cargar archivos, visualizar gráficos y gestionar accesos mediante inicio y cierre de sesión.
+
+Nuestro equipo cuenta con experiencia relevante en automatización de procesos. En el pasado, uno de nuestros miembros desarrolló un software que transformaba automáticamente tablas en archivos PDF a Excel, reduciendo significativamente el tiempo y el riesgo operativo para una empresa. Además, una de nuestras integrantes ha trabajado en el sector de automatización durante más de un año, lo que aporta un conocimiento valioso al proyecto.
 ### Misión y Visión  
+#### Misión
+Brindar a las empresas una plataforma inteligente de análisis financiero que automatice la carga de informes, mejore la precisión en la asignación de presupuestos y detecte anomalías en costos. Buscamos optimizar la gestión financiera mediante herramientas de análisis de datos avanzadas, permitiendo a las empresas tomar decisiones más eficientes y estratégicas.
+#### Visión
+Para 2026, buscamos que Bancolombia haya implementado con éxito nuestra tecnología, permitiéndole gestionar sus recursos de manera eficiente, reducir costos operativos y optimizar el tiempo dedicado a la gestión financiera. Nuestra meta es que esta solución mejore la calidad del trabajo dentro de la empresa, automatizando procesos clave y facilitando la toma de decisiones basadas en datos precisos.
 ### Valores  
+
+Nuestros valores fundamentales guían nuestro trabajo y la forma en que interactuamos con nuestros clientes:  
+
+#### 🏆 Eficiencia  
+Nos enfocamos en maximizar el rendimiento de los procesos financieros, eliminando tareas manuales innecesarias y optimizando el tiempo de nuestros clientes.  
+
+#### 🔎 Responsabilidad  
+Nos comprometemos a desarrollar soluciones precisas y confiables que generen un impacto positivo en la gestión financiera de las empresas.  
+
+#### 📌 Disciplina  
+Mantenemos un enfoque riguroso en la calidad y mejora continua de nuestras soluciones.  
+
+#### 🚀 Innovación  
+Utilizamos las mejores tecnologías disponibles para crear soluciones modernas y efectivas que se adapten a las necesidades reales de nuestros clientes.  
+
+#### 🎯 Simplicidad y Minimalismo  
+Diseñamos herramientas intuitivas y eficientes, eliminando elementos innecesarios y asegurando que la experiencia del usuario sea clara y sencilla.  
+
+#### 🎧 Escucha Activa  
+Trabajamos de cerca con nuestros clientes para entender sus necesidades reales, asegurando que nuestras soluciones sean verdaderamente útiles y no simplemente lo que creemos que es correcto.  
+
 
 ## 📌 **Análisis del Mercado**  
 ### Investigación de Mercado  
