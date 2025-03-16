@@ -562,19 +562,32 @@ Se debe documentar la prueba de usabilidad sobre la interfaz de usuario y el pro
 
 ---
 
-## 🛠 **1.6 Diseño de Casos de Prueba Funcionales**  
-Para cada historia de usuario se deben diseñar y ejecutar casos de prueba.  
+## 🛠 **1.6 Diseño de Casos de Prueba Funcionales**
+Inicialmente se hacen casos de prueba sencillos para verificar el funcionamiento y la correcta definición de los modelos, durante estos tests se lanzan errores del tipo:
 
-- **Casos de prueba por historia de usuario**  
+![image](https://github.com/user-attachments/assets/0bf0a026-37d1-4c95-8091-a70db6ef84ce)
+![image](https://github.com/user-attachments/assets/6b2dcf7a-17a6-4ac1-8ff5-87050e38dbb0)
+
+Y similares, al ir solucionando cada uno se asegura que las tablas estén correctamente relacionadas
+
+- **Casos de prueba por historia de usuario**
   - Descripción de la historia de usuario  
   - Criterios de aceptación  
   - Casos de prueba (positivos y negativos)  
   - Datos de prueba utilizados  
   - Ambiente de prueba  
 
-- **Evidencia de ejecución**  
+  - HU-008: Registro de proveedores.
+  - Permitir agregar, actualizar y eliminar proveedores.
+  - Datos usados: Información genérica acorde con el campo al que pertenece.
+
+- **Evidencia de ejecución**
+
+![image](https://github.com/user-attachments/assets/5b962459-df38-48e1-b57c-6d506e384fbb)
+
+Resultados: Tests para crear, actualizar y eliminar proveedores pasados con éxito.
   - Resultados obtenidos  
-  - Errores encontrados y registrados en backlog  
+  - Errores encontrados y registrados en backlog
 
 ---
 
