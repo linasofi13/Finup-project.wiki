@@ -430,23 +430,17 @@ Para 2026, buscamos que Bancolombia haya implementado con éxito nuestra tecnolo
 
 Nuestros valores fundamentales guían nuestro trabajo y la forma en que interactuamos con nuestros clientes:  
 
-#### 🏆 Eficiencia  
-Nos enfocamos en maximizar el rendimiento de los procesos financieros, eliminando tareas manuales innecesarias y optimizando el tiempo de nuestros clientes.  
+- **Eficiencia:** nos enfocamos en maximizar el rendimiento de los procesos financieros, eliminando tareas manuales innecesarias y optimizando el tiempo de nuestros clientes.  
 
-#### 🔎 Responsabilidad  
-Nos comprometemos a desarrollar soluciones precisas y confiables que generen un impacto positivo en la gestión financiera de las empresas.  
+- **Responsabilidad:** nos comprometemos a desarrollar soluciones precisas y confiables que generen un impacto positivo en la gestión financiera de las empresas.  
 
-#### 📌 Disciplina  
-Mantenemos un enfoque riguroso en la calidad y mejora continua de nuestras soluciones.  
+- **Disciplina:** mantenemos un enfoque riguroso en la calidad y mejora continua de nuestras soluciones.  
 
-#### 🚀 Innovación  
-Utilizamos las mejores tecnologías disponibles para crear soluciones modernas y efectivas que se adapten a las necesidades reales de nuestros clientes.  
+- **Innovación:** utilizamos las mejores tecnologías disponibles para crear soluciones modernas y efectivas que se adapten a las necesidades reales de nuestros clientes.  
 
-#### 🎯 Simplicidad y Minimalismo  
-Diseñamos herramientas intuitivas y eficientes, eliminando elementos innecesarios y asegurando que la experiencia del usuario sea clara y sencilla.  
+- **Simplicidad y minimalismo:** diseñamos herramientas intuitivas y eficientes, eliminando elementos innecesarios y asegurando que la experiencia del usuario sea clara y sencilla.  
 
-#### 🎧 Escucha Activa  
-Trabajamos de cerca con nuestros clientes para entender sus necesidades reales, asegurando que nuestras soluciones sean verdaderamente útiles y no simplemente lo que creemos que es correcto.  
+- **Escucha activa:** trabajamos de cerca con nuestros clientes para entender sus necesidades reales, asegurando que nuestras soluciones sean verdaderamente útiles y no simplemente lo que creemos que es correcto.  
 
 
 ## 📌 **Análisis del Mercado**  
