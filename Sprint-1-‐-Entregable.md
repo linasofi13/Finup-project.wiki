@@ -401,10 +401,47 @@ Además, aunque la suite de Office o Google puede considerarse competencia en t�
 
 ## 📌 **Producto o Servicio**  
 ### Descripción del Producto/Servicio  
-Se trata de una plataforma web integral diseñada para centralizar y automatizar la gestión de capacidad y la asignación presupuestal en Bancolombia Panamá. La solución integra múltiples módulos: uno para el registro y comparación de proveedores, roles y costos; otro para la asignación y seguimiento de bolsas presupuestales; y un módulo de gestión documental que facilita la carga y validación de facturas y otros documentos. Además, incorpora dashboards interactivos y alertas automáticas que permiten visualizar, en tiempo real, los indicadores clave y las desviaciones presupuestales. Todo esto se desarrolla con altos estándares de seguridad y control de acceso, garantizando que la información se maneje de manera centralizada y se procese de forma eficiente.
 
-- Propuesta de Valor  
-- Ciclo de Vida del Producto  
+Se trata de una plataforma web integral diseñada para centralizar y automatizar la gestión de capacidad y la asignación presupuestal en Bancolombia Panamá. La solución se compone de múltiples módulos que trabajan de forma coordinada para optimizar los procesos internos, reduciendo la dependencia de métodos manuales y fragmentados (como hojas de Excel) y permitiendo un control y seguimiento precisos de la información financiera y operativa.  
+
+- **Módulo de Proveedores:**  
+  - Centraliza la información del talento humano disponible para la asignación de roles a los Equipos de Valor Continuo (EVC).  
+  - Permite operaciones de registro, actualización y carga masiva mediante hojas de cálculo, además de la exportación de datos e información general de los proveedores.  
+  - La información de este módulo se integra con el módulo de analítica para visualizar gráficos que muestran, por ejemplo, las empresas con mayor cantidad de talento, seguimiento de precios y comparaciones históricas de un proveedor.
+
+- **Módulo de EVCs (Equipos de Valor Continuo):**  
+  - Facilita la asignación y gestión de los equipos de valor continuo, permitiendo filtrar y asignar el talento específico proveniente del módulo de proveedores de acuerdo a métricas definidas.  
+  - Permite gestionar las entregas de valor de cada EVC y hacer seguimiento del desempeño y del gasto acumulado, utilizando información automatizada para determinar si se ha excedido el presupuesto asignado en cada cuatrimestre (Q), entre otras opciones.
+
+- **Módulo de Asignación Presupuestal:**  
+  - Permite la creación y control de bolsas de presupuesto, gestionando la asignación y registro de gastos en tiempo real.  
+  - Incorpora el uso de OCR para la lectura automática de facturas, lo que facilita la verificación del gasto acumulado hasta el momento y posibilita la generación de alertas en caso de desviaciones en el presupuesto.
+
+- **Módulo de Gestión Documental:**  
+  - Centraliza todos los archivos cargados por los usuarios, con información detallada como fecha de creación, tamaño y opciones de carga/descarga.  
+  - Funciona como un repositorio digital de documentación, donde se almacena información relevante (contratos, facturas, historiales, etc.) para facilitar auditorías y consultas futuras.
+
+- **Módulo de Analítica:**  
+  - Integra datos de proveedores, EVCs, asignación presupuestal y gestión documental para ofrecer dashboards interactivos y notificaciones automáticas.  
+  - Permite realizar comparaciones históricas, seguimiento de indicadores clave y visualización de tendencias que facilitan la toma de decisiones estratégicas en tiempo real.
+
+### Propuesta de Valor  
+La propuesta de valor se basa en transformar procesos manuales y dispersos en una solución digital integral que centraliza la información y automatiza la gestión de capacidad y presupuestos. Con esta plataforma no solo se reducen los errores operativos y mejoran la trazabilidad de los datos, sino que también se optimiza la asignación de recursos, permitiendo a Bancolombia Panamá tomar decisiones informadas y en tiempo real.
+
+El alcance de la solución es amplio: se busca implementar un sistema que unifique la información de proveedores, equipos de valor continuo (EVCs) y presupuestos en un único repositorio digital. Esto incluye la automatización de la carga y validación de datos, la gestión documental de contratos y facturas mediante OCR, y la generación de tableros interactivos que muestren comparaciones históricas y notificaciones automatizadas. Además, la plataforma buscar estar diseñada para integrarse de forma escalable con la arquitectura tecnológica existente de Bancolombia Panamá, aportando beneficios tanto a nivel operativo como estratégico.
+
+Implementar este sistema representa una excelente oportunidad para la entidad, ya que no solo agiliza procesos críticos, sino que también reduce costos y minimiza riesgos asociados a la gestión manual. Al centralizar y automatizar la información, la solución permite optimizar la asignación presupuestal y mejorar el seguimiento del desempeño de las EVCs, contribuyendo de manera significativa a la eficiencia y competitividad de Bancolombia Panamá en un entorno financiero cada vez más exigente. 
+
+### Ciclo de Vida del Producto  
+
+- MVP Inicial:
+Se desarrollará una versión funcional que automatice la carga, validación y procesamiento de datos. Esta fase integrará los módulos esenciales de proveedores, EVCs, asignación presupuestal, gestión documental y analítica básica, permitiendo establecer la base del sistema con altos estándares de seguridad y un acercamiento a la línea gráfica de Bancolombia Panamá.
+
+- Evolución y Expansión:
+Se añadirán funcionalidades avanzadas, tales como análisis predictivo mediante recomendaciones automatizadas, sistema de alertas y notificaciones, así como mejoras en los dashboards interactivos y notificaciones en tiempo real. Se optimizará la integración entre los módulos para mejorar la capacidad de filtrar y asignar talento específico a las EVCs, y se potenciará la automatización en el registro y análisis de gastos.
+
+- Optimización Continua y Despliegue:
+La plataforma se migrará a una arquitectura escalable basada en microservicios, implementando mecanismos de integración y despliegue continuo (CI/CD). Se establecerá un sistema de retroalimentación continua para recoger y analizar la experiencia del usuario, permitiendo iteraciones rápidas y mejoras basadas en métricas y sugerencias. Además, se desplegará la solución en un entorno accesible para que el Product Owner pueda interactuar de manera remota y validar la funcionalidad del sistema, asegurando así un crecimiento sostenible y adaptado a futuras necesidades.
 
 ## 📌 **Implementación**  
 ### Cronograma  
