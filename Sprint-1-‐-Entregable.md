@@ -498,44 +498,47 @@ La plataforma se migrará a una arquitectura escalable basada en microservicios,
 ### 📅 Cronograma  
 | Fase        | Descripción | Fecha Estimada |
 |-------------|------------|---------------|
-| 🛠️ Pruebas Internas | Validación y depuración del software. | Abril 2025 |
-| 📊 Versión Alfa | Implementación de carga de Excel y visualización de datos. | Mayo 2025 |
-| 🏢 Primera Empresa Piloto | Pruebas con la primera empresa cliente. | Junio 2025 |
-| ⚡ Optimización | Integración con tecnologías avanzadas (ej. AWS Cognito), mejoras de rendimiento y seguridad. | Julio 2025 |
-| 📈 Expansión | Modelo de pago, marketing y llegada a más empresas. | Agosto 2025 |
+| ✅ MVP (Producto Mínimo Viable) | Implementación base con diseño y funcionalidades esenciales. | Marzo 2025 |
+| 🔍 Pruebas con datos reales | Validación con datos de la empresa, análisis de tendencias y recomendaciones de presupuesto. | Abril 2025 |
+| ☁️ Migración a la nube y optimización | Despliegue en AWS o GCP con servicios accesibles, mejoras de rendimiento y ajustes finales. | Mayo 2025 |
+| 🚀 Lanzamiento oficial | Presentación de la versión estable y disponible para empresas. | Junio 2025 |
 
 ### 🎯 Hitos Clave  
-1. **Definir la arquitectura del proyecto**  
-   - Entender el problema y la necesidad del cliente.  
-   - Identificar los recursos del equipo.  
-   - Establecer principios de desarrollo.  
 
-2. **Primera versión funcional**  
-   - Desarrollar y testear versiones preliminares.  
-   - Entregar una versión inicial utilizable por el cliente.  
+#### 1️⃣ **MVP (Producto Mínimo Viable)**  
+   - Crear la plantilla base con el patrón de colores de Bancolombia.  
+   - Implementar funciones de carga de datos con datos dummies.  
+   - Desarrollar funcionalidades básicas de análisis de datos.  
+   - Validación inicial con el cliente.  
 
-3. **Formalización con el cliente**  
-   - Organizar aspectos legales y firmar contrato.  
+#### 2️⃣ **Primera versión funcional**  
+   - Implementación completa del análisis de datos.  
+   - Detección de anomalías en los datos.  
+   - Generación de sugerencias para asignación de presupuesto.  
+   - Despliegue superficial en web para pruebas.  
+   - Pruebas con datos reales de la empresa.  
+   - Validación del cliente.  
 
-4. **Optimización del software**  
-   - Investigación e integración de nuevas tecnologías.  
-   - Corrección de errores y mejora del rendimiento.  
+#### 3️⃣ **Migración y optimización**  
+   - Subida del sistema a AWS/GCP con costos optimizados.  
+   - Mejora del rendimiento y reducción del costo operativo.  
+   - Ajustes finales antes del lanzamiento.  
 
-5. **Expansión a más empresas**  
-   - Refinamiento del producto para el mercado.  
+#### 4️⃣ **Lanzamiento oficial**  
+   - Versión estable disponible para uso empresarial.  
    - Estrategia de comercialización y promoción.  
 
 ### 🛠️ Recursos Necesarios  
 - **Infraestructura Técnica**  
-  - 2-3 servidores en AWS para pruebas y producción.  
-  - Servicios de seguridad en la nube (ej. AWS Cognito).  
+  - 2-3 servidores en AWS/GCP con servicios accesibles.  
   - Software de desarrollo (VS Code, Copilot, herramientas de IA).  
 - **Equipo y Operaciones**  
-  - Conexión a internet estable para desarrollo y consultas.  
+  - Conexión a internet estable para desarrollo y pruebas.  
   - Retroalimentación constante del cliente para mejoras iterativas.  
 - **Aspectos Legales**  
-  - Acuerdo de confidencialidad y derechos sobre la solución desarrollada.  
-  - Registro de marca y protección de la información compartida por la empresa cliente.  
+  - Acuerdo de confidencialidad y protección de la información compartida.  
+  - Registro de marca y derechos sobre la solución desarrollada.  
+
   
 
 ## 📌 **Riesgos y Contingencias**  
