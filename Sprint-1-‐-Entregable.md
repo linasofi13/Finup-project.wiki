@@ -388,30 +388,32 @@ Además, aunque la suite de Office o Google puede considerarse competencia en t�
 * Implementar un programa de capacitación y creación de documentación integral (manuales de usuario, guías de procesos) para promover la adopción y el uso efectivo de la solución en la organización.
 * Establecer indicadores clave de desempeño (KPIs) y métricas de éxito, que permitan monitorear el impacto del sistema en la optimización de la asignación presupuestal y la gestión de capacidad.
 
-### 📌 **Descripción del Negocio**  
-- Historia y Antecedentes  
-- Misión y Visión  
-- Valores  
+## 📌 **Descripción del Negocio**  
+### Historia y Antecedentes  
+### Misión y Visión  
+### Valores  
 
-### 📌 **Análisis del Mercado**  
-- Investigación de Mercado  
-- Segmentación del Mercado  
-- Clientes Objetivo  
-- Análisis de Competencia  
+## 📌 **Análisis del Mercado**  
+### Investigación de Mercado  
+### Segmentación del Mercado  
+### Clientes Objetivo  
+### Análisis de Competencia  
 
-### 📌 **Producto o Servicio**  
-- Descripción del Producto/Servicio  
+## 📌 **Producto o Servicio**  
+### Descripción del Producto/Servicio  
+Se trata de una plataforma web integral diseñada para centralizar y automatizar la gestión de capacidad y la asignación presupuestal en Bancolombia Panamá. La solución integra múltiples módulos: uno para el registro y comparación de proveedores, roles y costos; otro para la asignación y seguimiento de bolsas presupuestales; y un módulo de gestión documental que facilita la carga y validación de facturas y otros documentos. Además, incorpora dashboards interactivos y alertas automáticas que permiten visualizar, en tiempo real, los indicadores clave y las desviaciones presupuestales. Todo esto se desarrolla con altos estándares de seguridad y control de acceso, garantizando que la información se maneje de manera centralizada y se procese de forma eficiente.
+
 - Propuesta de Valor  
 - Ciclo de Vida del Producto  
 
-### 📌 **Implementación**  
-- Cronograma  
-- Hitos Clave  
-- Recursos Necesarios  
+## 📌 **Implementación**  
+### Cronograma  
+### Hitos Clave  
+### Recursos Necesarios  
 
-### 📌 **Riesgos y Contingencias**  
-- Análisis de Riesgos  
-- Estrategias de Contingencia  
+## 📌 **Riesgos y Contingencias**  
+### Análisis de Riesgos  
+### Estrategias de Contingencia  
 
 ---
 
