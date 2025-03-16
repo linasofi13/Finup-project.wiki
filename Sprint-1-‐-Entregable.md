@@ -318,14 +318,75 @@ La reunión tuvo como objetivo revisar el estado actual del proyecto, identifica
 
 ---
 
-## 🏆 **1.4 Primera versión del Plan de Negocios**  
-### 📌 **Resumen Ejecutivo**  
-- Descripción del Negocio  
-- Fundadores/Equipo de Gestión  
-- Productos/Servicios  
-- Mercado Objetivo  
-- Competencia  
-- Objetivos a Corto y Largo Plazo  
+# 🏆 **1.4 Primera versión del Plan de Negocios**  
+## 📌 **Resumen Ejecutivo**  
+## Descripción del Negocio  
+Bancolombia Panamá enfrenta un proceso manual y fragmentado en la gestión de la capacidad y la asignación presupuestal de sus Equipos de Valor Continuo. Actualmente, la información se maneja a través de hojas de Excel y otros métodos manuales, lo que genera costos operativos, sobrecarga para la persona encargada y una limitada trazabilidad en la información financiera. La solución propuesta consiste en desarrollar una plataforma web que automatice la carga, validación y procesamiento de datos, permitiendo generar reportes interactivos, comparaciones históricas y alertas para identificar desviaciones en el presupuesto, optimizando la toma de decisiones. Además, esta plataforma centralizará la información proveniente de múltiples fuentes, integrándola en un repositorio único y accesible en tiempo real. Esto busca reducir significativamente los tiempos de procesamiento, minimizar los costos operativos y dar mayor precisión de los datos, lo que permitirá a los responsables dentro del proceso tomar decisiones informadas y basadas en datos actualizados, fortaleciendo la capacidad de respuesta ante cambios en el entorno financiero y asegurando una asignación óptima de los recursos.
+
+### Fundadores/Equipo de Gestión  
+
+El proyecto es realizado por estudiantes de Ingeniería de Sistemas de séptimo semestre de la Universidad EAFIT, en el marco del curso Proyecto Integrador 2 en un escenario real de colaboración con Bancolombia Panamá. Todo el equipo cuenta con al menos dos años de experiencia trabajando con Python, uno de los lenguajes clave que se utilizarán en el backend.  
+
+- **Lina Ballesteros**  
+  - Actúa como Scrum Master y responsable de la experiencia de usuario (UX-UI).  
+  - Ha liderado diferentes proyectos y aporta un sólido conocimiento en metodologías ágiles y mejora continua.
+
+- **David Grisales**  
+  - Encargado de definir la arquitectura y escalabilidad del sistema.  
+  - Posee amplio conocimiento en el diseño de sistemas y en la automatización de procesos, experiencia aplicada a lo largo de su carrera.
+
+- **Juan Diego Llorente**  
+  - A cargo de las pruebas y el aseguramiento de la calidad del sistema.  
+  - Destaca por su capacidad para aprender rápidamente y adaptarse a nuevos desafíos como tester.
+
+- **Juan Esteban García**  
+  - Responsable del desarrollo e integración técnica de la solución.  
+  - Ha desarrollado proyectos previos utilizando estrategias de programación modernas, lo que refuerza la solidez técnica del equipo.
+
+- **Andrés Felipe Álvarez**  
+  - En su rol de Product Owner, canaliza los requerimientos del cliente y asegura que la solución se alinee con las necesidades reales de Bancolombia Panamá.
+
+Además, el equipo se caracteriza por un fuerte trabajo en equipo, liderazgo y comunicación efectiva. Varios integrantes ya han colaborado en proyectos previos, lo que facilita la integración y el desarrollo coherente de la solución, especialmente en el uso de frameworks como FastAPI y React/Next.js. Esto se refleja tanto en la parte técnica como en el desarrollo de la propuesta de valor, donde se aplican prácticas de ingeniería de software y metodologías ágiles para garantizar que la solución sea robusta, escalable y completamente alineada con las necesidades del cliente.
+
+### Productos/Servicios 
+
+La plataforma propuesta integra múltiples módulos que abordan de forma integral la gestión de capacidad y presupuestal. Se incluye un módulo para el registro y comparación de proveedores, roles y costos, el cual permite identificar oportunidades de optimización en la contratación y gestión del talento. Además, se desarrolla un módulo de asignación presupuestal que facilita la creación y control de bolsas de presupuesto, el registro de gastos y la generación de informes financieros, permitiendo un seguimiento detallado y en tiempo real. Teniendo en cuenta lo anterior, la solución que se quiere implementar se destaca por centralizar toda la información en un único sistema, buscando garantizar la seguridad y la consistencia de la información. Además, se implementa un sistema de analítica con dashboards interactivos y alertas automáticas, junto con una función de gestión documental que permite la carga y validación de facturas y otros documentos.
+
+Esta propuesta es innovadora y diferenciada, ya que, a diferencia de otras soluciones en el mercado, no solo centraliza la información sino que la integra de manera personalizada y adaptada a las necesidades específicas del cliente, por ejemplo, en el uso de tecnologías emergentes como OCR, análisis de datos y sistemas de notificaciones para mejorar el proceso de gestión, haciéndolo cada vez más inteligente y facilitando la toma de decisiones basadas en datos precisos y actualizados. Esto permite a Bancolombia Panamá optimizar sus procesos operativos y financieros, reduciendo significativamente los costos y tiempos asociados a la gestión manual. 
+
+### Mercado Objetivo  
+
+Bancolombia Panamá es una de las principales instituciones financieras en la región, perteneciente al grupo Bancolombia, reconocido por su sólida trayectoria en el sector bancario y su compromiso con la innovación y la transformación digital. En Panamá, la entidad se destaca por ofrecer una amplia gama de productos y servicios financieros que responden tanto a clientes corporativos como individuales, promoviendo el desarrollo económico local y regional. En el contexto de este proyecto, el enfoque se dirige específicamente a la persona encargada de optimizar los procesos de capacidad y asignación presupuestal, Mayra Alejandra Zamora Chan, analista de proyectos en Bancolombia Panamá.
+
+La función de Mayra como analista de proyectos en Bancolombia Panamá es asignar el presupuesto a las EVC en función del talento disponible que ofrecen los proveedores. Para ello, revisa y consolida la información proveniente de diversas fuentes, como hojas de Excel y otros registros, estableciendo criterios claros para la validación de estos procesos. Con base en estos datos, Mayra define los requerimientos funcionales para la toma de decisiones informadas y busca que la implementación de la solución digital de este proyecto centralice la información, mejore la trazabilidad y optimice la asignación de recursos de acuerdo con la capacidad y calidad del talento disponible.
+
+### Competencia  
+
+En investigaciones previas se identificaron antecedentes de soluciones que abordan aspectos de la gestión de gastos y presupuestos, tales como Tickelia, Prophix y Workday Adaptive Planning. Estas herramientas han sido desarrolladas para gestionar gastos empresariales o para la planificación financiera a gran escala. Sin embargo, ninguna de ellas integra de forma completa la centralización de datos, la administración de capacidad y la asignación presupuestal enfocada en Equipos de Valor Continuo. Tickelia se centra en la digitalización de procesos contables y Prophix en la planificación de centros de costos, Workday Adaptive Planning ofrece dashboards avanzados pero sin módulos específicos para el manejo integral de proveedores y la asignación de talento.
+
+Además, aunque la suite de Office o Google puede considerarse competencia en términos de gestión documental y procesamiento de datos, estas aplicaciones no reflejan todas las reglas del negocio. Tal como se encuentran actualmente, requieren la revisión manual de numerosos documentos y hojas de cálculo, lo que implica una fragmentación de la información y un proceso ineficiente. Esta diferenciación resalta la novedad de nuestra propuesta, que utiliza tecnologías emergentes como OCR, análisis de datos en tiempo real y sistemas de notificaciones automatizadas, permitiendo una solución personalizada y alineada con las necesidades específicas de Bancolombia Panamá.
+
+### Objetivos a Corto y Largo Plazo  
+
+**Objetivos a Corto Plazo**:
+* Desarrollar prototipos de baja fidelidad para obtener retroalimentación temprana, lo que permitirá ajustar la propuesta de valor y mejorar la solución antes de avanzar en el desarrollo completo.
+* Desarrollar un MVP funcional que integre módulos clave para la gestión de proveedores, administración de EVC, gestión documental y asignación presupuestal, automatizando la carga, validación y procesamiento de datos desde diversas fuentes.
+* Incorporar funcionalidades esenciales de seguridad y control de acceso desde el inicio.
+* Definir roles y responsabilidades claras dentro del equipo, asegurando que cada integrante sepa cuáles son sus tareas y cómo contribuir al objetivo común, fortaleciendo el trabajo en equipo y la comunicación.
+* Implementar la aplicación como una solución local, de modo que el Product Owner ofrezca retroalimentación visual para evaluar la interfaz y funcionalidades.
+* Adoptar un acercamiento a la línea gráfica de Bancolombia Panamá para asegurar coherencia visual y alineación con la identidad del cliente.
+* Implementar acciones automatizadas mediante GitHub Actions para mejorar las buenas prácticas de desarrollo, pruebas y despliegue, garantizando una integración continua y una mayor calidad del código.
+
+**Objetivos a Largo Plazo**:
+* Evolucionar hacia un sistema robusto y escalable mediante la integración orquestada de todos los módulos desarrollados.
+* Incorporar tecnologías emergentes, como inteligencia artificial para análisis predictivo y recomendaciones automatizadas, y OCR para optimizar la gestión documental.
+* Desarrollar un módulo de Business Intelligence que ofrezca dashboards interactivos y notificaciones automáticas en tiempo real para facilitar la toma de decisiones estratégicas.
+* Fortalecer los estándares de seguridad y garantizar la trazabilidad de la información, adaptándose a futuros crecimientos en usuarios y transacciones.
+* Desplegar la solución en un entorno accesible para que el Product Owner pueda interactuar con ella y validar la funcionalidad del sistema de manera remota.
+* Establecer mecanismos de integración y despliegue continuo (CI/CD) para asegurar la rápida y segura incorporación de nuevas funcionalidades y actualizaciones.
+* Implementar un sistema de retroalimentación continua que permita recoger y analizar la experiencia del usuario final, facilitando iteraciones rápidas basadas en sugerencias y métricas de uso.
+* Implementar un programa de capacitación y creación de documentación integral (manuales de usuario, guías de procesos) para promover la adopción y el uso efectivo de la solución en la organización.
+* Establecer indicadores clave de desempeño (KPIs) y métricas de éxito, que permitan monitorear el impacto del sistema en la optimización de la asignación presupuestal y la gestión de capacidad.
 
 ### 📌 **Descripción del Negocio**  
 - Historia y Antecedentes  
