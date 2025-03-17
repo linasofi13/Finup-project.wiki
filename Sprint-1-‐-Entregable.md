@@ -547,18 +547,71 @@ La plataforma se migrará a una arquitectura escalable basada en microservicios,
 
 ---
 
-## 🔍 **1.5 Pruebas de Usabilidad**  
-Se debe documentar la prueba de usabilidad sobre la interfaz de usuario y el prototipo funcional o semifuncional.
+## 🔍 **1.5 Prototipos Iniciales**  
+A continuación se presentan los prototipos iniciales desarrollados para la solución, donde se destacan las principales interfaces y funcionalidades:
 
-- **Prototipo Funcional / Semifuncional**  
-  - Enlace al prototipo  
-  - Descripción de las funcionalidades clave  
-  - Evidencias de pruebas realizadas  
+- ### Prototipo General del Home
+  ![screencapture-localhost-3000-2025-03-16-16_28_38](https://github.com/user-attachments/assets/79d14c99-a69c-4719-a1a5-181a29e5c6fc)
+  - **Descripción de las funcionalidades clave:**  
+    La interfaz principal del Home permite al usuario acceder al sistema mediante el login, visualizar el dashboard interactivo y navegar a los distintos módulos: proveedores, EVC, asignación presupuestal y gestión documental. Cada módulo presenta información consolidada y opciones para realizar operaciones clave, como registro y actualización de datos, carga masiva y exportación, además de reportes analíticos y notificaciones automáticas.
+  - **Evidencias de pruebas realizadas:**  
+    Se llevaron a cabo sesiones de pruebas de usabilidad con usuarios internos, donde se evaluaron la navegación, tiempos de respuesta y la claridad de la interfaz.
 
-- **Resultados de pruebas de usabilidad**  
-  - Errores encontrados  
-  - Sugerencias de mejora  
-  - Evidencias (capturas, comentarios, etc.)  
+- ### Prototipo del Login
+   
+   ![screencapture-localhost-3000-login-2025-03-16-16_29_44](https://github.com/user-attachments/assets/3158b0df-086a-42b9-ba6f-944cb6274a23)
+
+  - **Descripción de las funcionalidades clave:**  
+    La pantalla de login permite a los usuarios autenticarse en el sistema. Incluye campos para ingresar correo y contraseña, validaciones de datos, mensajes de error para credenciales incorrectas y una interfaz intuitiva que facilita la transición hacia el dashboard.
+  - **Evidencias de pruebas realizadas:**  
+    Se realizaron pruebas de usabilidad que confirmaron la rápida identificación del formulario de autenticación.
+
+- ### Prototipo del Dashboard
+  
+ ![Captura de pantalla 2025-03-16 163435](https://github.com/user-attachments/assets/f2983a70-1878-4a54-9db9-5a42df20b051)
+ ![image](https://github.com/user-attachments/assets/d05750f0-211b-4fb0-b122-1522787279a1)
+
+  - **Descripción de las funcionalidades clave:**  
+    El dashboard centraliza la visualización de indicadores clave, presentando datos consolidados de proveedores, EVCs, asignación presupuestal y gestión documental. Permite filtrar información y generar gráficos interactivos junto a notificaciones automáticas para facilitar la toma de decisiones en tiempo real.
+  - **Evidencias de pruebas realizadas:**  
+    Se llevaron a cabo sesiones de prueba con usuarios internos que validaron la usabilidad del dashboard, con feedback positivo sobre la claridad de los gráficos y la efectividad de las notificaciones.
+
+- ### Prototipo del Módulo de Proveedores
+  
+ ![image](https://github.com/user-attachments/assets/64f00119-6b60-4aef-bd12-f7432a91a229)
+ ![image](https://github.com/user-attachments/assets/86307f18-fc15-4365-b24e-7b91f805b52f)
+
+  - **Descripción de las funcionalidades clave:**  
+    Este módulo centraliza la información del talento humano disponible para la asignación de roles a las EVC. Permite operaciones de registro, actualización, carga masiva mediante hojas de cálculo y exportación de datos. La información se integra con el módulo de analítica para visualizar gráficos sobre empresas con mayor talento, seguimiento de precios y comparaciones históricas.
+  - **Evidencias de pruebas realizadas:**  
+    Las pruebas de usabilidad demostraron que el proceso de carga y edición de datos es intuitivo.
+
+- ### Prototipo del Módulo de EVCs
+ 
+ ![image](https://github.com/user-attachments/assets/cab7f3be-b2c9-4883-ac9c-af3d5859763b)
+
+  - **Descripción de las funcionalidades clave:**  
+    Este módulo facilita la gestión de Equipos de Valor Continuo, permitiendo asignar y filtrar talento específico de los proveedores de acuerdo a métricas definidas. Además, permite gestionar las entregas de valor de cada EVC y realizar seguimiento del desempeño y gasto acumulado, ayudando a determinar si se ha excedido el presupuesto asignado en cada cuatrimestre.
+  - **Evidencias de pruebas realizadas:**  
+    Se realizaron pruebas que validaron la efectividad del filtrado y la asignación de talento.
+
+- ### Prototipo del Módulo de Asignación Presupuestal
+  
+ ![image](https://github.com/user-attachments/assets/7575d143-8a1e-4227-8b64-d20e75d1e318)
+
+  - **Descripción de las funcionalidades clave:**  
+    Este módulo permite la creación y control de bolsas presupuestales, el registro de gastos y la generación de informes financieros en tiempo real. Incorpora el uso de OCR para la lectura automática de facturas, facilitando la verificación del gasto acumulado y permitiendo la generación de alertas en caso de desviaciones en el presupuesto.
+  - **Evidencias de pruebas realizadas:**  
+    Pruebas de usabilidad confirmaron la integración efectiva del OCR y la generación de alertas, además de validar que la interfaz facilita la comprensión y gestión de la asignación presupuestal.
+
+- ### Prototipo del Módulo de Gestión Documental
+  
+ ![image](https://github.com/user-attachments/assets/125e4da5-9e0d-43f6-a824-478dea562edb)
+
+  - **Descripción de las funcionalidades clave:**  
+    Este módulo centraliza todos los archivos cargados por los usuarios, mostrando detalles como fecha de creación, tamaño y opciones para cargar, visualizar y descargar documentos. Funciona como un repositorio digital que almacena información relevante, facilitando auditorías y consultas sobre contratos, facturas e historiales.
+  - **Evidencias de pruebas realizadas:**  
+    Las pruebas de usabilidad demostraron que los usuarios pueden navegar y gestionar fácilmente la documentación.
 
 ---
 
