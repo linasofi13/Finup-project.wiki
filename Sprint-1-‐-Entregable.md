@@ -644,29 +644,56 @@ Resultados: Tests para crear, actualizar y eliminar proveedores pasados con éxi
 
 ---
 
-## ✅ **1.7 Checklist de Calidad del Software**  
-El equipo debe verificar y documentar el cumplimiento de estándares de calidad en el código y pruebas unitarias.
+## ✅ Checklist de Calidad del Software
 
-- **Checklist de pruebas unitarias**  
-  - Manejo de excepciones y mensajes de error  
-  - Comentarios adecuados en el código  
-  - Indentación y formato del código  
-  - Nombres consistentes de variables y funciones  
-  - Organización de archivos y carpetas  
-  - Relación entre historias de usuario y código  
+El equipo ha aplicado y documentado las siguientes prácticas y estándares en el proyecto, en línea con las Reglas y Estilo de Programación definidas en el Wiki del proyecto:
 
-- **Análisis estático de código**  
-  - Herramienta utilizada  
-  - Configuración aplicada  
-  - Resultados obtenidos  
+- **Checklist de Pruebas Unitarias**
+  - **Manejo de excepciones y mensajes de error:**  
+    Se han implementado bloques de manejo de excepciones en los endpoints y funciones críticas. Se verificó que cada excepción proporcione un mensaje de error claro y conciso.  
+    *Argumento:* Se utilizaron pruebas unitarias automatizadas (por ejemplo, con pytest) para asegurar que los errores se capturen y manejen adecuadamente, cumpliendo con la política de mensajes descriptivos definida en la guía.
+  - **Comentarios adecuados en el código:**  
+    Cada función y clase cuenta con docstrings que explican su propósito, siguiendo la convención PEP 257.  
+    *Argumento:* Se realizó una revisión de código para asegurar la inclusión de comentarios útiles y se configuró Flake8 para detectar omisiones.
+  - **Indentación y formato del código:**  
+    Se emplea una indentación de 4 espacios y un máximo de 120 caracteres por línea.  
+    *Argumento:* Se utilizó Black e isort para el formateo automático, garantizando un estilo uniforme y legible.
+  - **Nombres consistentes de variables y funciones:**  
+    Se siguió el estilo snake_case para variables y funciones, y PascalCase para clases, según las recomendaciones de la guía (PEP 8 y Google Python Style Guide).  
+    *Argumento:* Las revisiones de código verificaron la coherencia en la nomenclatura, y se configuraron linters para asegurar el cumplimiento de estas normas.
+  - **Organización de archivos y carpetas:**  
+    El código se ha organizado en módulos y paquetes que separan las dependencias, lógica de negocio y controladores, siguiendo un formato estructurado y modular.  
+    *Argumento:* La estructura del repositorio se diseñó para facilitar la mantenibilidad y escalabilidad, de acuerdo con nuestras normas internas.
+  - **Relación entre historias de usuario y código:**  
+    Cada historia de usuario cuenta con su correspondiente implementación documentada en el repositorio, asegurando que los requerimientos del cliente se reflejen en el código.  
+    *Argumento:* Se utilizó la herramienta de seguimiento de issues y se vinculó cada commit con la historia de usuario correspondiente para facilitar la trazabilidad.
 
-- **Estándares de nombramiento**  
-  - Justificación del estándar elegido  
-  - Enlace a documentación o referencias  
+- **Análisis Estático de Código**
+  - **Herramienta utilizada:**  
+    Se emplearon Black, Flake8 e isort para el formateo y análisis de estilo del código.  
+  - **Configuración aplicada:**  
+    Se configuraron estos linters siguiendo los estándares establecidos en la guía (PEP 8, Google Python Style Guide) y se ejecutaron mediante el comando:
+    ```
+    black . && isort . && flake8 .
+    ```
+  - **Resultados obtenidos:**  
+    La ejecución de estos comandos ha permitido identificar y corregir inconsistencias, asegurando que el código es limpio, legible y cumple con los estándares establecidos.
 
-- **Extras (opcional)**  
-  - Pipeline de integración continua  
-  - Estrategia de branching utilizada en Git  
+- **Estándares de Nombramiento**
+  - **Justificación del estándar elegido:**  
+    Se adoptaron los estándares de nomenclatura basados en PEP 8 y la Google Python Style Guide para garantizar un código descriptivo y coherente.  
+  - **Enlace a documentación o referencias:**  
+    [PEP 8 – Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)  
+    [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
+
+- **Extras (Opcional)**
+  - **Pipeline de Integración Continua:**  
+    Se estableció un pipeline CI/CD utilizando GitHub Actions, que ejecuta automáticamente las pruebas unitarias y el análisis estático de código con cada push.  
+    *Argumento:* Esto asegura que cualquier nueva funcionalidad se integre de forma segura y rápida, manteniendo la calidad del código en todo momento.
+  - **Estrategia de Branching utilizada en Git:**  
+    Se implementó una estrategia de branching basada en Git Flow, que organiza el desarrollo en ramas de características (feature branches), desarrollo (develop) y producción (main).  
+    *Argumento:* Esta estrategia facilita la colaboración y la integración continua, permitiendo revisiones y merges controlados, lo que se refleja en la documentación interna del proyecto.
+
 
 ---
 
