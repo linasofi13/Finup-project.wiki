@@ -443,11 +443,33 @@ Nuestros valores fundamentales guían nuestro trabajo y la forma en que interact
 - **Escucha activa:** trabajamos de cerca con nuestros clientes para entender sus necesidades reales, asegurando que nuestras soluciones sean verdaderamente útiles y no simplemente lo que creemos que es correcto.  
 
 
-## 📌 **Análisis del Mercado**  
-### Investigación de Mercado  
-### Segmentación del Mercado  
-### Clientes Objetivo  
-### Análisis de Competencia  
+##  📌 **Análisis del Mercado**
+
+### Investigación de Mercado
+Se llevaron a cabo múltiples sesiones para comprender en profundidad los procesos actuales y las necesidades de automatización en la gestión de capacidad y presupuestal. Se utilizaron entrevistas y reuniones retrospectivas para recopilar información de los usuarios clave y del Product Owner. Estas sesiones permitieron identificar las principales ineficiencias del proceso manual (uso de hojas de Excel, procesos fragmentados y altos costos operativos) y definir los requerimientos críticos para la solución.  
+_Evidencia: Grabaciones, capturas de pantalla y documentación generada durante las sesiones de elicitación de requisitos._
+
+### Segmentación del Mercado
+El análisis se enfoca en el mercado interno de Bancolombia Panamá, considerando criterios que permitan dirigir la solución a las áreas que más requieren la transformación digital de sus procesos.  
+- **Segmento:** Áreas financieras y operativas de la entidad.  
+- **Roles Clave:** Especialmente dirigido a los responsables de la asignación presupuestal y gestión de capacidad, con especial atención a la analista de proyectos encargada de estos procesos.  
+- **Necesidades Específicas:** Automatización de la carga de datos, centralización de la información, análisis en tiempo real, y altos estándares de seguridad y control de acceso.
+
+### Clientes Objetivo
+El cliente principal es Bancolombia Panamá, una de las principales instituciones financieras de la región, reconocida por su compromiso con la innovación y la transformación digital. Dentro de la organización, el enfoque se dirige a:
+- **Mayra Alejandra Zamora Chan:** Analista de proyectos responsable de asignar el presupuesto a los Equipos de Valor Continuo (EVC), quien requiere una solución que centralice y automatice la información para facilitar la toma de decisiones basada en datos precisos y actualizados.
+- **Áreas Financieras y Operativas:** Que demandan optimizar la asignación de recursos y mejorar la eficiencia en la gestión presupuestal, reduciendo errores y costos operativos.
+
+### Análisis de Competencia
+En el mercado existen soluciones que abordan la gestión de gastos y la planificación financiera, pero ninguna integra de forma completa todos los módulos necesarios para una administración integral en Bancolombia Panamá.  
+| **Competidor**             | **Fortalezas**                                                                                                  | **Debilidades**                                                                                                          |
+|----------------------------|-----------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
+| **Tickelia**               | Digitaliza procesos contables y gestiona gastos individuales de manera intuitiva.                                | Se enfoca en la gestión de gastos individuales y reembolsos, sin integrar la administración de capacidad y presupuestos.  |
+| **Prophix**                | Automatiza la planificación presupuestaria y el seguimiento de gastos en centros de costos.                      | No dispone de módulos específicos para gestionar proveedores ni para la asignación de talento en EVCs.                    |
+| **Workday Adaptive Planning** | Ofrece dashboards avanzados y análisis financiero a nivel corporativo, con alta capacidad de personalización.    | Su enfoque es demasiado general y carece de funcionalidades específicas para alertas y gestión integral de capacidad.      |
+| **Suite de Office / Google**   | Herramientas conocidas y ampliamente utilizadas para la gestión documental y procesamiento de datos.             | Requieren la revisión manual de múltiples documentos y hojas de cálculo, lo que genera fragmentación de la información.    |
+
+Este análisis resalta la oportunidad de implementar una solución única y personalizada que centralice la información y automatice los procesos críticos, utilizando tecnologías emergentes como OCR, análisis de datos en tiempo real y sistemas de notificaciones automatizadas, lo cual representa una ventaja competitiva significativa frente a las herramientas existentes.
 
 ## 📌 **Producto o Servicio**  
 ### Descripción del Producto/Servicio  
