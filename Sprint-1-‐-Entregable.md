@@ -674,11 +674,6 @@ Inicialmente se hacen casos de prueba sencillos para verificar el funcionamiento
 Y similares, al ir solucionando cada uno se asegura que las tablas estén correctamente relacionadas
 
 - **Casos de prueba por historia de usuario**
-  - Descripción de la historia de usuario  
-  - Criterios de aceptación  
-  - Casos de prueba (positivos y negativos)  
-  - Datos de prueba utilizados  
-  - Ambiente de prueba  
 
   - HU-008: Registro de proveedores.
   - Permitir agregar, actualizar y eliminar proveedores.
@@ -689,8 +684,17 @@ Y similares, al ir solucionando cada uno se asegura que las tablas estén correc
 ![image](https://github.com/user-attachments/assets/5b962459-df38-48e1-b57c-6d506e384fbb)
 
 Resultados: Tests para crear, actualizar y eliminar proveedores pasados con éxito.
-  - Resultados obtenidos  
-  - Errores encontrados y registrados en backlog
+
+  - HU-011/HU-007: Historial de archivos cargados
+  - Verificar el renderizado de archivos ya existentes y creados nuevos
+
+- **Evidencia de ejecución**
+
+![image](https://github.com/user-attachments/assets/17fc9102-c237-4ac1-bb39-db5561b5240d)
+
+  - Resultados: Tests para renderizar listado de documentos existentes y nuevos pasados correctamente
+
+Los demás tests están implementados en el código, verificando las funcionalidades más relevantes de la aplicación, tanto en la carpeta de frontend, como en la de backend.
 
 ---
 
