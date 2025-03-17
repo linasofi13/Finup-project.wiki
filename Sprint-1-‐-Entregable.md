@@ -541,9 +541,37 @@ La plataforma se migrará a una arquitectura escalable basada en microservicios,
 
   
 
-## 📌 **Riesgos y Contingencias**  
-### Análisis de Riesgos  
-### Estrategias de Contingencia  
+## 📌 Riesgos y Contingencias
+
+### Justificación de Recursos
+Se ha realizado un análisis detallado para justificar cada recurso asignado al proyecto, considerando tanto los aspectos técnicos como operativos. Cada recurso se asignó en función de la complejidad de las tareas y la experiencia del equipo, garantizando que se cuente con las herramientas y tecnologías necesarias para cumplir los objetivos establecidos. Esta asignación se fundamenta en:
+- **Experiencia previa:** La experiencia del equipo en automatización, desarrollo con Python, y uso de frameworks como FastAPI y React/Next.js.
+- **Flexibilidad y escalabilidad:** La elección de tecnologías (SQLAlchemy/PostgreSQL, Next.js) permite una fácil migración y escalabilidad del sistema.
+- **Optimización de procesos:** La integración de herramientas de CI/CD (GitHub Actions) y linters (Black, Flake8, isort) asegura la calidad del código y una rápida incorporación de nuevas funcionalidades.
+
+### Análisis de Riesgos
+Se han identificado exhaustivamente posibles riesgos que podrían impactar en el desarrollo y la implementación del proyecto. Cada riesgo ha sido evaluado en términos de probabilidad e impacto, lo que nos permite priorizar las estrategias de mitigación. A continuación se presenta un resumen de algunos de los principales riesgos:
+
+| **Riesgo**                                | **Probabilidad** | **Impacto** | **Comentarios**                                               |
+|-------------------------------------------|------------------|-------------|---------------------------------------------------------------|
+| Retrasos en la carga de datos manuales    | Alta             | Alto        | Dependencia de fuentes de datos y validación manual.          |
+| Fallos en la integración de módulos       | Media            | Alto        | Riesgo de incompatibilidad entre módulos (proveedores, EVCs, etc.)  |
+| Problemas de seguridad y control de acceso | Media            | Muy Alto    | Riesgo de vulnerabilidades en la centralización de datos.     |
+| Errores en el procesamiento de OCR        | Baja             | Medio       | Posible fallo en la lectura automática de facturas.           |
+| Inconsistencias en la migración de datos    | Media            | Alto        | Riesgo al cambiar configuraciones de base de datos o ORM.       |
+
+### Estrategias de Contingencia
+Se han diseñado planes de acción concretos para mitigar cada uno de los riesgos identificados. Las estrategias propuestas son las siguientes:
+
+| **Riesgo**                                | **Estrategia de Contingencia**                                                                                       | **Plan de Acción**                                                                                      |
+|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
+| Retrasos en la carga de datos manuales    | Automatización parcial y revisión periódica de procesos                                                               | Implementar scripts de validación y realizar pruebas de carga frecuentes para detectar fallas.           |
+| Fallos en la integración de módulos       | Desarrollo modular y pruebas de integración continuas                                                                  | Establecer un pipeline de integración continua (CI/CD) para detectar problemas de integración temprana. |
+| Problemas de seguridad y control de acceso | Uso de herramientas de análisis estático, auditorías periódicas y políticas estrictas de manejo de credenciales         | Configurar firewalls, aplicar encriptación en datos sensibles y realizar pruebas de penetración.         |
+| Errores en el procesamiento de OCR        | Implementación de validaciones adicionales y pruebas de precisión en la lectura de documentos                          | Desarrollar un sistema de verificación manual complementario que permita corregir errores detectados.    |
+| Inconsistencias en la migración de datos    | Uso de herramientas como Alembic y pruebas de migración controladas                                                      | Realizar simulaciones de migración en entornos de pruebas y mantener backups actualizados.               |
+
+Estas estrategias son pertinentes y efectivas, ya que abordan tanto la prevención como la corrección de errores potenciales, asegurando la continuidad y el éxito del proyecto. Se ha documentado cada acción en el sistema de seguimiento de proyectos para facilitar la revisión y actualización constante de los planes de contingencia.
 
 ---
 
@@ -646,54 +674,40 @@ Resultados: Tests para crear, actualizar y eliminar proveedores pasados con éxi
 
 ## ✅ Checklist de Calidad del Software
 
-El equipo ha aplicado y documentado las siguientes prácticas y estándares en el proyecto, en línea con las Reglas y Estilo de Programación definidas en el Wiki del proyecto:
+El equipo ha aplicado y documentado las siguientes prácticas y estándares en el proyecto, en línea con las Reglas y Estilo de Programación definidas en el Wiki.
 
-- **Checklist de Pruebas Unitarias**
-  - **Manejo de excepciones y mensajes de error:**  
-    Se han implementado bloques de manejo de excepciones en los endpoints y funciones críticas. Se verificó que cada excepción proporcione un mensaje de error claro y conciso.  
-    *Argumento:* Se utilizaron pruebas unitarias automatizadas (por ejemplo, con pytest) para asegurar que los errores se capturen y manejen adecuadamente, cumpliendo con la política de mensajes descriptivos definida en la guía.
-  - **Comentarios adecuados en el código:**  
-    Cada función y clase cuenta con docstrings que explican su propósito, siguiendo la convención PEP 257.  
-    *Argumento:* Se realizó una revisión de código para asegurar la inclusión de comentarios útiles y se configuró Flake8 para detectar omisiones.
-  - **Indentación y formato del código:**  
-    Se emplea una indentación de 4 espacios y un máximo de 120 caracteres por línea.  
-    *Argumento:* Se utilizó Black e isort para el formateo automático, garantizando un estilo uniforme y legible.
-  - **Nombres consistentes de variables y funciones:**  
-    Se siguió el estilo snake_case para variables y funciones, y PascalCase para clases, según las recomendaciones de la guía (PEP 8 y Google Python Style Guide).  
-    *Argumento:* Las revisiones de código verificaron la coherencia en la nomenclatura, y se configuraron linters para asegurar el cumplimiento de estas normas.
-  - **Organización de archivos y carpetas:**  
-    El código se ha organizado en módulos y paquetes que separan las dependencias, lógica de negocio y controladores, siguiendo un formato estructurado y modular.  
-    *Argumento:* La estructura del repositorio se diseñó para facilitar la mantenibilidad y escalabilidad, de acuerdo con nuestras normas internas.
-  - **Relación entre historias de usuario y código:**  
-    Cada historia de usuario cuenta con su correspondiente implementación documentada en el repositorio, asegurando que los requerimientos del cliente se reflejen en el código.  
-    *Argumento:* Se utilizó la herramienta de seguimiento de issues y se vinculó cada commit con la historia de usuario correspondiente para facilitar la trazabilidad.
+### Checklist de Pruebas Unitarias
 
-- **Análisis Estático de Código**
-  - **Herramienta utilizada:**  
-    Se emplearon Black, Flake8 e isort para el formateo y análisis de estilo del código.  
-  - **Configuración aplicada:**  
-    Se configuraron estos linters siguiendo los estándares establecidos en la guía (PEP 8, Google Python Style Guide) y se ejecutaron mediante el comando:
-    ```
-    black . && isort . && flake8 .
-    ```
-  - **Resultados obtenidos:**  
-    La ejecución de estos comandos ha permitido identificar y corregir inconsistencias, asegurando que el código es limpio, legible y cumple con los estándares establecidos.
+| **Aspecto**                                             | **Implementación**                                                                                                                                                                           | **Argumento / Evidencia**                                                                                                          |
+|---------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| Manejo de excepciones y mensajes de error               | Se han implementado bloques de manejo de excepciones en endpoints y funciones críticas.                                                                                                      | Pruebas automatizadas (pytest) muestran que los errores se capturan y se retornan mensajes claros y descriptivos.                   |
+| Comentarios adecuados en el código                      | Se han documentado funciones y clases con docstrings según PEP 257, y se usan comentarios solo cuando es necesario.                                                                            | Revisiones de código y configuración de Flake8 aseguran que la documentación es precisa y útil.                                    |
+| Indentación y formato del código                       | Se utiliza una indentación de 4 espacios, máximo 120 caracteres por línea y se emplean herramientas como Black e isort para el formateo automático.                                         | La ejecución de `black . && isort . && flake8 .` garantiza uniformidad y legibilidad en todo el código.                             |
+| Nombres consistentes de variables y funciones          | Se sigue snake_case para variables y funciones, y PascalCase para nombres de clases, según PEP 8 y la Google Python Style Guide.                                                              | Revisiones de código y linters han verificado la coherencia en la nomenclatura a lo largo del proyecto.                             |
+| Organización de archivos y carpetas                    | El código se organiza en módulos y paquetes que separan dependencias, lógica de negocio y controladores.                                                                                     | La estructura del repositorio facilita la mantenibilidad y escalabilidad, conforme a nuestras normas internas.                      |
+| Relación entre historias de usuario y código           | Cada historia de usuario tiene su correspondiente implementación documentada, con commits vinculados a los issues.                                                                             | Uso de herramientas de seguimiento de issues y vinculación de commits que facilitan la trazabilidad y verificación de requerimientos. |
 
-- **Estándares de Nombramiento**
-  - **Justificación del estándar elegido:**  
-    Se adoptaron los estándares de nomenclatura basados en PEP 8 y la Google Python Style Guide para garantizar un código descriptivo y coherente.  
-  - **Enlace a documentación o referencias:**  
-    [PEP 8 – Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)  
-    [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
+### Análisis Estático de Código
 
-- **Extras (Opcional)**
-  - **Pipeline de Integración Continua:**  
-    Se estableció un pipeline CI/CD utilizando GitHub Actions, que ejecuta automáticamente las pruebas unitarias y el análisis estático de código con cada push.  
-    *Argumento:* Esto asegura que cualquier nueva funcionalidad se integre de forma segura y rápida, manteniendo la calidad del código en todo momento.
-  - **Estrategia de Branching utilizada en Git:**  
-    Se implementó una estrategia de branching basada en Git Flow, que organiza el desarrollo en ramas de características (feature branches), desarrollo (develop) y producción (main).  
-    *Argumento:* Esta estrategia facilita la colaboración y la integración continua, permitiendo revisiones y merges controlados, lo que se refleja en la documentación interna del proyecto.
+| **Aspecto**                    | **Detalle**                                                                                     | **Resultado / Evidencia**                                                                                            |
+|--------------------------------|-------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| Herramientas utilizadas        | Black, Flake8, isort                                                                             | Se ejecuta el comando: `black . && isort . && flake8 .` para formatear y analizar el código.                         |
+| Configuración aplicada         | Basada en PEP 8 y la Google Python Style Guide                                                  | La configuración se documenta en el Wiki y se ajusta a los estándares recomendados.                                  |
+| Resultados obtenidos           | Identificación y corrección de inconsistencias en el código                                      | Los linters y formateadores han mejorado la calidad y uniformidad del código, evidenciado en los informes generados.    |
 
+### Estándares de Nombramiento
+
+| **Aspecto**                    | **Detalle**                                                                                     | **Referencia / Evidencia**                                                                                          |
+|--------------------------------|-------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| Justificación del estándar     | Uso de PEP 8 y Google Python Style Guide para garantizar un código descriptivo y coherente.       | Documentación interna y revisiones de código que muestran cumplimiento de estas guías.                               |
+| Enlace a documentación         | [PEP 8](https://www.python.org/dev/peps/pep-0008/) <br> [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html) | Las referencias se incluyen en la documentación del proyecto en el Wiki.                                             |
+
+### Extras (Opcional)
+
+| **Aspecto**                            | **Detalle**                                                                                 | **Resultado / Evidencia**                                                                                           |
+|----------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
+| Pipeline de integración continua (CI/CD)| Uso de GitHub Actions para ejecutar pruebas unitarias y análisis de código con cada push.      | Configuración del pipeline que se activa automáticamente, evidenciado en los logs de GitHub Actions.                   |
+| Estrategia de branching utilizada en Git| Implementación de una estrategia de branching basada en Git Flow (feature, develop, main).       | Documentación en el Wiki y revisiones de pull requests que muestran el uso consistente de la estrategia de branching.  |
 
 ---
 
