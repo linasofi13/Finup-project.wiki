@@ -694,7 +694,7 @@ Resultados: Tests para crear, actualizar y eliminar proveedores pasados con éxi
 
   - Resultados: Tests para renderizar listado de documentos existentes y nuevos pasados correctamente
 
-Los demás tests están implementados en el código, verificando las funcionalidades más relevantes de la aplicación, tanto en la carpeta de frontend, como en la de backend.
+Los demás tests están implementados en el código (branch: chore/tests_and_models_fix), verificando las funcionalidades más relevantes de la aplicación, tanto en la carpeta de frontend, como en la de backend.
 
 ---
 
