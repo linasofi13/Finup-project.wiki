@@ -74,9 +74,33 @@
 ## 📊 7. Finanzas
 
 ### 7.1 Presupuesto pre-operación
+El presupuesto pre-operacional fue construido considerando el contexto real del proyecto para Bancolombia Panamá, contemplando dos tipos de aportes: los propios del equipo emprendedor, que incluyen la provisión de equipos periféricos, materiales de apoyo y transporte local; y los recursos que asumiría el cliente, como la contratación del equipo de desarrollo, infraestructura cloud, licencias de software, dominio, seguridad informática y registro de propiedad intelectual. Para su cálculo, se estimó un pago mensual de 500USD por persona durante cuatro meses, se consolidaron las licencias necesarias en un paquete económico de 250 USD, y se dimensionó la infraestructura y medidas de seguridad de acuerdo con los requerimientos básicos para un MVP bancario. Se realizaron ajustes responsables para mantener el presupuesto realista pero profesional, garantizando la viabilidad económica de la solución en un entorno académico-aplicado.
 
 - **Tabla de Rubros:**  
-_(Aquí se incluirá la tabla que ya estamos armando)_
+<html>
+<body>
+<hr>
+<h1>📋 Presupuesto Global - Ejecución del Proyecto</h1>
+
+RUBROS | Propio (equipo emprendedor) | Otras fuentes (Cliente: Bancolombia Panamá) | TOTAL (USD)
+-- | -- | -- | --
+PERSONAL (500 USD por persona mensual durante 4 meses) | 0 USD | 8,000 USD | 8,000 USD
+EQUIPOS: Monitores, teclados, mouse adicionales | 600 USD | 0 USD | 600 USD
+SOFTWARE: Licencias básicas y Pro (Copilot, Figma Pro, Slack, Trello Business) | 0 USD | 250 USD | 250 USD
+INFRAESTRUCTURA CLOUD: Hosting: servidores EC2/GCP (instancia pequeña) | 0 USD | 800 USD | 800 USD
+INFRAESTRUCTURA CLOUD: Base de datos administrada (AWS RDS/GCP CloudSQL) | 0 USD | 500 USD | 500 USD
+INFRAESTRUCTURA CLOUD: Bucket de almacenamiento (S3/GCP Storage) | 0 USD | 300 USD | 300 USD
+DOMINIO Y SEGURIDAD: Dominio web + certificado SSL extendido | 0 USD | 150 USD | 150 USD
+MATERIALES DE APOYO: Papelería e impresiones de manuales | 20 USD | 0 USD | 20 USD
+TRANSPORTE: Reuniones presenciales | 40 USD | 0 USD | 40 USD
+MATERIAL BIBLIOGRÁFICO: Documentación gratuita online | 0 USD | 0 USD | 0 USD
+REGISTRO Y PUBLICACIONES: Registro de propiedad intelectual | 0 USD | 200 USD | 200 USD
+SERVICIOS TÉCNICOS: Auditoría de seguridad (pentesting básico) | 0 USD | 300 USD | 300 USD
+SERVICIOS TÉCNICOS: Configuración inicial cloud y backups | 0 USD | 180 USD | 180 USD
+TOTAL | 660 USD | 10,680 USD | 11,340 USD
+
+
+<hr>
 
 ### 7.2 Presupuesto de la operación
 
