@@ -296,27 +296,34 @@ Definido en la página de la wiki: [Protocolo de pruebas de usabilidad](https://
 ## 🔍 9. Pruebas Automáticas de Software
 
 - **Estrategia de automatización:**
-  - Tipos de pruebas: Tanto funcionales como de integración.
-    - Integración:
+
+| Funcionalidad  | Tipo de prueba| Justificación |
+| ------------- | ------------- | ------------- |
+| Historias de usuario, por el momento solo las funcionales  | De integración y funcionales  |Se automatizó mediante GitHub Actions el directorio ___tests___ del frontend, a fin de llevar un seguimiento del cumplimiento de la funcionalidad de cada **HU** a medida que se avanza en el desarrollo, en este directorio se encuentran pruebas tanto funcionales como de integración que simulan ingresos de datos de usuarios y demás|
+
+
+  - **Tipos de pruebas:** Tanto funcionales como de integración.
+    - **Integración:**
       - Estamos probando la interacción entre múltiples componentes (backend, DB)
       - Verifican la integración con servicios externos (APIs)
       - Validan el flujo completo de datos desde la UI hasta el backend
-    - Funcionales:
+    - **Funcionales:**
       - Validan el comportamiento desde la perspectiva del usuario
       - Verifican que la aplicación funcione como se espera en situaciones reales
 
-  - Herramientas:
-    - Jest: Usado en la mayor parte del testing y totalmente para el testing automático.
-    - Pytest: Usado en algunos archivos de prueba durante el desarrollo a modo de apoyo y verificación del funcionamiento de componentes del backend.
-  - Justificación de pruebas automáticas: Se automatizó mediante GitHub Actions el directorio __tests__ del frontend, a fin de llevar un seguimiento del cumplimiento de la funcionalidad de cada **HU** a medida que se avanza en el desarrollo, en este directorio se encuentran pruebas tanto funcionales como de integración que simulan ingresos de datos de usuarios y demás. Entre las consideraciones de la automatización:
+  - **Herramientas:**
+    - **Jest:** Usado en la mayor parte del testing y totalmente para el testing automático.
+    - **Pytest:** Usado en algunos archivos de prueba durante el desarrollo a modo de apoyo y verificación del funcionamiento de componentes del backend.
+  - **Consideraciones de la automatización:**
     - Cada vez que se hace un Pull Request o push a las rama dev o main se ejecuta el workflow que corre el comando que ejecuta todas las suites de tests de Jest
     - Entre estos tests están incluidos algunos cuantos que se encuentran en ejecución parcial, es decir, que darán errores porque falta especificar ciertos parámetros y siguen bajo construcción.
     - Por estos motivos se deja que se haga el merge a la rama aunque fallen los tests, pero a cambio, se deja un log en el workflow a modo de reporte para que en caso de que se fallen los tests se lleve trazabilidad de ello y se repare la funcionalidad, con la posibilidad de correr los tests localmente antes de hacer el push, permitiendo de este modo un flujo orgánico del manejo de funcionalidades.
-    - Se implementó en el workflow la funcionalidad de mostrar la cobertura (coverage) de los tests sobre el código, esta se actualiza con cada ejecución del workflow y se puede consultar en la página Actions, donde se muestra el historial de ejecuciones, se ingresa a la deseada y bajando hasta el apartado de Artifacts, se puede ver el elemento **coverage-report**, si lo clickeamos se descarga una carpeta comprimida, donde si entramos a: coverage-report.zip\lcov-report y abrimos el archivo index.html podremos ver el reporte detallado de la cobertura de los tests.
+    - Se implementó en el workflow la funcionalidad de mostrar la cobertura (coverage) de los tests sobre el código, esta se actualiza con cada ejecución del workflow y se puede consultar en la página Actions, donde se muestra el historial de ejecuciones, se ingresa a la deseada y bajando hasta el apartado de Artifacts, se puede ver el elemento **coverage-report**, si lo clickeamos se descarga una carpeta comprimida, donde si entramos a: _**coverage-report.zip\lcov-report**_ y abrimos el archivo **index.html** podremos ver el reporte detallado de la cobertura de los tests.
+    - Por último, se genera un reporte y comentarios en la ejecución del workflow abordando los tests que se pasaron y los que fallaron
 
 ![image](https://github.com/user-attachments/assets/dd341108-c21f-4ae8-a7c4-ccbc268467fd)
 
-    - Adicionalmente fuera del testing como tal, tenemos un workflow auxiliar que se ejecuta bajo las mismas circunstancias y es encargado de formatear el código para cumplir con las reglas de programación definidas al inicio, además de detectar errores no fatales como declaraciones no referenciadas, etc. A fin de mantener un código limpio y trazable.
+- Adicionalmente fuera del testing como tal, tenemos un workflow auxiliar que se ejecuta bajo las mismas circunstancias y es encargado de formatear el código para cumplir con las reglas de programación definidas al inicio, además de detectar errores no fatales como declaraciones no referenciadas, etc. A fin de mantener un código limpio y trazable.
 
 ---
 
