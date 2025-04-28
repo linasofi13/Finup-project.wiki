@@ -54,9 +54,11 @@ Se modificó el modelo de datos por conveniencia de las funcionalidades ya imple
 ## 🧪 5. Casos de Prueba Sprint 2
 
 - **Casos de prueba diseñados y ejecutados:**
-  - [ ] HU específicas del sprint
-  - [ ] Resultados de ejecución
-  - [ ] Evidencias de validación
+  - Se plantearon y diseñaron casos de prueba para la mayoría de historias de usuario, únicamente excluyendo por ahora las no funcionales.
+  - Los Test Cases tienen todos una HU relacionada, con casos donde se prueban escenarios diferentes de una misma HU. Ejemplo: registro con campos vacíos, registro exitoso, etc.
+  - Los Test Cases pueden estar en uno de 4 estados: en construcción, ejecución parcial, fallido y exitoso.
+  - Todo definido a detalle en el tablero: [Finup testing](https://github.com/users/linasofi13/projects/3)
+  - En el detalle de cada item se ven tanto el resultado esperado como el obtenido en caso de ya haber sido ejecutados, los bugs asociados y comentarios relevantes.
 
 ---
 
@@ -287,35 +289,37 @@ Se presenta a continuación la evolución gráfica de los **Ingresos**, **Egreso
 
 ## 👨‍💻 8. Protocolo de Pruebas de Usabilidad
 
-- **Definición de usuarios de prueba:**
-- **Objetivo de la prueba:**
-- **Herramientas de evaluación:**
-- **Plan de ejecución:**
-- **Criterios de aceptación:**
-
-_(*Recuerda que en Sprint 2 solo se planea, no se ejecutan aún las pruebas*)_
-
+Definido en la página de la wiki: [Protocolo de pruebas de usabilidad](https://github.com/linasofi13/Finup-project/wiki/Protocolo-de-pruebas-de-usabilidad)
 ---
+
 
 ## 🔍 9. Pruebas Automáticas de Software
 
 - **Estrategia de automatización:**
-  - Tipos de pruebas (unitarias, integración, E2E).
-  - Herramientas (pytest, Playwright, etc.).
-  - Justificación de pruebas automáticas.
+  - Tipos de pruebas: Tanto funcionales como de integración.
+    - Integración:
+      - Estamos probando la interacción entre múltiples componentes (backend, DB)
+      - Verifican la integración con servicios externos (APIs)
+      - Validan el flujo completo de datos desde la UI hasta el backend
+    - Funcionales:
+      - Validan el comportamiento desde la perspectiva del usuario
+      - Verifican que la aplicación funcione como se espera en situaciones reales
 
-- **Cobertura de funcionalidades:**
-  - [ ] Proveedores
-  - [ ] EVCs
-  - [ ] Presupuestos
-  - [ ] Documentos
-  - [ ] Notificaciones
+  - Herramientas:
+    - Jest: Usado en la mayor parte del testing y totalmente para el testing automático.
+    - Pytest: Usado en algunos archivos de prueba durante el desarrollo a modo de apoyo y verificación del funcionamiento de componentes del backend.
+  - Justificación de pruebas automáticas: Se automatizó mediante GitHub Actions el directorio __tests__ del frontend, a fin de llevar un seguimiento del cumplimiento de la funcionalidad de cada **HU** a medida que se avanza en el desarrollo, en este directorio se encuentran pruebas tanto funcionales como de integración que simulan ingresos de datos de usuarios y demás. Entre las consideraciones de la automatización:
+    - Cada vez que se hace un Pull Request o push a las rama dev o main se ejecuta el workflow que corre el comando que ejecuta todas las suites de tests de Jest
+    - Entre estos tests están incluidos algunos cuantos que se encuentran en ejecución parcial, es decir, que darán errores porque falta especificar ciertos parámetros y siguen bajo construcción.
+    - Por estos motivos se deja que se haga el merge a la rama aunque fallen los tests, pero a cambio, se deja un log en el workflow a modo de reporte para que en caso de que se fallen los tests se lleve trazabilidad de ello y se repare la funcionalidad, con la posibilidad de correr los tests localmente antes de hacer el push, permitiendo de este modo un flujo orgánico del manejo de funcionalidades.
+    - Se implementó en el workflow la funcionalidad de mostrar la cobertura (coverage) de los tests sobre el código, esta se actualiza con cada ejecución del workflow y se puede consultar en la página Actions, donde se muestra el historial de ejecuciones, se ingresa a la deseada y bajando hasta el apartado de Artifacts, se puede ver el elemento **coverage-report**, si lo clickeamos se descarga una carpeta comprimida, donde si entramos a: coverage-report.zip\lcov-report y abrimos el archivo index.html podremos ver el reporte detallado de la cobertura de los tests.
 
-- **Plan de ejecución CI/CD:**
-  - GitHub Actions configurado.
-  - Pruebas automáticas en cada Pull Request.
+![image](https://github.com/user-attachments/assets/dd341108-c21f-4ae8-a7c4-ccbc268467fd)
+
+    - Adicionalmente fuera del testing como tal, tenemos un workflow auxiliar que se ejecuta bajo las mismas circunstancias y es encargado de formatear el código para cumplir con las reglas de programación definidas al inicio, además de detectar errores no fatales como declaraciones no referenciadas, etc. A fin de mantener un código limpio y trazable.
 
 ---
+
 
 ## 🎤 10. Sustentación
 
