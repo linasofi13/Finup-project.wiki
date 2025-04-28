@@ -99,16 +99,54 @@ SERVICIOS TÉCNICOS: Auditoría de seguridad (pentesting básico) | 0 USD | 300 
 SERVICIOS TÉCNICOS: Configuración inicial cloud y backups | 0 USD | 180 USD | 180 USD
 TOTAL | 660 USD | 10,680 USD | 11,340 USD
 
+## 7.2 Presupuesto de la operación
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+<hr>
+<ul>
+<li>
+<p><strong>Costos Fijos:</strong></p>
+</li>
+</ul>
+
+Rubro | Valor mensual (USD)
+-- | --
+Hosting servidores (instancia EC2 o GCP pequeña) | 200 USD
+Base de datos administrada (AWS RDS o GCP CloudSQL) | 80 USD
+Bucket de almacenamiento de documentos (S3/GCP Storage) | 20 USD
+Dominio web + renovación de certificado SSL | 10 USD
+Mantenimiento mínimo de infraestructura (actualizaciones, parches de seguridad) | 50 USD
+Monitoreo básico de servidores (CloudWatch, etc.) | 40 USD
+TOTAL COSTOS FIJOS | 400 USD
+
 
 <hr>
+</body></html><!--EndFragment-->
+</body>
+</html>
+<hr>
+<ul>
+<li>
+<p><strong>Costos Variables:</strong></p>
+</li>
+</ul>
 
-### 7.2 Presupuesto de la operación
+Rubro | Valor por cliente o unidad (USD)
+-- | --
+OCR y procesamiento de documentos adicionales (por cliente activo) | 10 USD
+Soporte técnico adicional (por cliente que solicite ayuda personalizada) | 15 USD
+Consumo adicional de almacenamiento (por cliente) | 5 USD
 
-- **Costos Fijos:**  
-_(Tabla de costos fijos mensuales)_
 
-- **Costos Variables:**  
-_(Tabla de costos variables por cliente)_
+<hr>
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ### 7.3 Proyección Primer Año
 
