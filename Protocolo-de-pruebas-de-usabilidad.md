@@ -1,0 +1,87 @@
+# Protocolo de investigación de usuarios | FinUp
+
+## Objetivo principal
+
+Evaluar la usabilidad del aplicativo web FinUp para la gestión de equipos de valor continuo, proveedores y presupuestos de Bancolombia Panamá, a fin de garantizar una experiencia intuitiva, agradable y satisfactoria para los usuarios finales
+
+## Metodología
+
+Para realizar esta prueba se contará con el apoyo presencial del usuario final principal que estará usando este aplicativo, el cual es el encargado actualmente de llevar las tareas de gestión de proveedores de talento en Bancolombia Panamá, si las condiciones lo permiten también contaremos con más usuarios finales que se verían beneficiados de la plataforma. En la prueba se les presentará el aplicativo web FinUp, se les darán tareas específicas y será cronometrado el tiempo que les tome completarlas, así como elementos o secciones en las que se centren, esto será acompañado de una grabación de todo el proceso y de cómo interactúa el usuario con el sistema. Será fundamental el hacer un cuestionario luego de la prueba con preguntas orientadas a obtener retroalimentación de cómo fue la experiencia de uso del aplicativo.
+
+## Logística de la prueba
+
+**Lugar:** Aún por ser determinado, tentativamente en algún aula del bloque 38 de la Universidad EAFIT
+
+**Fecha:** Tentativamente Viernes 9 de mayo
+
+**Hora:** La preparación de la prueba comienza a las 8:30 am, seguida de la prueba con los usuarios a las 9:00am
+
+**Personas:** Los integrantes del equipo de desarrollo, encargados de: Gestionar el tiempo, las grabaciones, toma de notas, etc. Y el o los usuarios finales que realizan la prueba
+
+**Equipos:** Computadores, equipo de grabación físico y virtual
+
+**Prueba:** Aplicativo web FinUp
+
+## Muestra
+
+- Un usuario final principal encargado de la gestión de proveedores y presupuestos de las EVCs
+- Posiblemente usuarios que también se benefician del aplicativo con otros roles
+
+## Flujo de actividades de una sesión
+
+Una vez se encuentre el equipo desarrollador y los usuarios finales reunidos se realizan las actividades:
+
+1. Preparación del equipo para la prueba
+2. Contextualización del usuario
+3. Firma de autorización de uso de datos por parte del usuario
+4. Ejecución de la sesión
+5. Cuestionario para feedback
+6. Entrega de la retribución
+7. Agradecimiento al usuario
+
+## Hipótesis, tareas y preguntas
+
+### Hipótesis #1
+
+El usuario carga un archivo presupuestal de manera eficaz y eficiente. "Si facilitamos el proceso de carga de archivos presupuestales, permitiendo formatos estándar (.csv, .xls, .xlsx) y simplificamos las validaciones iniciales, los usuarios podrán cargar sus archivos correctamente (eficacia) en menos de 1 minuto (eficiencia), aumentando la tasa de cargas exitosas sin errores."
+
+- Preguntas previas:
+    - ¿Actualmente cómo consolidan y envían los archivos presupuestales en su EVC?
+    - ¿Qué problemas suelen enfrentar cuando trabajan con los archivos presupuestales?
+
+- Tarea #1
+Cargue un archivo de asignación presupuestaria para su EVC utilizando la plataforma. El archivo incluye datos de roles, costos asignados y proveedor. Proceda a validar que la carga haya sido exitosa y los datos aparezcan correctamente en el sistema.
+
+- Preguntas posteriores
+    - ¿Sintió que el proceso de carga fue claro y fácil?
+    - ¿Detectó algún error o advertencia durante la carga? ¿Fue fácil entenderlo?
+
+- Criterio de evaluación
+    - El 70% de los usuarios o más cargan correctamente el archivo sin errores.
+    - El 70% de los usuarios o más completan la carga en menos de 1 minuto.
+
+### Hipótesis #2
+
+El usuario identifica una inconsistencia presupuestal alertada por el sistema. "Si implementamos un sistema de alertas visuales y claras para inconsistencias presupuestales (ej., gastos mayores a lo asignado), los usuarios podrán detectar y entender el problema (eficacia) en menos de 1 minuto (eficiencia), reduciendo los errores de ejecución financiera."
+
+- Preguntas previas:
+   - ¿Actualmente cómo detecta inconsistencias entre presupuesto asignado y gasto real?
+   - ¿Qué tipo de alertas o notificaciones considera más efectivas para advertir problemas?
+
+- Tarea #2
+Revise las alertas del sistema y localice un caso de anomalía o situaciones fueras de lo normal en general, relacionado a costos de proveedores, gastos de EVCs, etc.
+
+- Preguntas posteriores
+    - ¿Considera que la alerta fue suficientemente clara?
+    - ¿Qué acciones le gustaría poder tomar directamente desde esa alerta?
+
+- Criterio de evaluación
+    - El 50% de los usuarios o más detectan la anomalía
+    - El 50% de los usuarios o más la detectan en menos de 1 minuto
+
+### Hipótesis #3
+
+El usuario realiza las tareas libre de incomodidades y la aplicación web lo impacta positivamente. "Si optimizamos la usabilidad, la navegación intuitiva y el diseño visual de la aplicación web de gestión presupuestal, entonces los usuarios podrán realizar sus tareas (carga de archivos, revisión de dashboards, detección de inconsistencias) sin incomodidades ni confusión, lo que mejorará su experiencia general y generará una percepción positiva del sistema, reflejada en un aumento del 68% o más en la satisfacción del usuario."
+
+- Criterios de evaluación
+    - El porcentaje obtenido en la evaluación SUS (System Usability Scale) debe ser mayor o igual al 60% de satisfacción promedio entre los usuarios participantes.
