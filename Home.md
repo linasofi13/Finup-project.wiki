@@ -14,6 +14,8 @@ Finup Project es un sistema desarrollado para la materia **Proyecto Integrador I
 
 🔹 **[📄 Entregable Sprint 1](https://github.com/linasofi13/Finup-project/wiki/Sprint-1-‐-Entregable)** – Documentación Entregable del Sprint 1.  
 
+🔹 **[📄 Entregable Sprint 2](https://github.com/linasofi13/Finup-project/wiki/Sprint-2-‐-Entregable)** – Documentación Entregable del Sprint 1.  
+
 🔹 **[📜 Reglas de Programación](https://github.com/linasofi13/Finup-project/wiki/Reglas-y-estilo-de-Programación)** – Estándares y buenas prácticas de desarrollo utilizadas en el proyecto.  
 
 🔹 **📌 [Repositorio del Código](https://github.com/linasofi13/Finup-Project)** – Código fuente del proyecto y control de versiones.  
