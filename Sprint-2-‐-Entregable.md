@@ -319,7 +319,8 @@ Definido en la página de la wiki: [Protocolo de pruebas de usabilidad](https://
     - Entre estos tests están incluidos algunos cuantos que se encuentran en ejecución parcial, es decir, que darán errores porque falta especificar ciertos parámetros y siguen bajo construcción.
     - Por estos motivos se deja que se haga el merge a la rama aunque fallen los tests, pero a cambio, se deja un log en el workflow a modo de reporte para que en caso de que se fallen los tests se lleve trazabilidad de ello y se repare la funcionalidad, con la posibilidad de correr los tests localmente antes de hacer el push, permitiendo de este modo un flujo orgánico del manejo de funcionalidades.
     - Se implementó en el workflow la funcionalidad de mostrar la cobertura (coverage) de los tests sobre el código, esta se actualiza con cada ejecución del workflow y se puede consultar en la página Actions, donde se muestra el historial de ejecuciones, se ingresa a la deseada y bajando hasta el apartado de Artifacts, se puede ver el elemento **coverage-report**, si lo clickeamos se descarga una carpeta comprimida, donde si entramos a: _**coverage-report.zip\lcov-report**_ y abrimos el archivo **index.html** podremos ver el reporte detallado de la cobertura de los tests.
-    - Por último, se genera un reporte y comentarios en la ejecución del workflow abordando los tests que se pasaron y los que fallaron
+    - Por último, se genera un reporte y comentarios en la ejecución del workflow abordando los tests que se pasaron y los que fallaron.
+    - De este modo, cada vez que alguien hace un push a la rama remota de su funcionalidad y abre un Pull Request, GitHub automáticamente corre los workflows y hace todas las validaciones para verificar si el merge se hace en condiciones óptimas, con todos los workflows pasados sin errores y sin conflictos.
 
 ![image](https://github.com/user-attachments/assets/dd341108-c21f-4ae8-a7c4-ccbc268467fd)
 
