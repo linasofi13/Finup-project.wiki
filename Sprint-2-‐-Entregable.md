@@ -24,6 +24,8 @@
 
 - **Notas de cambios:**
   - [ ] Actualización de modelo de datos
+![Entity Relatioship Version 3](https://github.com/user-attachments/assets/21ecdcdb-d661-4c02-818c-3895970e403b)
+Se modificó el modelo de datos por conveniencia de las funcionalidades ya implementadas y por la sencillez de manejo.
   - [ ] Mejoras en plan de negocios
   - [ ] Mejoras en backlog y estructura de arquitectura
 
