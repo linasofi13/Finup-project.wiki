@@ -60,14 +60,60 @@
 
 ### 6.1 Estrategia de Marketing y Ventas
 
-- **Objetivo:**
-  - Definir estrategias para posicionar la solución en Bancolombia Panamá.
-  
-- **Estrategias:**
-  - [ ] Email marketing interno
-  - [ ] Presentaciones institucionales
-  - [ ] Manual de usuario y capacitaciones
-  - [ ] Branding adaptado a Bancolombia
+#### 📢 Plan de Marketing
+La estrategia de marketing de FinUp, desarrollada por Bancoders, se enfoca en posicionar la herramienta como una solución clave para organizaciones que gestionan recursos en estructuras por proyectos. Las acciones están orientadas a reducir el riesgo operativo y aumentar la eficiencia financiera mediante predicciones inteligentes sobre asignación presupuestaria.
+
+**Acciones estratégicas clave:**
+
+- Participación en ferias del sector: Presentación del producto en eventos de innovación, tecnología y gestión empresarial, con demostraciones en vivo y contacto directo con potenciales clientes.
+
+- Marketing digital profesional: Campañas segmentadas en plataformas como LinkedIn y Google Ads dirigidas a CFOs, contadores, gerentes de proyectos y fundadores de startups.
+
+- Contenido de valor: Creación de artículos técnicos y videos explicativos sobre gestión de presupuesto y capacidad, alojados en un blog corporativo y difundidos por redes profesionales.
+
+- Versión gratuita limitada: Permite a usuarios nuevos explorar las funcionalidades esenciales de FinUp con un límite en el número de EVCs, proveedores y módulos avanzados, fomentando la adopción temprana.
+
+- Programa de referidos: Incentivos para usuarios que recomienden la plataforma a otros profesionales o empresas.
+
+- Networking selectivo: Identificación y contacto con decisores en espacios donde suelen reunirse (cafeterías, eventos ejecutivos), apoyados por material visual y discursos breves de impacto.
+
+#### 💼 Ventas y Distribución
+El modelo de ventas de FinUp está centrado en la distribución directa bajo un enfoque SaaS (Software como Servicio), eliminando barreras de instalación y facilitando la escalabilidad:
+
+- Plataforma web autoasistida: Acceso inmediato al producto desde el sitio oficial, con onboarding asistido y documentación clara.
+
+- Demostraciones personalizadas: Coordinación de sesiones virtuales para empresas interesadas, presentando los beneficios de automatizar la gestión presupuestal y de capacidad.
+
+- Equipo de soporte técnico y atención al cliente: Resolución de incidencias, acompañamiento en la integración y capacitación inicial.
+
+- Estrategia de distribución 100% digital: Evita intermediarios para mantener bajos costos operativos y mayor control del proceso comercial.
+
+#### 💰 Estrategia de Precios
+La propuesta de precios de FinUp busca equilibrar accesibilidad inicial con escalabilidad para organizaciones de mayor tamaño o madurez:
+
+**Versión gratuita limitada:**
+
+- Hasta 3 EVCs
+
+- 1 entorno
+
+- 2 colaboradores por EVC
+
+- Registro de hasta 15 proveedores
+
+- Acceso básico a alertas, sin visualización de etiquetas ni uso del módulo de predicciones.
+
+- Plan profesional: A partir de USD $500 mensuales, habilitando módulos completos de análisis predictivo, tags con insights sobre comportamiento presupuestal, múltiples entornos y más capacidad operativa.
+
+- Modelo de suscripción mensual: Permite a las empresas ajustar su inversión según crecimiento, manteniendo costos predecibles.
+
+Benchmarking competitivo:
+
+A diferencia de Tickelia o Suite Office/Google, FinUp ofrece integración nativa de alertas y sugerencias con base en modelos predictivos.
+
+Frente a Prophix y Workday Adaptive Planning, FinUp destaca por su enfoque especializado en la gestión de proveedores y capacidad dentro de estructuras por proyecto, lo que mejora la toma de decisiones en tiempo real.
+
+
 
 ---
 
