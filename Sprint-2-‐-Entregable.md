@@ -122,11 +122,11 @@ Frente a Prophix y Workday Adaptive Planning, FinUp destaca por su enfoque espec
 **📋 Costos asociados:**
 |Concepto|Costo Estimado (USD)|
 |--------|--------------------|
-|Participación en ferias|	$2,500 - $4,000|
-|Producción de contenido|	$1,000|
-|Diseño y branding|	$500|
-|Página web corporativa|	$1,500 - $2,000|
-|**Total inicial**|	**$5,500 - $7,500**|
+|Participación en ferias|	$2,500 - $4,000 USD|
+|Producción de contenido|	$1,000 USD|
+|Diseño y branding|	$500 USD|
+|Página web corporativa|	$1,500 - $2,000 USD|
+|**Total inicial**|	**$5,500 - $7,500** USD|
 
 ---
 
