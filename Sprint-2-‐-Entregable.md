@@ -26,7 +26,7 @@
   - [ ] Actualización de modelo de datos
 
 ![Entity Relatioship Version 3](https://github.com/user-attachments/assets/21ecdcdb-d661-4c02-818c-3895970e403b)
-Se modificó el modelo de datos por conveniencia de las funcionalidades ya implementadas y por la sencillez de manejo.
+Se modificó el modelo de datos, en la parte de provider, se reemplazaron las tablas `category_provider`, `role_provider`, `category_role`, `role` y `country` por los atributos `category`, `role`, `line`, `role` y `country` respectivamente por conveniencia de las funcionalidades ya implementadas y por la sencillez de manejo. Además de eso se incluyó la funcionalidad `company` para tener información del proveedor que proporciona los servicios a las EVC.
 
   - [ ] Mejoras en plan de negocios
   - [ ] Mejoras en backlog y estructura de arquitectura
@@ -119,7 +119,14 @@ A diferencia de Tickelia o Suite Office/Google, FinUp ofrece integración nativa
 
 Frente a Prophix y Workday Adaptive Planning, FinUp destaca por su enfoque especializado en la gestión de proveedores y capacidad dentro de estructuras por proyecto, lo que mejora la toma de decisiones en tiempo real.
 
-
+**📋 Costos asociados:**
+|Concepto|Costo Estimado (USD)|
+|--------|--------------------|
+|Participación en ferias|	$2,500 - $4,000|
+|Producción de contenido|	$1,000|
+|Diseño y branding|	$500|
+|Página web corporativa|	$1,500 - $2,000|
+|**Total inicial**|	**$5,500 - $7,500**|
 
 ---
 
