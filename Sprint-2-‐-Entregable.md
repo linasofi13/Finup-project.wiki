@@ -156,8 +156,8 @@ MATERIAL BIBLIOGRÁFICO: Documentación gratuita online | 0 USD | 0 USD | 0 USD
 REGISTRO Y PUBLICACIONES: Registro de propiedad intelectual | 0 USD | 200 USD | 200 USD
 SERVICIOS TÉCNICOS: Auditoría de seguridad (pentesting básico) | 0 USD | 300 USD | 300 USD
 SERVICIOS TÉCNICOS: Configuración inicial cloud y backups | 0 USD | 180 USD | 180 USD
-MARKETING: Participación en ferias, branding, producción de contenido, página web corporativa | 0 USD | 6,000 USD
-TOTAL | 660 USD | 10,680 USD | 17,340 USD
+MARKETING: Participación en ferias, branding, producción de contenido, página web corporativa | 0 USD | 6,000 USD | 6,000 USD
+TOTAL | 660 USD | 16,680 USD | 17,340 USD
 
 ## 7.2 Presupuesto de la operación
 
