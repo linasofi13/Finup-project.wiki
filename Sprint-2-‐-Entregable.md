@@ -334,16 +334,6 @@ Definido en la página de la wiki: [Protocolo de pruebas de usabilidad](https://
 
 - Adicionalmente fuera del testing como tal, tenemos un workflow auxiliar que se ejecuta bajo las mismas circunstancias y es encargado de formatear el código para cumplir con las reglas de programación definidas al inicio, además de detectar errores no fatales como declaraciones no referenciadas, etc. A fin de mantener un código limpio y trazable.
 
----
-
-
-## 🎤 10. Sustentación
-
-- **Equipo completo:**
-- **Fecha de sustentación:**
-- **Sprint Goal:**
-- **Avances mostrados:**
-- **Deudas o temas pendientes:**
 
 ---
 
