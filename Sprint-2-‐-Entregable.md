@@ -35,8 +35,10 @@ Se modificó el modelo de datos, en la parte de provider, se reemplazaron las ta
 - **Sprint 1:** Cerrado ✅
 - **Sprint 2:** Cerrado ✅
   - [ ] HU completadas
+
+
   - [ ] HU pendientes
-  - [ ] Tareas de deuda técnica
+  - [ ] 
 
 ---
 
