@@ -28,15 +28,12 @@
 ![Entity Relatioship Version 3](https://github.com/user-attachments/assets/21ecdcdb-d661-4c02-818c-3895970e403b)
 Se modificó el modelo de datos, en la parte de provider, se reemplazaron las tablas `category_provider`, `role_provider`, `category_role`, `role` y `country` por los atributos `category`, `role`, `line`, `role` y `country` respectivamente por conveniencia de las funcionalidades ya implementadas y por la sencillez de manejo. Además de eso se incluyó la funcionalidad `company` para tener información del proveedor que proporciona los servicios a las EVC.
 
-  - [ ] Mejoras en plan de negocios
-  - [ ] Mejoras en backlog y estructura de arquitectura
-
 ---
 
 ## 🧹 3. Backlog
 
 - **Sprint 1:** Cerrado ✅
-- **Sprint 2:** En curso 🚧
+- **Sprint 2:** Cerrado ✅
   - [ ] HU completadas
   - [ ] HU pendientes
   - [ ] Tareas de deuda técnica
