@@ -6,26 +6,26 @@ Evaluar la usabilidad del aplicativo web FinUp para la gestión de equipos de va
 
 ## Metodología
 
-Para realizar esta prueba se contará con el apoyo presencial del usuario final principal que estará usando este aplicativo, el cual es el encargado actualmente de llevar las tareas de gestión de proveedores de talento en Bancolombia Panamá, si las condiciones lo permiten también contaremos con más usuarios finales que se verían beneficiados de la plataforma. En la prueba se les presentará el aplicativo web FinUp, se les darán tareas específicas y será cronometrado el tiempo que les tome completarlas, así como elementos o secciones en las que se centren, esto será acompañado de una grabación de todo el proceso y de cómo interactúa el usuario con el sistema. Será fundamental el hacer un cuestionario luego de la prueba con preguntas orientadas a obtener retroalimentación de cómo fue la experiencia de uso del aplicativo.
+Para realizar esta prueba se contará con el apoyo presencial del usuario final principal que estará usando este aplicativo, el cual es el encargado actualmente de llevar las tareas de gestión de proveedores de talento en Bancolombia Panamá dependiendo de las circunstancias, se hará de manera presencial en un espacio proporcionado por el cliente, de otro modo, será de manera virtual a través de Teams, también contaremos con la presencia de más usuarios finales que se verían beneficiados de la plataforma. En la prueba se les presentará el aplicativo web FinUp, se les darán tareas específicas y será cronometrado el tiempo que les tome completarlas, así como elementos o secciones en las que se centren, esto será acompañado de una grabación de todo el proceso y de cómo interactúa el usuario con el sistema. Será fundamental el hacer un cuestionario luego de la prueba con preguntas orientadas a obtener retroalimentación de cómo fue la experiencia de uso del aplicativo.
 
 ## Logística de la prueba
 
-**Lugar:** Aún por ser determinado, tentativamente en algún aula del bloque 38 de la Universidad EAFIT
+**Lugar:** Aún por ser determinado, tentativamente en algún espacio dentro de las instalaciones de Bancolombia
 
-**Fecha:** Tentativamente Viernes 9 de mayo
+**Fecha:** Tentativamente Viernes 16 de mayo
 
 **Hora:** La preparación de la prueba comienza a las 8:30 am, seguida de la prueba con los usuarios a las 9:00am
 
 **Personas:** Los integrantes del equipo de desarrollo, encargados de: Gestionar el tiempo, las grabaciones, toma de notas, etc. Y el o los usuarios finales que realizan la prueba
 
-**Equipos:** Computadores, equipo de grabación físico y virtual
+**Equipos:** Computadores, equipo de grabación físico y virtual según la necesidad
 
 **Prueba:** Aplicativo web FinUp
 
 ## Muestra
 
 - Un usuario final principal encargado de la gestión de proveedores y presupuestos de las EVCs
-- Posiblemente usuarios que también se benefician del aplicativo con otros roles
+- Usuarios que también se benefician del aplicativo con otros roles
 
 ## Flujo de actividades de una sesión
 
