@@ -12,9 +12,9 @@ Para realizar esta prueba se contará con el apoyo presencial del usuario final 
 
 **Lugar:** Aún por ser determinado, tentativamente en algún espacio dentro de las instalaciones de Bancolombia
 
-**Fecha:** Tentativamente Viernes 16 de mayo
+**Fecha:** Lunes 19 de mayo
 
-**Hora:** La preparación de la prueba comienza a las 8:30 am, seguida de la prueba con los usuarios a las 9:00am
+**Hora:** 4:00 pm
 
 **Personas:** Los integrantes del equipo de desarrollo, encargados de: Gestionar el tiempo, las grabaciones, toma de notas, etc. Y el o los usuarios finales que realizan la prueba
 
@@ -35,7 +35,7 @@ Una vez se encuentre el equipo desarrollador y los usuarios finales reunidos se 
 2. Contextualización del usuario
 3. Firma de autorización de uso de datos por parte del usuario
 4. Ejecución de la sesión
-5. Cuestionario para feedback
+5. Cuestionarios para feedback
 6. Entrega de la retribución
 7. Agradecimiento al usuario
 
@@ -43,22 +43,23 @@ Una vez se encuentre el equipo desarrollador y los usuarios finales reunidos se 
 
 ### Hipótesis #1
 
-El usuario carga un archivo presupuestal de manera eficaz y eficiente. "Si facilitamos el proceso de carga de archivos presupuestales, permitiendo formatos estándar (.csv, .xls, .xlsx) y simplificamos las validaciones iniciales, los usuarios podrán cargar sus archivos correctamente (eficacia) en menos de 1 minuto (eficiencia), aumentando la tasa de cargas exitosas sin errores."
+El usuario carga un archivo con información de talentos de manera eficaz y eficiente. "Si facilitamos el proceso de carga de archivos, permitiendo formatos estándar (.csv, .xls, .xlsx) y simplificamos las validaciones iniciales, los usuarios podrán cargar sus archivos correctamente (eficacia) en menos de 1 minuto (eficiencia), aumentando la tasa de cargas exitosas sin errores."
 
 - Preguntas previas:
-    - ¿Actualmente cómo consolidan y envían los archivos presupuestales en su EVC?
-    - ¿Qué problemas suelen enfrentar cuando trabajan con los archivos presupuestales?
+    - ¿Actualmente cómo consolidan la información de talentos?
+    - ¿Qué problemas suelen enfrentar cuando trabajan con los archivos?
 
 - Tarea #1
-Cargue un archivo de asignación presupuestaria para su EVC utilizando la plataforma. El archivo incluye datos de roles, costos asignados y proveedor. Proceda a validar que la carga haya sido exitosa y los datos aparezcan correctamente en el sistema.
+
+Cargue un archivo con información de talentos en la plataforma. El archivo incluye datos de roles, costos y proveedor. Proceda a validar que la carga haya sido exitosa y los datos aparezcan correctamente en el sistema.
 
 - Preguntas posteriores
     - ¿Sintió que el proceso de carga fue claro y fácil?
     - ¿Detectó algún error o advertencia durante la carga? ¿Fue fácil entenderlo?
 
 - Criterio de evaluación
-    - El 70% de los usuarios o más cargan correctamente el archivo sin errores.
-    - El 70% de los usuarios o más completan la carga en menos de 1 minuto.
+    - El 50% de los usuarios o más cargan correctamente el archivo sin errores.
+    - El 50% de los usuarios o más completan la carga en menos de 1 minuto.
 
 ### Hipótesis #2
 
@@ -69,6 +70,7 @@ El usuario identifica una inconsistencia presupuestal alertada por el sistema. "
    - ¿Qué tipo de alertas o notificaciones considera más efectivas para advertir problemas?
 
 - Tarea #2
+
 Revise las alertas del sistema y localice un caso de anomalía o situaciones fueras de lo normal en general, relacionado a costos de proveedores, gastos de EVCs, etc.
 
 - Preguntas posteriores
@@ -85,3 +87,31 @@ El usuario realiza las tareas libre de incomodidades y la aplicación web lo imp
 
 - Criterios de evaluación
     - El porcentaje obtenido en la evaluación SUS (System Usability Scale) debe ser mayor o igual al 60% de satisfacción promedio entre los usuarios participantes.
+
+### Hipótesis #4
+
+El usuario puede crear y gestionar EVCs en el aplicativo, visualizando correctamente la información correspondiente a cada una
+
+- Preguntas previas:
+    - ¿Actualmente dónde tienen consolidada la información de las EVCs?
+
+- Tarea #3
+
+Cree una EVC en la sección correspondiente y con toda la información solicitada, proceda a verificar que existe y quedó registrada en el sistema
+
+- Criterios de evaluación
+    - El 50% de los usuarios logran crear la EVC exitosamente en menos de 2 minutos
+
+### Hipótesis #5
+
+El usuario puede crear y visualizar bolsas presupuestales, con la cantidad de capital restante disponible en cada una
+
+- Preguntas previas:
+    - ¿Actualmente, cómo se gestiona la información de las bolsas presupuestales?
+
+- Tarea #4
+
+Cree una bolsa presupuestal en la sección correspondiente, proceda a verificar que existe y quedó registrada en el sistema
+
+- Criterio de evaluación
+    - El 50% de los usuarios logran crear la bolsa presupuestal en menos de 90 segundos
