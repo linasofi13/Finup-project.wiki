@@ -146,7 +146,7 @@ Ambos usuarios realizan la tarea de manera exitosa. sin mayores complicaciones, 
 
 ## Hipótesis 7
 
-El usuario tiene la posibilidad de asignar porciones de bolsas presupuestales a EVCs desde el módulo de asignación presupuestal ✅
+El usuario tiene la posibilidad de asignar porciones de bolsas presupuestales a EVCs desde el módulo de asignación presupuestal
 
 ### Tarea
 
@@ -154,7 +154,7 @@ Asigne presupuesto a una EVC desde el módulo de asignación presupuestal
 
 ### Criterios de evaluación
 
-- El 50% de los usuarios logran hacer la asignación presupuestal en menos de 60 segundos
+- El 50% de los usuarios logran hacer la asignación presupuestal en menos de 60 segundos ✅
 
 ### Resultados
 
@@ -169,3 +169,4 @@ No hubo comentarios relevantes específicamente relacionados a la asignación pr
 
 ## Conclusiones generales
 
+A grandes rasgos, los usuarios demostraron tanto verbalmente, en la prueba de la app y en los cuestionarios un buen nivel de satisfacción con el producto logrado en cuanto a la usabilidad, es evidencia de esto los tiempos de realización de las tareas, si bien, eran tareas simples, la manera en la que se movilizaban por la app hacía parecer que ya la conocían, siendo que nunca habían interactuado con ella. Por otro lado, hubo comentarios a modo de sugerencia para cambios que ciertamente, resultan ser un poco más estructurales y se presentan debido al modo en el que se abordó el proyecto, se nos dio cierto grado de libertad de interpretación de la problemática, con lo cual era de esperarse que ciertos aspectos no se alinearan del todo con la visión de la empresa. Para finalizar, sí hubo ciertos aspectos de accesibilidad que se podrían mejorar (EVCs de nombre repetido, filtrado) pero que no representan problemas importantes que se podrían trabajar en un hipotético Sprint 4 y que no impactaron negativamente la experiencia del usuario.
