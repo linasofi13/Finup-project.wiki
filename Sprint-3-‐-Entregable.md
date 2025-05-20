@@ -72,11 +72,49 @@
 
 ## 💼 8. Plan de Negocios Final
 
-### 8.1 Riesgos y Contingencias
+### 8.1 ⚠️ Riesgos y Contingencias
 
-* Tabla con riesgos identificados (riesgo, impacto, probabilidad).
-* Estrategias de mitigación.
-* Acciones implementadas o planificadas frente a riesgos altos.
+### 🔍 8.1.1 Análisis de Riesgos
+| Riesgo                                                             | Probabilidad | Impacto | Descripción                                                                                             |
+|-------------------------------------------------------------------|:------------:|:-------:|---------------------------------------------------------------------------------------------------------|
+| ⚠️ Complejidad del módulo de asignación presupuestal (HU-024)     |    Alta      |   Alto  | La lógica de asignación por EVC y cuatrimestre implica validaciones y cálculos complejos que pueden retrasar la entrega. |
+| ⚠️ Demoras en la generación de alertas presupuestales (HU-021)    |    Media     |   Alto  | La configuración y prueba de umbrales de gasto puede requerir iteraciones, afectando el cronograma.     |
+| ⚠️ Errores en la incorporación de fechas de contratación (HU-015) |    Media     |  Medio  | Validar y almacenar correctamente fechas de inicio/fin puede causar conflictos de formato o de zona horaria. |
+| ⚠️ Integración OCR en registro de gastos (HU-020)                |    Baja      |  Medio  | Fallos en la lectura automática de facturas pueden generar datos incorrectos o requerir intervención manual. |
+| ⚠️ Rendimiento de dashboards y notificaciones                     |    Media     |  Medio  | Consultas simultáneas y renderizado de gráficos pueden ralentizar la UI, deteriorando la experiencia de usuario. |
+
+### 🛡️ 8.1.2 Estrategias de Contingencia
+- **Módulo de asignación presupuestal (HU-024)**  
+  - Fragmentar la historia en subtareas (DB, lógica, UI) con entregas parciales y revisión de pares.  
+  - Escribir pruebas unitarias específicas para todos los cálculos y escenarios límite antes de la integración final.
+
+- **Generación de alertas (HU-021)**  
+  - Crear mocks de escenarios de gasto y validar umbrales en un entorno de staging.  
+  - Registrar en logs toda notificación fallida y presentar un dashboard de métricas de alertas.
+
+- **Fechas de contratación (HU-015)**  
+  - Adoptar formato ISO 8601 y validaciones front/back estrictas.  
+  - Probar casos extremos: contratos sin fecha de fin, fechas futuras y migración de datos históricos.
+
+- **OCR para registro de gastos (HU-020)**  
+  - Implementar flujo de respaldo manual para extracción de valores cuando falle el OCR.  
+  - Ejecutar pruebas de precisión con un conjunto variado de facturas reales.
+
+- **Rendimiento de dashboards**  
+  - Aplicar paginación y caching para consultas pesadas.  
+  - Monitorizar latencias (> 500 ms) y optimizar índices en la base de datos según métricas de APM.
+
+### 🚧 8.1.3 Acciones implementadas o planificadas frente a riesgos altos
+- **Complejidad del módulo de asignación presupuestal (HU-024)**  
+  - ✅ *Implementado:* Desglose en subtareas DB, lógica y UI con entregas semanales.  
+  - ✅ *Planificado:* Suite de tests unitarios automatizados y revisiones de código colaborativas cada sprint.
+
+- **Demoras en la generación de alertas presupuestales (HU-021)**  
+  - ✅ *Implementado:* Entorno de staging con datos simulados para validar umbrales críticos.  
+  - ✅ *Planificado:* Pipeline de CI que ejecuta diariamente pruebas de estrés de alertas y reportes automáticos de fallos.
+
+---
+
 
 ### 8.2 Conclusión – Viabilidad del Proyecto
 
