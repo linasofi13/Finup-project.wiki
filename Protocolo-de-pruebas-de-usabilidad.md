@@ -115,3 +115,25 @@ Cree una bolsa presupuestal en la sección correspondiente, proceda a verificar 
 
 - Criterio de evaluación
     - El 50% de los usuarios logran crear la bolsa presupuestal en menos de 90 segundos
+
+### Hipótesis #6
+
+El usuario tiene la posibilidad de subir documentos relacionados (o no) a talentos y observarlos de manera centralizada
+
+- Preguntas previas:
+    - ¿Actualmente, cómo se almacenan y gestionan los documentos y sus relaciones a ciertos talentos?
+
+- Tarea #5
+
+Suba un documento en la sección de Documentos, sin un talento asociado a eso documento
+
+### Hipótesis #7
+
+El usuario tiene la posibilidad de asignar porciones de bolsas presupuestales a EVCs desde el módulo de asignación presupuestal
+
+- Preguntas previas:
+    - ¿Actualmente, cómo se asignan los presupuestos provenientes de bolsas a EVCs y cómo se les hace seguimiento?
+
+- Tarea #6
+
+Asigne presupuesto a una EVC desde el módulo de asignación presupuestal
