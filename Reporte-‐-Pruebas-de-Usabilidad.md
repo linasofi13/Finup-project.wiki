@@ -25,7 +25,7 @@ Cargue un archivo con información de talentos en la plataforma. El archivo incl
 
 | Usuario | Logró realizar la tarea | Tiempo |
 | ------- | ----------------------- | ------ |
-| Usuario 1 | ✅ |  |
+| Usuario 1 | ✅ | 21.55 segundos |
 | Usuario 2 | ✅ |  |
 
 ### Observaciones
@@ -47,7 +47,7 @@ Revise las alertas del sistema y localice un caso de anomalía o situaciones fue
 
 | Usuario | Logró realizar la tarea | Tiempo |
 | ------- | ----------------------- | ------ |
-| Usuario 1 | ✅ |  |
+| Usuario 1 | ✅ | 5.43 segundos |
 | Usuario 2 | ✅ |  |
 
 ### Observaciones
@@ -85,7 +85,7 @@ Cree una EVC en la sección correspondiente y con toda la información solicitad
 
 | Usuario | Logró realizar la tarea | Tiempo |
 | ------- | ----------------------- | ------ |
-| Usuario 1 | ✅ |  |
+| Usuario 1 | ✅ | 25.19 segundos |
 | Usuario 2 | ✅ |  |
 
 ### Observaciones
@@ -106,7 +106,7 @@ Cree una bolsa presupuestal en la sección correspondiente, proceda a verificar 
 
 | Usuario | Logró realizar la tarea | Tiempo |
 | ------- | ----------------------- | ------ |
-| Usuario 1 | ✅ |  |
+| Usuario 1 | ✅ | 15.86 segundos |
 | Usuario 2 | ✅ |  |
 
 ### Observaciones
@@ -127,7 +127,7 @@ Suba un documento en la sección de Documentos, sin un talento asociado a eso do
 
 | Usuario | Logró realizar la tarea | Tiempo |
 | ------- | ----------------------- | ------ |
-| Usuario 1 | ✅ |  |
+| Usuario 1 | ✅ | 33.16 segundos |
 | Usuario 2 | ✅ |  |
 
 ### Observaciones
@@ -148,7 +148,7 @@ Asigne presupuesto a una EVC desde el módulo de asignación presupuestal
 
 | Usuario | Logró realizar la tarea | Tiempo |
 | ------- | ----------------------- | ------ |
-| Usuario 1 | ✅ |  |
+| Usuario 1 | ✅ | 24.73 |
 | Usuario 2 | ✅ |  |
 
 ### Observaciones
