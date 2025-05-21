@@ -69,7 +69,7 @@ El porcentaje obtenido en la evaluación SUS (System Usability Scale) debe ser m
 | Usuario | Puntaje SUS |
 | ------- | ----------- |
 | Usuario 1 | 100 |
-| Usuario 2 | 93 |
+| Usuario 2 | 97.5 |
 
 ### Observaciones
 
