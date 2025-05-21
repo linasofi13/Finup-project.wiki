@@ -265,11 +265,26 @@ Reporte de cobertura ejemplo
 
 ---
 
-## ☁️ 7. Despliegue del Sistema
+7. 🚀 Despliegue del Sistema
+- URL del sistema (frontend): [🌐 http://finup.sytes.net:3000](http://finup.sytes.net:3000/)
 
-* URL del sistema desplegado: [[🌐 Enlace](https://chatgpt.com/g/g-p-67aa3ec2a7b081919983ea0cad3195bb-proyecto-integrador2/c/...)](...)
-* Plataforma de hosting utilizada (ej. Vercel, AWS).
-* Evidencia (captura o video de navegación real).
+- Documentación de la API (backend): [📘 http://18.215.1.226:8000/docs](http://18.215.1.226:8000/docs)
+
+- Plataforma de hosting: AWS EC2 (instancia t2.large)
+
+- Tecnología de despliegue: Docker
+
+- Configuración de red:
+
+- Security Group con puertos 3000 (frontend) y 8000 (API) expuestos
+
+Evidencia:
+![image](https://github.com/user-attachments/assets/a867620a-8187-4a40-8bd2-442550bb11c4)
+![image](https://github.com/user-attachments/assets/4c1e475f-b0e1-4e78-b30d-bcc67338c366)
+![image](https://github.com/user-attachments/assets/98948590-8dc4-4c19-a14d-d2890c0031c3)
+![image](https://github.com/user-attachments/assets/a3a126bc-7193-44b5-8796-d392d92e11b1)
+
+
 
 ---
 
