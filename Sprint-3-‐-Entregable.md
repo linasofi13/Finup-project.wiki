@@ -6,7 +6,7 @@
 
 ## 🧹 1. Backlog al Día
 
-* Enlace al backlog: [[🔗 Backlog](github.com/users/linasofi13/projects/2)]
+* Enlace al backlog: [[🔗 Backlog](https://github.com/users/linasofi13/projects/2)]
 
 # ✅ HU Completadas en Sprint 3
 
