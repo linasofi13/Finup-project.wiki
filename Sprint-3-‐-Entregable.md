@@ -39,9 +39,24 @@
 ## 🤖 4. Pruebas Automáticas
 
 * Herramientas: Jest, Pytest, GitHub Actions.
-* Tipos de pruebas: integración / funcionales.
+* Tipos de pruebas:
+    - Integración:
+        - Estamos probando la interacción entre múltiples componentes (backend, DB)
+        - Verifican la integración con servicios externos (APIs)
+        - Validan el flujo completo de datos desde la UI hasta el backend
+    - Funcionales:
+        - Validan el comportamiento desde la perspectiva del usuario
+        - Verifican que la aplicación funcione como se espera en situaciones reales
 * Evidencia del último workflow (captura/logs).
 * Indicador de cobertura y reporte.
+
+![image](https://github.com/user-attachments/assets/36a05773-08fa-4246-9df3-9b424a10a93d)
+
+Generado con cada ejecución del workflow
+
+![image](https://github.com/user-attachments/assets/412c2a5d-4d73-441f-a237-038921d427ba)
+
+Reporte de cobertura ejemplo
 
 ---
 
