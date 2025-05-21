@@ -62,10 +62,18 @@ Reporte de cobertura ejemplo
 
 ## 👨‍💻 5. Resultados de Pruebas de Usabilidad
 
-* Protocolo aplicado.
-* Perfil de los usuarios evaluadores.
-* Resultados principales (porcentaje de éxito, feedback).
-* Mejoras aplicadas a partir del feedback.
+* Protocolo aplicado: Especificado en la página de la Wiki: [Protocolo Pruebas de Usabilidad](https://github.com/linasofi13/Finup-project/wiki/Protocolo-de-pruebas-de-usabilidad)
+
+* Perfil de los usuarios evaluadores:
+    - Mayra: Principal usuario final del aplicativo, encargada de gestión general de las EVCs, talentos, proveedores y bolsas presupuestales.
+    - Leydi: Líder funcional de EVC, encargada de solicitud de presupuestos, supervisión de equipos de trabajo, etc.
+
+* Resultados principales:
+    - A rasgos generales, amplia satisfacción con la usabilidad del sistema, facilidad en la navegación.
+    - Feedback con respecto a posibles mejoras estructurales en el cómo se organizan y relacionan ciertos elementos en la empresa.
+    - Feedback con respecto a mejoras sutiles en la interfaz para mejorar la experiencia aún más.
+
+* Reporte completo con resultados y conclusiones de tareas específicas en: [Reporte Pruebas Usabilidad](https://github.com/linasofi13/Finup-project/wiki/Reporte-‐-Pruebas-de-Usabilidad)
 
 ---
 
