@@ -205,7 +205,10 @@ Realizar pruebas de usabilidad con usuarios reales para validar el funcionamient
     - Ejecución parcial: Casos de prueba que están construidos pero aún no se pueden tener en cuenta como medida de desempeño del sistema
     - En construcción: Estos casos se han dejado de lado con prioridad baja debido a que corresponden a historias de usuario con las que se decidió no continuar el desarrollo
 
-* Evidencias (capturas de pantalla o logs).
+* Evidencias (ejecución local)
+
+![image](https://github.com/user-attachments/assets/d01ba522-a2c9-4ace-8695-03f8aa11abe3)
+
 * Enlace a tablero de pruebas: [FinUp-Testing](https://github.com/users/linasofi13/projects/3/views/1)
 
 ---
@@ -221,7 +224,11 @@ Realizar pruebas de usabilidad con usuarios reales para validar el funcionamient
     - Funcionales:
         - Validan el comportamiento desde la perspectiva del usuario
         - Verifican que la aplicación funcione como se espera en situaciones reales
-* Evidencia del último workflow (captura/logs).
+* Evidencia del último workflow
+
+![image](https://github.com/user-attachments/assets/5434f6b5-4dfd-4c83-a445-6c3bbf7c681e)
+![image](https://github.com/user-attachments/assets/238b15a4-eb19-43c5-8f75-a5eaa3a9e56e)
+
 * Indicador de cobertura y reporte.
 
 ![image](https://github.com/user-attachments/assets/36a05773-08fa-4246-9df3-9b424a10a93d)
