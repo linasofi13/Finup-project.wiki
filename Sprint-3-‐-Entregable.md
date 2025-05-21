@@ -23,10 +23,16 @@
 
 ## 🧪 3. Casos de Prueba
 
-* Listado de casos de prueba ejecutados por historia de usuario.
-* Resultado: exitoso / fallido / parcial / en construcción.
+* Listado de casos de prueba ejecutados por historia de usuario: Encontrado en el tablero del testing, aquí cada caso de prueba está asociado a una historia de usuario padre del tablero del backlog.
+
+* Resultados: 
+    - Exitoso: Estos casos fueron pasados por el sistema con éxito, cumpliendo con los criterios de aceptación
+    - Fallido: Estos casos no fueron pasados por el sistema
+    - Ejecución parcial: Casos de prueba que están construidos pero aún no se pueden tener en cuenta como medida de desempeño del sistema
+    - En construcción: Estos casos se han dejado de lado con prioridad baja debido a que corresponden a historias de usuario con las que se decidió no continuar el desarrollo
+
 * Evidencias (capturas de pantalla o logs).
-* Enlace a tablero de pruebas (opcional): [[🔗 Testing Board](https://chatgpt.com/g/g-p-67aa3ec2a7b081919983ea0cad3195bb-proyecto-integrador2/c/...)](...)
+* Enlace a tablero de pruebas: [FinUp-Testing](https://github.com/users/linasofi13/projects/3/views/1)
 
 ---
 
