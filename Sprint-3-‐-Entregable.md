@@ -260,8 +260,8 @@ Reporte de cobertura ejemplo
 
 ## 📘 6. Manual de Usuario
 
-* Enlace al manual: [[📄 Manual PDF o Notion](https://chatgpt.com/g/g-p-67aa3ec2a7b081919983ea0cad3195bb-proyecto-integrador2/c/...)](...)
-* Contenido mínimo:
+* Enlace al manual: [[📄 Video Tutorial del Manual de Usuario](https://youtu.be/_nXuUdERiCU?si=iRhcJm-cdxLJBddM)]
+* Contenido:
 
   * Acceso/login
   * Gestión de proveedores
